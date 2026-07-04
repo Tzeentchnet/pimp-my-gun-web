@@ -1,0 +1,22 @@
+{
+  "name": "pimp-my-gun-web",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "A modern, Flash-free, extensible web rebuild of the Pimp My Gun editor.",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "manifest": "node tools/extract/generate-manifest.mjs"
+  },
+  "dependencies": {
+    "fabric": "^6.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "svgo": "^3.0.0",
+    "typescript": "^5.4.0",
+    "vite": "^5.0.0"
+  }
+}

@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pimp My Gun — Web</title>
+  </head>
+  <body>
+    <div id="app">
+      <header class="toolbar">
+        <div class="brand">Pimp My Gun <span class="brand-sub">Web</span></div>
+
+        <div class="tb-group">
+          <button id="tb-new" title="New (clear canvas)">New</button>
+          <button id="tb-open" title="Open a saved build (.pmg.json)">Open</button>
+          <button id="tb-save" title="Save build to a file">Save</button>
+          <button id="tb-export" title="Export a PNG image">Export</button>
+        </div>
+
+        <div class="tb-group">
+          <button id="tb-import" title="Import your own part image">＋ Import Part</button>
+        </div>
+
+        <div class="tb-group">
+          <button id="tb-undo" title="Undo (Ctrl+Z)">↶</button>
+          <button id="tb-redo" title="Redo (Ctrl+Y)">↷</button>
+        </div>
+
+        <div class="tb-group" data-requires-selection>
+          <button id="tb-front" title="Bring to front">⤒</button>
+          <button id="tb-forward" title="Bring forward">↑</button>
+          <button id="tb-backward" title="Send backward">↓</button>
+          <button id="tb-back" title="Send to back">⤓</button>
+        </div>
+
+        <div class="tb-group" data-requires-selection>
+          <button id="tb-flip-h" title="Flip horizontal">⇄</button>
+          <button id="tb-flip-v" title="Flip vertical">⇅</button>
+          <button id="tb-duplicate" title="Duplicate (Ctrl+D)">⧉</button>
+          <button id="tb-delete" title="Delete (Del)">🗑</button>
+        </div>
+
+        <div class="tb-group tb-zoom">
+          <button id="tb-zoom-out" title="Zoom out">−</button>
+          <span id="tb-zoom-label">100%</span>
+          <button id="tb-zoom-in" title="Zoom in">＋</button>
+          <button id="tb-zoom-reset" title="Reset zoom">Fit</button>
+        </div>
+
+        <div class="tb-spacer"></div>
+        <div class="tb-version">v0.7 · Flash-free</div>
+      </header>
+
+      <aside class="sidebar sidebar-left">
+        <h2 class="sidebar-title">Parts</h2>
+        <div id="palette" class="palette"></div>
+      </aside>
+
+      <main class="stage">
+        <div id="canvas-wrap" class="canvas-wrap">
+          <canvas id="canvas"></canvas>
+        </div>
+      </main>
+
+      <aside class="sidebar sidebar-right">
+        <section class="panel">
+          <h3>Selection</h3>
+          <div id="selection-empty" class="muted">Nothing selected. Click a part on the canvas.</div>
+          <div id="selection-props" hidden>
+            <div id="selection-multi" class="muted" hidden></div>
+            <div id="selection-single">
+              <label>Rotation <input id="prop-angle" type="range" min="0" max="360" step="1" /><span id="prop-angle-val"></span></label>
+              <label>Scale <input id="prop-scale" type="range" min="10" max="400" step="1" /><span id="prop-scale-val"></span></label>
+            </div>
+            <div class="row">
+              <button id="prop-flip-h">Flip H</button>
+              <button id="prop-flip-v">Flip V</button>
+              <button id="prop-duplicate">Duplicate</button>
+              <button id="prop-delete">Delete</button>
+            </div>
+          </div>
+        </section>
+
+        <section class="panel" id="recolor-panel">
+          <h3>Recolor</h3>
+          <div id="recolor-body">
+            <label class="row">
+              <input id="recolor-enable" type="checkbox" /> Tint selected part
+            </label>
+            <label>Color <input id="recolor-color" type="color" value="#3a7bd5" /></label>
+            <label>Strength <input id="recolor-alpha" type="range" min="0" max="100" step="1" value="60" /><span id="recolor-alpha-val">60%</span></label>
+            <p class="hint">Vector parts (SVG) enable per-zone recoloring — see the extraction notes.</p>
+          </div>
+        </section>
+
+        <section class="panel">
+          <h3>Canvas</h3>
+          <label>Background <input id="bg-color" type="color" value="#ffffff" /></label>
+          <label class="row"><input id="bg-transparent-export" type="checkbox" /> Transparent PNG export</label>
+          <label>Export size
+            <select id="export-scale">
+              <option value="1">1× (1024×768)</option>
+              <option value="2" selected>2×</option>
+              <option value="4">4×</option>
+            </select>
+          </label>
+        </section>
+
+        <section class="panel">
+          <h3>How to use</h3>
+          <ul class="help">
+            <li>Click or drag a part from the left to add it.</li>
+            <li>Drag to move · corner handles scale · top handle rotates.</li>
+            <li>Use the toolbar to layer, flip, duplicate or delete.</li>
+            <li>Import Part adds your own PNG/SVG (saved in your browser).</li>
+            <li>Save/Open store builds as <code>.pmg.json</code>. Export makes a PNG.</li>
+          </ul>
+        </section>
+      </aside>
+    </div>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

@@ -1,0 +1,8147 @@
+{
+  "version": 1,
+  "canvas": {
+    "width": 1024,
+    "height": 768
+  },
+  "categories": [
+    {
+      "id": "presets",
+      "name": "Complete Guns",
+      "count": 44
+    },
+    {
+      "id": "receivers",
+      "name": "Receivers",
+      "count": 88
+    },
+    {
+      "id": "barrels",
+      "name": "Barrels",
+      "count": 41
+    },
+    {
+      "id": "muzzles",
+      "name": "Muzzle Devices",
+      "count": 34
+    },
+    {
+      "id": "gas",
+      "name": "Gas Systems",
+      "count": 36
+    },
+    {
+      "id": "bolts",
+      "name": "Bolts & Charging",
+      "count": 26
+    },
+    {
+      "id": "handguards",
+      "name": "Handguards & Rails",
+      "count": 183
+    },
+    {
+      "id": "stocks",
+      "name": "Stocks",
+      "count": 91
+    },
+    {
+      "id": "grips",
+      "name": "Grips",
+      "count": 33
+    },
+    {
+      "id": "magazines",
+      "name": "Magazines",
+      "count": 34
+    },
+    {
+      "id": "optics",
+      "name": "Optics & Sights",
+      "count": 120
+    },
+    {
+      "id": "lights",
+      "name": "Lasers & Lights",
+      "count": 10
+    },
+    {
+      "id": "supports",
+      "name": "Bipods & Supports",
+      "count": 18
+    },
+    {
+      "id": "bayonets",
+      "name": "Bayonets",
+      "count": 6
+    },
+    {
+      "id": "launchers",
+      "name": "Grenade Launchers",
+      "count": 37
+    },
+    {
+      "id": "ammo",
+      "name": "Ammunition",
+      "count": 43
+    },
+    {
+      "id": "accessories",
+      "name": "Accessories",
+      "count": 2
+    },
+    {
+      "id": "decals",
+      "name": "Shapes & Strips",
+      "count": 48
+    }
+  ],
+  "parts": [
+    {
+      "id": "CarryingHandle01A",
+      "name": "Carrying Handle 01A",
+      "category": "accessories",
+      "file": "parts/accessories/CarryingHandle01A.png",
+      "width": 82,
+      "height": 74,
+      "recolor": true
+    },
+    {
+      "id": "CarryingHandle01B",
+      "name": "Carrying Handle 01B",
+      "category": "accessories",
+      "file": "parts/accessories/CarryingHandle01B.png",
+      "width": 23,
+      "height": 47,
+      "recolor": true
+    },
+    {
+      "id": "Ammo357MagnumB",
+      "name": "Ammo 357Magnum B",
+      "category": "ammo",
+      "file": "parts/ammo/Ammo357MagnumB.png",
+      "width": 11,
+      "height": 9,
+      "recolor": false
+    },
+    {
+      "id": "Ammo357MagnumC",
+      "name": "Ammo 357Magnum C",
+      "category": "ammo",
+      "file": "parts/ammo/Ammo357MagnumC.png",
+      "width": 37,
+      "height": 11,
+      "recolor": false
+    },
+    {
+      "id": "Ammo357MagnumS",
+      "name": "Ammo 357Magnum S",
+      "category": "ammo",
+      "file": "parts/ammo/Ammo357MagnumS.png",
+      "width": 30,
+      "height": 11,
+      "recolor": false
+    },
+    {
+      "id": "Ammo40CalB",
+      "name": "Ammo 40Cal B",
+      "category": "ammo",
+      "file": "parts/ammo/Ammo40CalB.png",
+      "width": 11,
+      "height": 10,
+      "recolor": false
+    },
+    {
+      "id": "Ammo40CalC",
+      "name": "Ammo 40Cal C",
+      "category": "ammo",
+      "file": "parts/ammo/Ammo40CalC.png",
+      "width": 27,
+      "height": 11,
+      "recolor": false
+    },
+    {
+      "id": "Ammo40CalS",
+      "name": "Ammo 40Cal S",
+      "category": "ammo",
+      "file": "parts/ammo/Ammo40CalS.png",
+      "width": 19,
+      "height": 11,
+      "recolor": false
+    },
+    {
+      "id": "Ammo44MagnumB",
+      "name": "Ammo 44Magnum B",
+      "category": "ammo",
+      "file": "parts/ammo/Ammo44MagnumB.png",
+      "width": 11,
+      "height": 10,
+      "recolor": false
+    },
+    {
+      "id": "Ammo44MagnumC",
+      "name": "Ammo 44Magnum C",
+      "category": "ammo",
+      "file": "parts/ammo/Ammo44MagnumC.png",
+      "width": 36,
+      "height": 13,
+      "recolor": false
+    },
+    {
+      "id": "Ammo44MagnumS",
+      "name": "Ammo 44Magnum S",
+      "category": "ammo",
+      "file": "parts/ammo/Ammo44MagnumS.png",
+      "width": 29,
+      "height": 13,
+      "recolor": false
+    },
+    {
+      "id": "Ammo45ACPB",
+      "name": "Ammo 45ACPB",
+      "category": "ammo",
+      "file": "parts/ammo/Ammo45ACPB.png",
+      "width": 11,
+      "height": 10,
+      "recolor": false
+    },
+    {
+      "id": "Ammo45ACPC",
+      "name": "Ammo 45ACPC",
+      "category": "ammo",
+      "file": "parts/ammo/Ammo45ACPC.png",
+      "width": 29,
+      "height": 11,
+      "recolor": false
+    },
+    {
+      "id": "Ammo45ACPS",
+      "name": "Ammo 45ACPS",
+      "category": "ammo",
+      "file": "parts/ammo/Ammo45ACPS.png",
+      "width": 20,
+      "height": 11,
+      "recolor": false
+    },
+    {
+      "id": "Ammo50AECalB",
+      "name": "Ammo 50AE Cal B",
+      "category": "ammo",
+      "file": "parts/ammo/Ammo50AECalB.png",
+      "width": 11,
+      "height": 12,
+      "recolor": false
+    },
+    {
+      "id": "Ammo50AECalC",
+      "name": "Ammo 50AE Cal C",
+      "category": "ammo",
+      "file": "parts/ammo/Ammo50AECalC.png",
+      "width": 36,
+      "height": 13,
+      "recolor": false
+    },
+    {
+      "id": "Ammo50AECalS",
+      "name": "Ammo 50AE Cal S",
+      "category": "ammo",
+      "file": "parts/ammo/Ammo50AECalS.png",
+      "width": 30,
+      "height": 13,
+      "recolor": false
+    },
+    {
+      "id": "Ammo50CalB",
+      "name": "Ammo 50Cal B",
+      "category": "ammo",
+      "file": "parts/ammo/Ammo50CalB.png",
+      "width": 47,
+      "height": 11,
+      "recolor": false
+    },
+    {
+      "id": "Ammo50CalC",
+      "name": "Ammo 50Cal C",
+      "category": "ammo",
+      "file": "parts/ammo/Ammo50CalC.png",
+      "width": 113,
+      "height": 17,
+      "recolor": false
+    },
+    {
+      "id": "Ammo50CalS",
+      "name": "Ammo 50Cal S",
+      "category": "ammo",
+      "file": "parts/ammo/Ammo50CalS.png",
+      "width": 79,
+      "height": 17,
+      "recolor": false
+    },
+    {
+      "id": "Ammo556mmB",
+      "name": "Ammo 556mm B",
+      "category": "ammo",
+      "file": "parts/ammo/Ammo556mmB.png",
+      "width": 16,
+      "height": 6,
+      "recolor": false
+    },
+    {
+      "id": "Ammo556mmC",
+      "name": "Ammo 556mm C",
+      "category": "ammo",
+      "file": "parts/ammo/Ammo556mmC.png",
+      "width": 49,
+      "height": 9,
+      "recolor": false
+    },
+    {
+      "id": "Ammo556mmS",
+      "name": "Ammo 556mm S",
+      "category": "ammo",
+      "file": "parts/ammo/Ammo556mmS.png",
+      "width": 38,
+      "height": 9,
+      "recolor": false
+    },
+    {
+      "id": "Ammo57x28mmB",
+      "name": "Ammo 57x 28mm B",
+      "category": "ammo",
+      "file": "parts/ammo/Ammo57x28mmB.png",
+      "width": 13,
+      "height": 6,
+      "recolor": false
+    },
+    {
+      "id": "Ammo57x28mmC",
+      "name": "Ammo 57x 28mm C",
+      "category": "ammo",
+      "file": "parts/ammo/Ammo57x28mmC.png",
+      "width": 33,
+      "height": 8,
+      "recolor": false
+    },
+    {
+      "id": "Ammo57x28mmS",
+      "name": "Ammo 57x 28mm S",
+      "category": "ammo",
+      "file": "parts/ammo/Ammo57x28mmS.png",
+      "width": 23,
+      "height": 8,
+      "recolor": false
+    },
+    {
+      "id": "Ammo6mmBB",
+      "name": "Ammo 6mm BB",
+      "category": "ammo",
+      "file": "parts/ammo/Ammo6mmBB.png",
+      "width": 7,
+      "height": 7,
+      "recolor": false
+    },
+    {
+      "id": "Ammo762x25mmB",
+      "name": "Ammo 762x 25mm B",
+      "category": "ammo",
+      "file": "parts/ammo/Ammo762x25mmB.png",
+      "width": 12,
+      "height": 7,
+      "recolor": false
+    },
+    {
+      "id": "Ammo762x25mmC",
+      "name": "Ammo 762x 25mm C",
+      "category": "ammo",
+      "file": "parts/ammo/Ammo762x25mmC.png",
+      "width": 29,
+      "height": 9,
+      "recolor": false
+    },
+    {
+      "id": "Ammo762x25mmS",
+      "name": "Ammo 762x 25mm S",
+      "category": "ammo",
+      "file": "parts/ammo/Ammo762x25mmS.png",
+      "width": 21,
+      "height": 9,
+      "recolor": false
+    },
+    {
+      "id": "Ammo762x39mmB",
+      "name": "Ammo 762x 39mm B",
+      "category": "ammo",
+      "file": "parts/ammo/Ammo762x39mmB.png",
+      "width": 17,
+      "height": 7,
+      "recolor": false
+    },
+    {
+      "id": "Ammo762x39mmC",
+      "name": "Ammo 762x 39mm C",
+      "category": "ammo",
+      "file": "parts/ammo/Ammo762x39mmC.png",
+      "width": 47,
+      "height": 10,
+      "recolor": false
+    },
+    {
+      "id": "Ammo762x39mmS",
+      "name": "Ammo 762x 39mm S",
+      "category": "ammo",
+      "file": "parts/ammo/Ammo762x39mmS.png",
+      "width": 34,
+      "height": 10,
+      "recolor": false
+    },
+    {
+      "id": "Ammo762x45mmB",
+      "name": "Ammo 762x 45mm B",
+      "category": "ammo",
+      "file": "parts/ammo/Ammo762x45mmB.png",
+      "width": 18,
+      "height": 7,
+      "recolor": false
+    },
+    {
+      "id": "Ammo762x45mmC",
+      "name": "Ammo 762x 45mm C",
+      "category": "ammo",
+      "file": "parts/ammo/Ammo762x45mmC.png",
+      "width": 51,
+      "height": 11,
+      "recolor": false
+    },
+    {
+      "id": "Ammo762x45mmS",
+      "name": "Ammo 762x 45mm S",
+      "category": "ammo",
+      "file": "parts/ammo/Ammo762x45mmS.png",
+      "width": 38,
+      "height": 11,
+      "recolor": false
+    },
+    {
+      "id": "Ammo762x51mmB",
+      "name": "Ammo 762x 51mm B",
+      "category": "ammo",
+      "file": "parts/ammo/Ammo762x51mmB.png",
+      "width": 18,
+      "height": 6,
+      "recolor": false
+    },
+    {
+      "id": "Ammo762x51mmC",
+      "name": "Ammo 762x 51mm C",
+      "category": "ammo",
+      "file": "parts/ammo/Ammo762x51mmC.png",
+      "width": 58,
+      "height": 10,
+      "recolor": false
+    },
+    {
+      "id": "Ammo762x51mmS",
+      "name": "Ammo 762x 51mm S",
+      "category": "ammo",
+      "file": "parts/ammo/Ammo762x51mmS.png",
+      "width": 43,
+      "height": 10,
+      "recolor": false
+    },
+    {
+      "id": "Ammo762x54mmB",
+      "name": "Ammo 762x 54mm B",
+      "category": "ammo",
+      "file": "parts/ammo/Ammo762x54mmB.png",
+      "width": 26,
+      "height": 7,
+      "recolor": false
+    },
+    {
+      "id": "Ammo762x54mmC",
+      "name": "Ammo 762x 54mm C",
+      "category": "ammo",
+      "file": "parts/ammo/Ammo762x54mmC.png",
+      "width": 62,
+      "height": 13,
+      "recolor": false
+    },
+    {
+      "id": "Ammo762x54mmS",
+      "name": "Ammo 762x 54mm S",
+      "category": "ammo",
+      "file": "parts/ammo/Ammo762x54mmS.png",
+      "width": 44,
+      "height": 13,
+      "recolor": false
+    },
+    {
+      "id": "Ammo9x19mmB",
+      "name": "Ammo 9x 19mm B",
+      "category": "ammo",
+      "file": "parts/ammo/Ammo9x19mmB.png",
+      "width": 10,
+      "height": 8,
+      "recolor": false
+    },
+    {
+      "id": "Ammo9x19mmC",
+      "name": "Ammo 9x 19mm C",
+      "category": "ammo",
+      "file": "parts/ammo/Ammo9x19mmC.png",
+      "width": 24,
+      "height": 9,
+      "recolor": false
+    },
+    {
+      "id": "Ammo9x19mmS",
+      "name": "Ammo 9x 19mm S",
+      "category": "ammo",
+      "file": "parts/ammo/Ammo9x19mmS.png",
+      "width": 17,
+      "height": 9,
+      "recolor": false
+    },
+    {
+      "id": "Barrel001",
+      "name": "Barrel 001",
+      "category": "barrels",
+      "file": "parts/barrels/Barrel001.png",
+      "width": 313,
+      "height": 26,
+      "recolor": true
+    },
+    {
+      "id": "Barrel002",
+      "name": "Barrel 002",
+      "category": "barrels",
+      "file": "parts/barrels/Barrel002.png",
+      "width": 248,
+      "height": 26,
+      "recolor": true
+    },
+    {
+      "id": "Barrel003",
+      "name": "Barrel 003",
+      "category": "barrels",
+      "file": "parts/barrels/Barrel003.png",
+      "width": 345,
+      "height": 26,
+      "recolor": true
+    },
+    {
+      "id": "Barrel004",
+      "name": "Barrel 004",
+      "category": "barrels",
+      "file": "parts/barrels/Barrel004.png",
+      "width": 424,
+      "height": 26,
+      "recolor": true
+    },
+    {
+      "id": "Barrel005",
+      "name": "Barrel 005",
+      "category": "barrels",
+      "file": "parts/barrels/Barrel005.png",
+      "width": 424,
+      "height": 26,
+      "recolor": true
+    },
+    {
+      "id": "Barrel006",
+      "name": "Barrel 006",
+      "category": "barrels",
+      "file": "parts/barrels/Barrel006.png",
+      "width": 317,
+      "height": 21,
+      "recolor": true
+    },
+    {
+      "id": "Barrel007",
+      "name": "Barrel 007",
+      "category": "barrels",
+      "file": "parts/barrels/Barrel007.png",
+      "width": 145,
+      "height": 22,
+      "recolor": true
+    },
+    {
+      "id": "Barrel008",
+      "name": "Barrel 008",
+      "category": "barrels",
+      "file": "parts/barrels/Barrel008.png",
+      "width": 490,
+      "height": 17,
+      "recolor": true
+    },
+    {
+      "id": "Barrel009",
+      "name": "Barrel 009",
+      "category": "barrels",
+      "file": "parts/barrels/Barrel009.png",
+      "width": 442,
+      "height": 17,
+      "recolor": true
+    },
+    {
+      "id": "Barrel010",
+      "name": "Barrel 010",
+      "category": "barrels",
+      "file": "parts/barrels/Barrel010.png",
+      "width": 398,
+      "height": 22,
+      "recolor": true
+    },
+    {
+      "id": "Barrel011",
+      "name": "Barrel 011",
+      "category": "barrels",
+      "file": "parts/barrels/Barrel011.png",
+      "width": 475,
+      "height": 22,
+      "recolor": true
+    },
+    {
+      "id": "Barrel012",
+      "name": "Barrel 012",
+      "category": "barrels",
+      "file": "parts/barrels/Barrel012.png",
+      "width": 314,
+      "height": 22,
+      "recolor": true
+    },
+    {
+      "id": "Barrel013",
+      "name": "Barrel 013",
+      "category": "barrels",
+      "file": "parts/barrels/Barrel013.png",
+      "width": 259,
+      "height": 35,
+      "recolor": true
+    },
+    {
+      "id": "Barrel014",
+      "name": "Barrel 014",
+      "category": "barrels",
+      "file": "parts/barrels/Barrel014.png",
+      "width": 313,
+      "height": 35,
+      "recolor": true
+    },
+    {
+      "id": "Barrel015",
+      "name": "Barrel 015",
+      "category": "barrels",
+      "file": "parts/barrels/Barrel015.png",
+      "width": 391,
+      "height": 35,
+      "recolor": true
+    },
+    {
+      "id": "Barrel016",
+      "name": "Barrel 016",
+      "category": "barrels",
+      "file": "parts/barrels/Barrel016.png",
+      "width": 208,
+      "height": 35,
+      "recolor": true
+    },
+    {
+      "id": "Barrel017",
+      "name": "Barrel 017",
+      "category": "barrels",
+      "file": "parts/barrels/Barrel017.png",
+      "width": 285,
+      "height": 35,
+      "recolor": true
+    },
+    {
+      "id": "Barrel018",
+      "name": "Barrel 018",
+      "category": "barrels",
+      "file": "parts/barrels/Barrel018.png",
+      "width": 361,
+      "height": 35,
+      "recolor": true
+    },
+    {
+      "id": "Barrel019",
+      "name": "Barrel 019",
+      "category": "barrels",
+      "file": "parts/barrels/Barrel019.png",
+      "width": 223,
+      "height": 26,
+      "recolor": true
+    },
+    {
+      "id": "Barrel020",
+      "name": "Barrel 020",
+      "category": "barrels",
+      "file": "parts/barrels/Barrel020.png",
+      "width": 515,
+      "height": 25,
+      "recolor": true
+    },
+    {
+      "id": "Barrel021",
+      "name": "Barrel 021",
+      "category": "barrels",
+      "file": "parts/barrels/Barrel021.png",
+      "width": 568,
+      "height": 26,
+      "recolor": true
+    },
+    {
+      "id": "Barrel022",
+      "name": "Barrel 022",
+      "category": "barrels",
+      "file": "parts/barrels/Barrel022.png",
+      "width": 410,
+      "height": 30,
+      "recolor": true
+    },
+    {
+      "id": "Barrel023",
+      "name": "Barrel 023",
+      "category": "barrels",
+      "file": "parts/barrels/Barrel023.png",
+      "width": 248,
+      "height": 30,
+      "recolor": true
+    },
+    {
+      "id": "Barrel024",
+      "name": "Barrel 024",
+      "category": "barrels",
+      "file": "parts/barrels/Barrel024.png",
+      "width": 184,
+      "height": 18,
+      "recolor": true
+    },
+    {
+      "id": "Barrel025",
+      "name": "Barrel 025",
+      "category": "barrels",
+      "file": "parts/barrels/Barrel025.png",
+      "width": 118,
+      "height": 18,
+      "recolor": true
+    },
+    {
+      "id": "Barrel026",
+      "name": "Barrel 026",
+      "category": "barrels",
+      "file": "parts/barrels/Barrel026.png",
+      "width": 266,
+      "height": 30,
+      "recolor": true
+    },
+    {
+      "id": "Barrel027",
+      "name": "Barrel 027",
+      "category": "barrels",
+      "file": "parts/barrels/Barrel027.png",
+      "width": 210,
+      "height": 32,
+      "recolor": true
+    },
+    {
+      "id": "Barrel028",
+      "name": "Barrel 028",
+      "category": "barrels",
+      "file": "parts/barrels/Barrel028.png",
+      "width": 301,
+      "height": 32,
+      "recolor": true
+    },
+    {
+      "id": "Barrel029",
+      "name": "Barrel 029",
+      "category": "barrels",
+      "file": "parts/barrels/Barrel029.png",
+      "width": 391,
+      "height": 32,
+      "recolor": true
+    },
+    {
+      "id": "Barrel030",
+      "name": "Barrel 030",
+      "category": "barrels",
+      "file": "parts/barrels/Barrel030.png",
+      "width": 310,
+      "height": 15,
+      "recolor": true
+    },
+    {
+      "id": "Barrel031",
+      "name": "Barrel 031",
+      "category": "barrels",
+      "file": "parts/barrels/Barrel031.png",
+      "width": 373,
+      "height": 28,
+      "recolor": true
+    },
+    {
+      "id": "Barrel032",
+      "name": "Barrel 032",
+      "category": "barrels",
+      "file": "parts/barrels/Barrel032.png",
+      "width": 190,
+      "height": 26,
+      "recolor": true
+    },
+    {
+      "id": "Barrel033",
+      "name": "Barrel 033",
+      "category": "barrels",
+      "file": "parts/barrels/Barrel033.png",
+      "width": 262,
+      "height": 26,
+      "recolor": true
+    },
+    {
+      "id": "Barrel034",
+      "name": "Barrel 034",
+      "category": "barrels",
+      "file": "parts/barrels/Barrel034.png",
+      "width": 397,
+      "height": 30,
+      "recolor": true
+    },
+    {
+      "id": "Barrel035",
+      "name": "Barrel 035",
+      "category": "barrels",
+      "file": "parts/barrels/Barrel035.png",
+      "width": 254,
+      "height": 17,
+      "recolor": true
+    },
+    {
+      "id": "Barrel036",
+      "name": "Barrel 036",
+      "category": "barrels",
+      "file": "parts/barrels/Barrel036.png",
+      "width": 328,
+      "height": 17,
+      "recolor": true
+    },
+    {
+      "id": "Barrel037",
+      "name": "Barrel 037",
+      "category": "barrels",
+      "file": "parts/barrels/Barrel037.png",
+      "width": 411,
+      "height": 17,
+      "recolor": true
+    },
+    {
+      "id": "Barrel038",
+      "name": "Barrel 038",
+      "category": "barrels",
+      "file": "parts/barrels/Barrel038.png",
+      "width": 353,
+      "height": 20,
+      "recolor": true
+    },
+    {
+      "id": "Barrel039",
+      "name": "Barrel 039",
+      "category": "barrels",
+      "file": "parts/barrels/Barrel039.png",
+      "width": 447,
+      "height": 20,
+      "recolor": true
+    },
+    {
+      "id": "Barrel040",
+      "name": "Barrel 040",
+      "category": "barrels",
+      "file": "parts/barrels/Barrel040.png",
+      "width": 388,
+      "height": 32,
+      "recolor": true
+    },
+    {
+      "id": "Barrel041",
+      "name": "Barrel 041",
+      "category": "barrels",
+      "file": "parts/barrels/Barrel041.png",
+      "width": 286,
+      "height": 38,
+      "recolor": true
+    },
+    {
+      "id": "Bayonet01",
+      "name": "Bayonet 01",
+      "category": "bayonets",
+      "file": "parts/bayonets/Bayonet01.png",
+      "width": 247,
+      "height": 63,
+      "recolor": true
+    },
+    {
+      "id": "Bayonet02",
+      "name": "Bayonet 02",
+      "category": "bayonets",
+      "file": "parts/bayonets/Bayonet02.png",
+      "width": 248,
+      "height": 67,
+      "recolor": true
+    },
+    {
+      "id": "Bayonet03",
+      "name": "Bayonet 03",
+      "category": "bayonets",
+      "file": "parts/bayonets/Bayonet03.png",
+      "width": 273,
+      "height": 63,
+      "recolor": true
+    },
+    {
+      "id": "Bayonet04",
+      "name": "Bayonet 04",
+      "category": "bayonets",
+      "file": "parts/bayonets/Bayonet04.png",
+      "width": 208,
+      "height": 51,
+      "recolor": true
+    },
+    {
+      "id": "Bayonet05",
+      "name": "Bayonet 05",
+      "category": "bayonets",
+      "file": "parts/bayonets/Bayonet05.png",
+      "width": 232,
+      "height": 65,
+      "recolor": true
+    },
+    {
+      "id": "Bayonet06",
+      "name": "Bayonet 06",
+      "category": "bayonets",
+      "file": "parts/bayonets/Bayonet06.png",
+      "width": 315,
+      "height": 65,
+      "recolor": true
+    },
+    {
+      "id": "Bolt001",
+      "name": "Bolt 001",
+      "category": "bolts",
+      "file": "parts/bolts/Bolt001.png",
+      "width": 150,
+      "height": 30,
+      "recolor": true
+    },
+    {
+      "id": "Bolt002",
+      "name": "Bolt 002",
+      "category": "bolts",
+      "file": "parts/bolts/Bolt002.png",
+      "width": 157,
+      "height": 32,
+      "recolor": true
+    },
+    {
+      "id": "Bolt003",
+      "name": "Bolt 003",
+      "category": "bolts",
+      "file": "parts/bolts/Bolt003.png",
+      "width": 157,
+      "height": 33,
+      "recolor": true
+    },
+    {
+      "id": "Bolt004",
+      "name": "Bolt 004",
+      "category": "bolts",
+      "file": "parts/bolts/Bolt004.png",
+      "width": 169,
+      "height": 33,
+      "recolor": true
+    },
+    {
+      "id": "Bolt005",
+      "name": "Bolt 005",
+      "category": "bolts",
+      "file": "parts/bolts/Bolt005.png",
+      "width": 211,
+      "height": 39,
+      "recolor": true
+    },
+    {
+      "id": "Bolt006",
+      "name": "Bolt 006",
+      "category": "bolts",
+      "file": "parts/bolts/Bolt006.png",
+      "width": 205,
+      "height": 39,
+      "recolor": true
+    },
+    {
+      "id": "Bolt007",
+      "name": "Bolt 007",
+      "category": "bolts",
+      "file": "parts/bolts/Bolt007.png",
+      "width": 141,
+      "height": 27,
+      "recolor": true
+    },
+    {
+      "id": "Bolt007B",
+      "name": "Bolt 007B",
+      "category": "bolts",
+      "file": "parts/bolts/Bolt007B.png",
+      "width": 26,
+      "height": 35,
+      "recolor": true
+    },
+    {
+      "id": "Bolt008",
+      "name": "Bolt 008",
+      "category": "bolts",
+      "file": "parts/bolts/Bolt008.png",
+      "width": 150,
+      "height": 30,
+      "recolor": true
+    },
+    {
+      "id": "Bolt009",
+      "name": "Bolt 009",
+      "category": "bolts",
+      "file": "parts/bolts/Bolt009.png",
+      "width": 169,
+      "height": 33,
+      "recolor": true
+    },
+    {
+      "id": "Bolt010",
+      "name": "Bolt 010",
+      "category": "bolts",
+      "file": "parts/bolts/Bolt010.png",
+      "width": 171,
+      "height": 26,
+      "recolor": true
+    },
+    {
+      "id": "Bolt010B",
+      "name": "Bolt 010B",
+      "category": "bolts",
+      "file": "parts/bolts/Bolt010B.png",
+      "width": 25,
+      "height": 85,
+      "recolor": true
+    },
+    {
+      "id": "Bolt011",
+      "name": "Bolt 011",
+      "category": "bolts",
+      "file": "parts/bolts/Bolt011.png",
+      "width": 85,
+      "height": 40,
+      "recolor": true
+    },
+    {
+      "id": "Bolt011B",
+      "name": "Bolt 011B",
+      "category": "bolts",
+      "file": "parts/bolts/Bolt011B.png",
+      "width": 14,
+      "height": 22,
+      "recolor": true
+    },
+    {
+      "id": "Bolt012",
+      "name": "Bolt 012",
+      "category": "bolts",
+      "file": "parts/bolts/Bolt012.png",
+      "width": 84,
+      "height": 36,
+      "recolor": true
+    },
+    {
+      "id": "Bolt013",
+      "name": "Bolt 013",
+      "category": "bolts",
+      "file": "parts/bolts/Bolt013.png",
+      "width": 104,
+      "height": 32,
+      "recolor": true
+    },
+    {
+      "id": "Bolt014",
+      "name": "Bolt 014",
+      "category": "bolts",
+      "file": "parts/bolts/Bolt014.png",
+      "width": 147,
+      "height": 41,
+      "recolor": true
+    },
+    {
+      "id": "Bolt015",
+      "name": "Bolt 015",
+      "category": "bolts",
+      "file": "parts/bolts/Bolt015.png",
+      "width": 76,
+      "height": 24,
+      "recolor": true
+    },
+    {
+      "id": "Bolt016",
+      "name": "Bolt 016",
+      "category": "bolts",
+      "file": "parts/bolts/Bolt016.png",
+      "width": 78,
+      "height": 18,
+      "recolor": true
+    },
+    {
+      "id": "BufferTube01",
+      "name": "Buffer Tube 01",
+      "category": "bolts",
+      "file": "parts/bolts/BufferTube01.png",
+      "width": 139,
+      "height": 30,
+      "recolor": true
+    },
+    {
+      "id": "BufferTube02",
+      "name": "Buffer Tube 02",
+      "category": "bolts",
+      "file": "parts/bolts/BufferTube02.png",
+      "width": 175,
+      "height": 37,
+      "recolor": true
+    },
+    {
+      "id": "BufferTube03",
+      "name": "Buffer Tube 03",
+      "category": "bolts",
+      "file": "parts/bolts/BufferTube03.png",
+      "width": 139,
+      "height": 33,
+      "recolor": true
+    },
+    {
+      "id": "BufferTube04",
+      "name": "Buffer Tube 04",
+      "category": "bolts",
+      "file": "parts/bolts/BufferTube04.png",
+      "width": 98,
+      "height": 32,
+      "recolor": true
+    },
+    {
+      "id": "ChargingHandle01",
+      "name": "Charging Handle 01",
+      "category": "bolts",
+      "file": "parts/bolts/ChargingHandle01.png",
+      "width": 75,
+      "height": 22,
+      "recolor": true
+    },
+    {
+      "id": "TriggerAsm01",
+      "name": "Trigger Asm 01",
+      "category": "bolts",
+      "file": "parts/bolts/TriggerAsm01.png",
+      "width": 87,
+      "height": 84,
+      "recolor": true
+    },
+    {
+      "id": "TriggerAsm02",
+      "name": "Trigger Asm 02",
+      "category": "bolts",
+      "file": "parts/bolts/TriggerAsm02.png",
+      "width": 138,
+      "height": 51,
+      "recolor": true
+    },
+    {
+      "id": "Shape01",
+      "name": "Shape 01",
+      "category": "decals",
+      "file": "parts/decals/Shape01.png",
+      "width": 33,
+      "height": 33,
+      "recolor": true
+    },
+    {
+      "id": "Shape02",
+      "name": "Shape 02",
+      "category": "decals",
+      "file": "parts/decals/Shape02.png",
+      "width": 33,
+      "height": 33,
+      "recolor": true
+    },
+    {
+      "id": "Shape03",
+      "name": "Shape 03",
+      "category": "decals",
+      "file": "parts/decals/Shape03.png",
+      "width": 33,
+      "height": 33,
+      "recolor": true
+    },
+    {
+      "id": "Shape04",
+      "name": "Shape 04",
+      "category": "decals",
+      "file": "parts/decals/Shape04.png",
+      "width": 98,
+      "height": 33,
+      "recolor": true
+    },
+    {
+      "id": "Shape05",
+      "name": "Shape 05",
+      "category": "decals",
+      "file": "parts/decals/Shape05.png",
+      "width": 98,
+      "height": 33,
+      "recolor": true
+    },
+    {
+      "id": "Shape06",
+      "name": "Shape 06",
+      "category": "decals",
+      "file": "parts/decals/Shape06.png",
+      "width": 98,
+      "height": 33,
+      "recolor": true
+    },
+    {
+      "id": "Shape07",
+      "name": "Shape 07",
+      "category": "decals",
+      "file": "parts/decals/Shape07.png",
+      "width": 196,
+      "height": 33,
+      "recolor": true
+    },
+    {
+      "id": "Shape08",
+      "name": "Shape 08",
+      "category": "decals",
+      "file": "parts/decals/Shape08.png",
+      "width": 196,
+      "height": 33,
+      "recolor": true
+    },
+    {
+      "id": "Shape09",
+      "name": "Shape 09",
+      "category": "decals",
+      "file": "parts/decals/Shape09.png",
+      "width": 196,
+      "height": 33,
+      "recolor": true
+    },
+    {
+      "id": "Shape10",
+      "name": "Shape 10",
+      "category": "decals",
+      "file": "parts/decals/Shape10.png",
+      "width": 33,
+      "height": 33,
+      "recolor": true
+    },
+    {
+      "id": "Shape11",
+      "name": "Shape 11",
+      "category": "decals",
+      "file": "parts/decals/Shape11.png",
+      "width": 33,
+      "height": 33,
+      "recolor": true
+    },
+    {
+      "id": "Shape12",
+      "name": "Shape 12",
+      "category": "decals",
+      "file": "parts/decals/Shape12.png",
+      "width": 33,
+      "height": 33,
+      "recolor": true
+    },
+    {
+      "id": "Shape13",
+      "name": "Shape 13",
+      "category": "decals",
+      "file": "parts/decals/Shape13.png",
+      "width": 33,
+      "height": 33,
+      "recolor": true
+    },
+    {
+      "id": "Shape14",
+      "name": "Shape 14",
+      "category": "decals",
+      "file": "parts/decals/Shape14.png",
+      "width": 33,
+      "height": 33,
+      "recolor": true
+    },
+    {
+      "id": "Shape15",
+      "name": "Shape 15",
+      "category": "decals",
+      "file": "parts/decals/Shape15.png",
+      "width": 33,
+      "height": 33,
+      "recolor": true
+    },
+    {
+      "id": "Shape16",
+      "name": "Shape 16",
+      "category": "decals",
+      "file": "parts/decals/Shape16.png",
+      "width": 33,
+      "height": 33,
+      "recolor": true
+    },
+    {
+      "id": "Shape17",
+      "name": "Shape 17",
+      "category": "decals",
+      "file": "parts/decals/Shape17.png",
+      "width": 33,
+      "height": 33,
+      "recolor": true
+    },
+    {
+      "id": "Shape18",
+      "name": "Shape 18",
+      "category": "decals",
+      "file": "parts/decals/Shape18.png",
+      "width": 33,
+      "height": 33,
+      "recolor": true
+    },
+    {
+      "id": "Shape19",
+      "name": "Shape 19",
+      "category": "decals",
+      "file": "parts/decals/Shape19.png",
+      "width": 33,
+      "height": 33,
+      "recolor": true
+    },
+    {
+      "id": "Shape20",
+      "name": "Shape 20",
+      "category": "decals",
+      "file": "parts/decals/Shape20.png",
+      "width": 33,
+      "height": 33,
+      "recolor": true
+    },
+    {
+      "id": "Shape21",
+      "name": "Shape 21",
+      "category": "decals",
+      "file": "parts/decals/Shape21.png",
+      "width": 33,
+      "height": 33,
+      "recolor": true
+    },
+    {
+      "id": "Strip01",
+      "name": "Strip 01",
+      "category": "decals",
+      "file": "parts/decals/Strip01.png",
+      "width": 25,
+      "height": 4,
+      "recolor": true
+    },
+    {
+      "id": "Strip02",
+      "name": "Strip 02",
+      "category": "decals",
+      "file": "parts/decals/Strip02.png",
+      "width": 25,
+      "height": 8,
+      "recolor": true
+    },
+    {
+      "id": "Strip03",
+      "name": "Strip 03",
+      "category": "decals",
+      "file": "parts/decals/Strip03.png",
+      "width": 25,
+      "height": 17,
+      "recolor": true
+    },
+    {
+      "id": "Strip04",
+      "name": "Strip 04",
+      "category": "decals",
+      "file": "parts/decals/Strip04.png",
+      "width": 25,
+      "height": 11,
+      "recolor": true
+    },
+    {
+      "id": "Strip05",
+      "name": "Strip 05",
+      "category": "decals",
+      "file": "parts/decals/Strip05.png",
+      "width": 25,
+      "height": 5,
+      "recolor": true
+    },
+    {
+      "id": "Strip06",
+      "name": "Strip 06",
+      "category": "decals",
+      "file": "parts/decals/Strip06.png",
+      "width": 25,
+      "height": 50,
+      "recolor": true
+    },
+    {
+      "id": "Strip07",
+      "name": "Strip 07",
+      "category": "decals",
+      "file": "parts/decals/Strip07.png",
+      "width": 25,
+      "height": 50,
+      "recolor": true
+    },
+    {
+      "id": "Strip08",
+      "name": "Strip 08",
+      "category": "decals",
+      "file": "parts/decals/Strip08.png",
+      "width": 25,
+      "height": 50,
+      "recolor": true
+    },
+    {
+      "id": "Strip09",
+      "name": "Strip 09",
+      "category": "decals",
+      "file": "parts/decals/Strip09.png",
+      "width": 25,
+      "height": 50,
+      "recolor": true
+    },
+    {
+      "id": "Strip10",
+      "name": "Strip 10",
+      "category": "decals",
+      "file": "parts/decals/Strip10.png",
+      "width": 25,
+      "height": 50,
+      "recolor": true
+    },
+    {
+      "id": "Strip12",
+      "name": "Strip 12",
+      "category": "decals",
+      "file": "parts/decals/Strip12.png",
+      "width": 25,
+      "height": 25,
+      "recolor": true
+    },
+    {
+      "id": "Strip13",
+      "name": "Strip 13",
+      "category": "decals",
+      "file": "parts/decals/Strip13.png",
+      "width": 25,
+      "height": 25,
+      "recolor": true
+    },
+    {
+      "id": "Strip14",
+      "name": "Strip 14",
+      "category": "decals",
+      "file": "parts/decals/Strip14.png",
+      "width": 25,
+      "height": 25,
+      "recolor": true
+    },
+    {
+      "id": "Strip15",
+      "name": "Strip 15",
+      "category": "decals",
+      "file": "parts/decals/Strip15.png",
+      "width": 25,
+      "height": 25,
+      "recolor": true
+    },
+    {
+      "id": "Strip17",
+      "name": "Strip 17",
+      "category": "decals",
+      "file": "parts/decals/Strip17.png",
+      "width": 25,
+      "height": 10,
+      "recolor": true
+    },
+    {
+      "id": "Strip18",
+      "name": "Strip 18",
+      "category": "decals",
+      "file": "parts/decals/Strip18.png",
+      "width": 25,
+      "height": 10,
+      "recolor": true
+    },
+    {
+      "id": "Strip19",
+      "name": "Strip 19",
+      "category": "decals",
+      "file": "parts/decals/Strip19.png",
+      "width": 25,
+      "height": 10,
+      "recolor": true
+    },
+    {
+      "id": "Strip20",
+      "name": "Strip 20",
+      "category": "decals",
+      "file": "parts/decals/Strip20.png",
+      "width": 25,
+      "height": 11,
+      "recolor": true
+    },
+    {
+      "id": "Strip21",
+      "name": "Strip 21",
+      "category": "decals",
+      "file": "parts/decals/Strip21.png",
+      "width": 25,
+      "height": 13,
+      "recolor": true
+    },
+    {
+      "id": "Strip22",
+      "name": "Strip 22",
+      "category": "decals",
+      "file": "parts/decals/Strip22.png",
+      "width": 26,
+      "height": 21,
+      "recolor": true
+    },
+    {
+      "id": "Strip23",
+      "name": "Strip 23",
+      "category": "decals",
+      "file": "parts/decals/Strip23.png",
+      "width": 25,
+      "height": 8,
+      "recolor": true
+    },
+    {
+      "id": "Strip24",
+      "name": "Strip 24",
+      "category": "decals",
+      "file": "parts/decals/Strip24.png",
+      "width": 25,
+      "height": 9,
+      "recolor": true
+    },
+    {
+      "id": "Strip25",
+      "name": "Strip 25",
+      "category": "decals",
+      "file": "parts/decals/Strip25.png",
+      "width": 25,
+      "height": 11,
+      "recolor": true
+    },
+    {
+      "id": "Strip26",
+      "name": "Strip 26",
+      "category": "decals",
+      "file": "parts/decals/Strip26.png",
+      "width": 26,
+      "height": 6,
+      "recolor": true
+    },
+    {
+      "id": "Strip27",
+      "name": "Strip 27",
+      "category": "decals",
+      "file": "parts/decals/Strip27.png",
+      "width": 25,
+      "height": 13,
+      "recolor": true
+    },
+    {
+      "id": "Strip28",
+      "name": "Strip 28",
+      "category": "decals",
+      "file": "parts/decals/Strip28.png",
+      "width": 25,
+      "height": 24,
+      "recolor": true
+    },
+    {
+      "id": "Strips",
+      "name": "Strips",
+      "category": "decals",
+      "file": "parts/decals/Strips.png",
+      "width": 141,
+      "height": 161,
+      "recolor": true
+    },
+    {
+      "id": "DeltaRing01",
+      "name": "Delta Ring 01",
+      "category": "gas",
+      "file": "parts/gas/DeltaRing01.png",
+      "width": 14,
+      "height": 46,
+      "recolor": true
+    },
+    {
+      "id": "DeltaRing02",
+      "name": "Delta Ring 02",
+      "category": "gas",
+      "file": "parts/gas/DeltaRing02.png",
+      "width": 5,
+      "height": 38,
+      "recolor": true
+    },
+    {
+      "id": "DeltaRing03",
+      "name": "Delta Ring 03",
+      "category": "gas",
+      "file": "parts/gas/DeltaRing03.png",
+      "width": 15,
+      "height": 42,
+      "recolor": true
+    },
+    {
+      "id": "DeltaRing04",
+      "name": "Delta Ring 04",
+      "category": "gas",
+      "file": "parts/gas/DeltaRing04.png",
+      "width": 5,
+      "height": 38,
+      "recolor": true
+    },
+    {
+      "id": "DeltaRing05",
+      "name": "Delta Ring 05",
+      "category": "gas",
+      "file": "parts/gas/DeltaRing05.png",
+      "width": 7,
+      "height": 44,
+      "recolor": true
+    },
+    {
+      "id": "GasBlock01",
+      "name": "Gas Block 01",
+      "category": "gas",
+      "file": "parts/gas/GasBlock01.png",
+      "width": 25,
+      "height": 32,
+      "recolor": true
+    },
+    {
+      "id": "GasBlock02",
+      "name": "Gas Block 02",
+      "category": "gas",
+      "file": "parts/gas/GasBlock02.png",
+      "width": 45,
+      "height": 44,
+      "recolor": true
+    },
+    {
+      "id": "GasBlock03",
+      "name": "Gas Block 03",
+      "category": "gas",
+      "file": "parts/gas/GasBlock03.png",
+      "width": 24,
+      "height": 41,
+      "recolor": true
+    },
+    {
+      "id": "GasBlock04",
+      "name": "Gas Block 04",
+      "category": "gas",
+      "file": "parts/gas/GasBlock04.png",
+      "width": 40,
+      "height": 44,
+      "recolor": true
+    },
+    {
+      "id": "GasBlock05",
+      "name": "Gas Block 05",
+      "category": "gas",
+      "file": "parts/gas/GasBlock05.png",
+      "width": 64,
+      "height": 32,
+      "recolor": true
+    },
+    {
+      "id": "GasBlock06",
+      "name": "Gas Block 06",
+      "category": "gas",
+      "file": "parts/gas/GasBlock06.png",
+      "width": 43,
+      "height": 40,
+      "recolor": true
+    },
+    {
+      "id": "GasBlock07",
+      "name": "Gas Block 07",
+      "category": "gas",
+      "file": "parts/gas/GasBlock07.png",
+      "width": 42,
+      "height": 43,
+      "recolor": true
+    },
+    {
+      "id": "GasBlock08",
+      "name": "Gas Block 08",
+      "category": "gas",
+      "file": "parts/gas/GasBlock08.png",
+      "width": 22,
+      "height": 33,
+      "recolor": true
+    },
+    {
+      "id": "GasBlock09",
+      "name": "Gas Block 09",
+      "category": "gas",
+      "file": "parts/gas/GasBlock09.png",
+      "width": 45,
+      "height": 38,
+      "recolor": true
+    },
+    {
+      "id": "GasBlock10",
+      "name": "Gas Block 10",
+      "category": "gas",
+      "file": "parts/gas/GasBlock10.png",
+      "width": 59,
+      "height": 38,
+      "recolor": true
+    },
+    {
+      "id": "GasBlock11",
+      "name": "Gas Block 11",
+      "category": "gas",
+      "file": "parts/gas/GasBlock11.png",
+      "width": 30,
+      "height": 41,
+      "recolor": true
+    },
+    {
+      "id": "GasBlock12",
+      "name": "Gas Block 12",
+      "category": "gas",
+      "file": "parts/gas/GasBlock12.png",
+      "width": 84,
+      "height": 32,
+      "recolor": true
+    },
+    {
+      "id": "GasBlock12A",
+      "name": "Gas Block 12A",
+      "category": "gas",
+      "file": "parts/gas/GasBlock12A.png",
+      "width": 17,
+      "height": 11,
+      "recolor": true
+    },
+    {
+      "id": "GasBlock12B",
+      "name": "Gas Block 12B",
+      "category": "gas",
+      "file": "parts/gas/GasBlock12B.png",
+      "width": 8,
+      "height": 32,
+      "recolor": true
+    },
+    {
+      "id": "GasBlock13",
+      "name": "Gas Block 13",
+      "category": "gas",
+      "file": "parts/gas/GasBlock13.png",
+      "width": 44,
+      "height": 52,
+      "recolor": true
+    },
+    {
+      "id": "GasBlock14",
+      "name": "Gas Block 14",
+      "category": "gas",
+      "file": "parts/gas/GasBlock14.png",
+      "width": 24,
+      "height": 51,
+      "recolor": true
+    },
+    {
+      "id": "GasTube01",
+      "name": "Gas Tube 01",
+      "category": "gas",
+      "file": "parts/gas/GasTube01.png",
+      "width": 196,
+      "height": 8,
+      "recolor": true
+    },
+    {
+      "id": "GasTube02",
+      "name": "Gas Tube 02",
+      "category": "gas",
+      "file": "parts/gas/GasTube02.png",
+      "width": 290,
+      "height": 8,
+      "recolor": true
+    },
+    {
+      "id": "GasTube03",
+      "name": "Gas Tube 03",
+      "category": "gas",
+      "file": "parts/gas/GasTube03.png",
+      "width": 138,
+      "height": 27,
+      "recolor": true
+    },
+    {
+      "id": "GasTube04",
+      "name": "Gas Tube 04",
+      "category": "gas",
+      "file": "parts/gas/GasTube04.png",
+      "width": 100,
+      "height": 27,
+      "recolor": true
+    },
+    {
+      "id": "GasTube05",
+      "name": "Gas Tube 05",
+      "category": "gas",
+      "file": "parts/gas/GasTube05.png",
+      "width": 238,
+      "height": 13,
+      "recolor": true
+    },
+    {
+      "id": "GasTube06",
+      "name": "Gas Tube 06",
+      "category": "gas",
+      "file": "parts/gas/GasTube06.png",
+      "width": 290,
+      "height": 8,
+      "recolor": true
+    },
+    {
+      "id": "GasTube07",
+      "name": "Gas Tube 07",
+      "category": "gas",
+      "file": "parts/gas/GasTube07.png",
+      "width": 191,
+      "height": 11,
+      "recolor": true
+    },
+    {
+      "id": "GasTube08",
+      "name": "Gas Tube 08",
+      "category": "gas",
+      "file": "parts/gas/GasTube08.png",
+      "width": 157,
+      "height": 15,
+      "recolor": true
+    },
+    {
+      "id": "GasTube09",
+      "name": "Gas Tube 09",
+      "category": "gas",
+      "file": "parts/gas/GasTube09.png",
+      "width": 282,
+      "height": 25,
+      "recolor": true
+    },
+    {
+      "id": "GasTube10",
+      "name": "Gas Tube 10",
+      "category": "gas",
+      "file": "parts/gas/GasTube10.png",
+      "width": 174,
+      "height": 11,
+      "recolor": true
+    },
+    {
+      "id": "GasTube11",
+      "name": "Gas Tube 11",
+      "category": "gas",
+      "file": "parts/gas/GasTube11.png",
+      "width": 209,
+      "height": 11,
+      "recolor": true
+    },
+    {
+      "id": "GasTube12",
+      "name": "Gas Tube 12",
+      "category": "gas",
+      "file": "parts/gas/GasTube12.png",
+      "width": 259,
+      "height": 11,
+      "recolor": true
+    },
+    {
+      "id": "GasTube13A",
+      "name": "Gas Tube 13A",
+      "category": "gas",
+      "file": "parts/gas/GasTube13A.png",
+      "width": 271,
+      "height": 40,
+      "recolor": true
+    },
+    {
+      "id": "GasTube13B",
+      "name": "Gas Tube 13B",
+      "category": "gas",
+      "file": "parts/gas/GasTube13B.png",
+      "width": 236,
+      "height": 11,
+      "recolor": true
+    },
+    {
+      "id": "GasTube14",
+      "name": "Gas Tube 14",
+      "category": "gas",
+      "file": "parts/gas/GasTube14.png",
+      "width": 214,
+      "height": 20,
+      "recolor": true
+    },
+    {
+      "id": "Foregrip001",
+      "name": "Foregrip 001",
+      "category": "grips",
+      "file": "parts/grips/Foregrip001.png",
+      "width": 43,
+      "height": 99,
+      "recolor": true
+    },
+    {
+      "id": "Foregrip002",
+      "name": "Foregrip 002",
+      "category": "grips",
+      "file": "parts/grips/Foregrip002.png",
+      "width": 39,
+      "height": 99,
+      "recolor": true
+    },
+    {
+      "id": "Foregrip003",
+      "name": "Foregrip 003",
+      "category": "grips",
+      "file": "parts/grips/Foregrip003.png",
+      "width": 39,
+      "height": 72,
+      "recolor": true
+    },
+    {
+      "id": "Foregrip004",
+      "name": "Foregrip 004",
+      "category": "grips",
+      "file": "parts/grips/Foregrip004.png",
+      "width": 39,
+      "height": 106,
+      "recolor": true
+    },
+    {
+      "id": "Foregrip004A",
+      "name": "Foregrip 004A",
+      "category": "grips",
+      "file": "parts/grips/Foregrip004A.png",
+      "width": 39,
+      "height": 62,
+      "recolor": true
+    },
+    {
+      "id": "Foregrip004B",
+      "name": "Foregrip 004B",
+      "category": "grips",
+      "file": "parts/grips/Foregrip004B.png",
+      "width": 31,
+      "height": 47,
+      "recolor": true
+    },
+    {
+      "id": "Foregrip004C",
+      "name": "Foregrip 004C",
+      "category": "grips",
+      "file": "parts/grips/Foregrip004C.png",
+      "width": 27,
+      "height": 29,
+      "recolor": true
+    },
+    {
+      "id": "Foregrip005",
+      "name": "Foregrip 005",
+      "category": "grips",
+      "file": "parts/grips/Foregrip005.png",
+      "width": 79,
+      "height": 63,
+      "recolor": true
+    },
+    {
+      "id": "Foregrip006",
+      "name": "Foregrip 006",
+      "category": "grips",
+      "file": "parts/grips/Foregrip006.png",
+      "width": 55,
+      "height": 103,
+      "recolor": true
+    },
+    {
+      "id": "Foregrip007",
+      "name": "Foregrip 007",
+      "category": "grips",
+      "file": "parts/grips/Foregrip007.png",
+      "width": 79,
+      "height": 101,
+      "recolor": true
+    },
+    {
+      "id": "Foregrip008",
+      "name": "Foregrip 008",
+      "category": "grips",
+      "file": "parts/grips/Foregrip008.png",
+      "width": 43,
+      "height": 96,
+      "recolor": true
+    },
+    {
+      "id": "Foregrip009",
+      "name": "Foregrip 009",
+      "category": "grips",
+      "file": "parts/grips/Foregrip009.png",
+      "width": 113,
+      "height": 49,
+      "recolor": true
+    },
+    {
+      "id": "Foregrip010",
+      "name": "Foregrip 010",
+      "category": "grips",
+      "file": "parts/grips/Foregrip010.png",
+      "width": 45,
+      "height": 88,
+      "recolor": true
+    },
+    {
+      "id": "Foregrip010A",
+      "name": "Foregrip 010A",
+      "category": "grips",
+      "file": "parts/grips/Foregrip010A.png",
+      "width": 25,
+      "height": 75,
+      "recolor": true
+    },
+    {
+      "id": "Foregrip010B",
+      "name": "Foregrip 010B",
+      "category": "grips",
+      "file": "parts/grips/Foregrip010B.png",
+      "width": 45,
+      "height": 35,
+      "recolor": true
+    },
+    {
+      "id": "Foregrip011",
+      "name": "Foregrip 011",
+      "category": "grips",
+      "file": "parts/grips/Foregrip011.png",
+      "width": 36,
+      "height": 66,
+      "recolor": true
+    },
+    {
+      "id": "Foregrip012",
+      "name": "Foregrip 012",
+      "category": "grips",
+      "file": "parts/grips/Foregrip012.png",
+      "width": 36,
+      "height": 71,
+      "recolor": true
+    },
+    {
+      "id": "Foregrip013",
+      "name": "Foregrip 013",
+      "category": "grips",
+      "file": "parts/grips/Foregrip013.png",
+      "width": 36,
+      "height": 95,
+      "recolor": true
+    },
+    {
+      "id": "Foregrip014",
+      "name": "Foregrip 014",
+      "category": "grips",
+      "file": "parts/grips/Foregrip014.png",
+      "width": 31,
+      "height": 95,
+      "recolor": true
+    },
+    {
+      "id": "Foregrip015",
+      "name": "Foregrip 015",
+      "category": "grips",
+      "file": "parts/grips/Foregrip015.png",
+      "width": 151,
+      "height": 123,
+      "recolor": true
+    },
+    {
+      "id": "Foregrip015A",
+      "name": "Foregrip 015A",
+      "category": "grips",
+      "file": "parts/grips/Foregrip015A.png",
+      "width": 116,
+      "height": 123,
+      "recolor": true
+    },
+    {
+      "id": "PGrip001",
+      "name": "P Grip 001",
+      "category": "grips",
+      "file": "parts/grips/PGrip001.png",
+      "width": 69,
+      "height": 79,
+      "recolor": true
+    },
+    {
+      "id": "PGrip002",
+      "name": "P Grip 002",
+      "category": "grips",
+      "file": "parts/grips/PGrip002.png",
+      "width": 55,
+      "height": 83,
+      "recolor": true
+    },
+    {
+      "id": "PGrip003",
+      "name": "P Grip 003",
+      "category": "grips",
+      "file": "parts/grips/PGrip003.png",
+      "width": 64,
+      "height": 92,
+      "recolor": true
+    },
+    {
+      "id": "PGrip004",
+      "name": "P Grip 004",
+      "category": "grips",
+      "file": "parts/grips/PGrip004.png",
+      "width": 78,
+      "height": 78,
+      "recolor": true
+    },
+    {
+      "id": "PGrip005",
+      "name": "P Grip 005",
+      "category": "grips",
+      "file": "parts/grips/PGrip005.png",
+      "width": 55,
+      "height": 80,
+      "recolor": true
+    },
+    {
+      "id": "PGrip006",
+      "name": "P Grip 006",
+      "category": "grips",
+      "file": "parts/grips/PGrip006.png",
+      "width": 64,
+      "height": 92,
+      "recolor": true
+    },
+    {
+      "id": "PGrip007",
+      "name": "P Grip 007",
+      "category": "grips",
+      "file": "parts/grips/PGrip007.png",
+      "width": 69,
+      "height": 97,
+      "recolor": true
+    },
+    {
+      "id": "PGrip008",
+      "name": "P Grip 008",
+      "category": "grips",
+      "file": "parts/grips/PGrip008.png",
+      "width": 62,
+      "height": 99,
+      "recolor": true
+    },
+    {
+      "id": "PGrip009",
+      "name": "P Grip 009",
+      "category": "grips",
+      "file": "parts/grips/PGrip009.png",
+      "width": 62,
+      "height": 99,
+      "recolor": true
+    },
+    {
+      "id": "PGrip010",
+      "name": "P Grip 010",
+      "category": "grips",
+      "file": "parts/grips/PGrip010.png",
+      "width": 64,
+      "height": 87,
+      "recolor": true
+    },
+    {
+      "id": "PGrip011",
+      "name": "P Grip 011",
+      "category": "grips",
+      "file": "parts/grips/PGrip011.png",
+      "width": 78,
+      "height": 91,
+      "recolor": true
+    },
+    {
+      "id": "PGrip012",
+      "name": "P Grip 012",
+      "category": "grips",
+      "file": "parts/grips/PGrip012.png",
+      "width": 76,
+      "height": 92,
+      "recolor": true
+    },
+    {
+      "id": "Handguard001",
+      "name": "Handguard 001",
+      "category": "handguards",
+      "file": "parts/handguards/Handguard001.png",
+      "width": 247,
+      "height": 52,
+      "recolor": true
+    },
+    {
+      "id": "Handguard002",
+      "name": "Handguard 002",
+      "category": "handguards",
+      "file": "parts/handguards/Handguard002.png",
+      "width": 133,
+      "height": 49,
+      "recolor": true
+    },
+    {
+      "id": "Handguard002Down",
+      "name": "Handguard 002Down",
+      "category": "handguards",
+      "file": "parts/handguards/Handguard002Down.png",
+      "width": 133,
+      "height": 25,
+      "recolor": true
+    },
+    {
+      "id": "Handguard002Up",
+      "name": "Handguard 002Up",
+      "category": "handguards",
+      "file": "parts/handguards/Handguard002Up.png",
+      "width": 133,
+      "height": 25,
+      "recolor": true
+    },
+    {
+      "id": "Handguard003",
+      "name": "Handguard 003",
+      "category": "handguards",
+      "file": "parts/handguards/Handguard003.png",
+      "width": 149,
+      "height": 51,
+      "recolor": true
+    },
+    {
+      "id": "Handguard003Down",
+      "name": "Handguard 003Down",
+      "category": "handguards",
+      "file": "parts/handguards/Handguard003Down.png",
+      "width": 136,
+      "height": 24,
+      "recolor": true
+    },
+    {
+      "id": "Handguard003Up",
+      "name": "Handguard 003Up",
+      "category": "handguards",
+      "file": "parts/handguards/Handguard003Up.png",
+      "width": 149,
+      "height": 43,
+      "recolor": true
+    },
+    {
+      "id": "Handguard004",
+      "name": "Handguard 004",
+      "category": "handguards",
+      "file": "parts/handguards/Handguard004.png",
+      "width": 126,
+      "height": 59,
+      "recolor": true
+    },
+    {
+      "id": "Handguard004Down",
+      "name": "Handguard 004Down",
+      "category": "handguards",
+      "file": "parts/handguards/Handguard004Down.png",
+      "width": 126,
+      "height": 38,
+      "recolor": true
+    },
+    {
+      "id": "Handguard004Up",
+      "name": "Handguard 004Up",
+      "category": "handguards",
+      "file": "parts/handguards/Handguard004Up.png",
+      "width": 93,
+      "height": 22,
+      "recolor": true
+    },
+    {
+      "id": "Handguard005",
+      "name": "Handguard 005",
+      "category": "handguards",
+      "file": "parts/handguards/Handguard005.png",
+      "width": 126,
+      "height": 59,
+      "recolor": true
+    },
+    {
+      "id": "Handguard005Down",
+      "name": "Handguard 005Down",
+      "category": "handguards",
+      "file": "parts/handguards/Handguard005Down.png",
+      "width": 125,
+      "height": 37,
+      "recolor": true
+    },
+    {
+      "id": "Handguard005Up",
+      "name": "Handguard 005Up",
+      "category": "handguards",
+      "file": "parts/handguards/Handguard005Up.png",
+      "width": 90,
+      "height": 23,
+      "recolor": true
+    },
+    {
+      "id": "Handguard006",
+      "name": "Handguard 006",
+      "category": "handguards",
+      "file": "parts/handguards/Handguard006.png",
+      "width": 101,
+      "height": 59,
+      "recolor": true
+    },
+    {
+      "id": "Handguard006Down",
+      "name": "Handguard 006Down",
+      "category": "handguards",
+      "file": "parts/handguards/Handguard006Down.png",
+      "width": 101,
+      "height": 40,
+      "recolor": true
+    },
+    {
+      "id": "Handguard006Up",
+      "name": "Handguard 006Up",
+      "category": "handguards",
+      "file": "parts/handguards/Handguard006Up.png",
+      "width": 90,
+      "height": 21,
+      "recolor": true
+    },
+    {
+      "id": "Handguard007",
+      "name": "Handguard 007",
+      "category": "handguards",
+      "file": "parts/handguards/Handguard007.png",
+      "width": 101,
+      "height": 60,
+      "recolor": true
+    },
+    {
+      "id": "Handguard007Down",
+      "name": "Handguard 007Down",
+      "category": "handguards",
+      "file": "parts/handguards/Handguard007Down.png",
+      "width": 101,
+      "height": 40,
+      "recolor": true
+    },
+    {
+      "id": "Handguard008",
+      "name": "Handguard 008",
+      "category": "handguards",
+      "file": "parts/handguards/Handguard008.png",
+      "width": 228,
+      "height": 54,
+      "recolor": true
+    },
+    {
+      "id": "Handguard009",
+      "name": "Handguard 009",
+      "category": "handguards",
+      "file": "parts/handguards/Handguard009.png",
+      "width": 326,
+      "height": 112,
+      "recolor": true
+    },
+    {
+      "id": "Handguard009A",
+      "name": "Handguard 009A",
+      "category": "handguards",
+      "file": "parts/handguards/Handguard009A.png",
+      "width": 289,
+      "height": 49,
+      "recolor": true
+    },
+    {
+      "id": "Handguard009B",
+      "name": "Handguard 009B",
+      "category": "handguards",
+      "file": "parts/handguards/Handguard009B.png",
+      "width": 52,
+      "height": 60,
+      "recolor": true
+    },
+    {
+      "id": "Handguard009C",
+      "name": "Handguard 009C",
+      "category": "handguards",
+      "file": "parts/handguards/Handguard009C.png",
+      "width": 14,
+      "height": 58,
+      "recolor": true
+    },
+    {
+      "id": "Handguard009D",
+      "name": "Handguard 009D",
+      "category": "handguards",
+      "file": "parts/handguards/Handguard009D.png",
+      "width": 190,
+      "height": 63,
+      "recolor": true
+    },
+    {
+      "id": "Handguard010",
+      "name": "Handguard 010",
+      "category": "handguards",
+      "file": "parts/handguards/Handguard010.png",
+      "width": 130,
+      "height": 42,
+      "recolor": true
+    },
+    {
+      "id": "Handguard011",
+      "name": "Handguard 011",
+      "category": "handguards",
+      "file": "parts/handguards/Handguard011.png",
+      "width": 200,
+      "height": 53,
+      "recolor": true
+    },
+    {
+      "id": "Handguard011A",
+      "name": "Handguard 011A",
+      "category": "handguards",
+      "file": "parts/handguards/Handguard011A.png",
+      "width": 130,
+      "height": 51,
+      "recolor": true
+    },
+    {
+      "id": "Handguard012",
+      "name": "Handguard 012",
+      "category": "handguards",
+      "file": "parts/handguards/Handguard012.png",
+      "width": 62,
+      "height": 50,
+      "recolor": true
+    },
+    {
+      "id": "Handguard013",
+      "name": "Handguard 013",
+      "category": "handguards",
+      "file": "parts/handguards/Handguard013.png",
+      "width": 62,
+      "height": 88,
+      "recolor": true
+    },
+    {
+      "id": "Handguard014",
+      "name": "Handguard 014",
+      "category": "handguards",
+      "file": "parts/handguards/Handguard014.png",
+      "width": 149,
+      "height": 43,
+      "recolor": true
+    },
+    {
+      "id": "Handguard015",
+      "name": "Handguard 015",
+      "category": "handguards",
+      "file": "parts/handguards/Handguard015.png",
+      "width": 201,
+      "height": 65,
+      "recolor": true
+    },
+    {
+      "id": "Handguard016",
+      "name": "Handguard 016",
+      "category": "handguards",
+      "file": "parts/handguards/Handguard016.png",
+      "width": 265,
+      "height": 65,
+      "recolor": true
+    },
+    {
+      "id": "Handguard017",
+      "name": "Handguard 017",
+      "category": "handguards",
+      "file": "parts/handguards/Handguard017.png",
+      "width": 154,
+      "height": 63,
+      "recolor": true
+    },
+    {
+      "id": "Handguard018",
+      "name": "Handguard 018",
+      "category": "handguards",
+      "file": "parts/handguards/Handguard018.png",
+      "width": 194,
+      "height": 51,
+      "recolor": true
+    },
+    {
+      "id": "Handguard018Down",
+      "name": "Handguard 018Down",
+      "category": "handguards",
+      "file": "parts/handguards/Handguard018Down.png",
+      "width": 182,
+      "height": 24,
+      "recolor": true
+    },
+    {
+      "id": "Handguard018Up",
+      "name": "Handguard 018Up",
+      "category": "handguards",
+      "file": "parts/handguards/Handguard018Up.png",
+      "width": 194,
+      "height": 43,
+      "recolor": true
+    },
+    {
+      "id": "Handguard019",
+      "name": "Handguard 019",
+      "category": "handguards",
+      "file": "parts/handguards/Handguard019.png",
+      "width": 262,
+      "height": 51,
+      "recolor": true
+    },
+    {
+      "id": "Handguard019Down",
+      "name": "Handguard 019Down",
+      "category": "handguards",
+      "file": "parts/handguards/Handguard019Down.png",
+      "width": 251,
+      "height": 24,
+      "recolor": true
+    },
+    {
+      "id": "Handguard019Up",
+      "name": "Handguard 019Up",
+      "category": "handguards",
+      "file": "parts/handguards/Handguard019Up.png",
+      "width": 262,
+      "height": 43,
+      "recolor": true
+    },
+    {
+      "id": "Handguard020",
+      "name": "Handguard 020",
+      "category": "handguards",
+      "file": "parts/handguards/Handguard020.png",
+      "width": 241,
+      "height": 49,
+      "recolor": true
+    },
+    {
+      "id": "Handguard020Down",
+      "name": "Handguard 020Down",
+      "category": "handguards",
+      "file": "parts/handguards/Handguard020Down.png",
+      "width": 241,
+      "height": 25,
+      "recolor": true
+    },
+    {
+      "id": "Handguard020Up",
+      "name": "Handguard 020Up",
+      "category": "handguards",
+      "file": "parts/handguards/Handguard020Up.png",
+      "width": 241,
+      "height": 25,
+      "recolor": true
+    },
+    {
+      "id": "Handguard021",
+      "name": "Handguard 021",
+      "category": "handguards",
+      "file": "parts/handguards/Handguard021.png",
+      "width": 246,
+      "height": 53,
+      "recolor": true
+    },
+    {
+      "id": "Handguard022",
+      "name": "Handguard 022",
+      "category": "handguards",
+      "file": "parts/handguards/Handguard022.png",
+      "width": 144,
+      "height": 50,
+      "recolor": true
+    },
+    {
+      "id": "Handguard022Down",
+      "name": "Handguard 022Down",
+      "category": "handguards",
+      "file": "parts/handguards/Handguard022Down.png",
+      "width": 137,
+      "height": 26,
+      "recolor": true
+    },
+    {
+      "id": "Handguard022Up",
+      "name": "Handguard 022Up",
+      "category": "handguards",
+      "file": "parts/handguards/Handguard022Up.png",
+      "width": 144,
+      "height": 27,
+      "recolor": true
+    },
+    {
+      "id": "Handguard023",
+      "name": "Handguard 023",
+      "category": "handguards",
+      "file": "parts/handguards/Handguard023.png",
+      "width": 177,
+      "height": 62,
+      "recolor": true
+    },
+    {
+      "id": "Handguard024",
+      "name": "Handguard 024",
+      "category": "handguards",
+      "file": "parts/handguards/Handguard024.png",
+      "width": 237,
+      "height": 63,
+      "recolor": true
+    },
+    {
+      "id": "Handguard025",
+      "name": "Handguard 025",
+      "category": "handguards",
+      "file": "parts/handguards/Handguard025.png",
+      "width": 292,
+      "height": 62,
+      "recolor": true
+    },
+    {
+      "id": "Handguard026",
+      "name": "Handguard 026",
+      "category": "handguards",
+      "file": "parts/handguards/Handguard026.png",
+      "width": 266,
+      "height": 20,
+      "recolor": true
+    },
+    {
+      "id": "Handguard027",
+      "name": "Handguard 027",
+      "category": "handguards",
+      "file": "parts/handguards/Handguard027.png",
+      "width": 154,
+      "height": 55,
+      "recolor": true
+    },
+    {
+      "id": "Handguard028",
+      "name": "Handguard 028",
+      "category": "handguards",
+      "file": "parts/handguards/Handguard028.png",
+      "width": 161,
+      "height": 70,
+      "recolor": true
+    },
+    {
+      "id": "Handguard029",
+      "name": "Handguard 029",
+      "category": "handguards",
+      "file": "parts/handguards/Handguard029.png",
+      "width": 212,
+      "height": 27,
+      "recolor": true
+    },
+    {
+      "id": "Rail03SColor",
+      "name": "Rail 03S Color",
+      "category": "handguards",
+      "file": "parts/handguards/Rail03SColor.png",
+      "width": 4,
+      "height": 16,
+      "recolor": true
+    },
+    {
+      "id": "Rail04BColor",
+      "name": "Rail 04B Color",
+      "category": "handguards",
+      "file": "parts/handguards/Rail04BColor.png",
+      "width": 12,
+      "height": 6,
+      "recolor": true
+    },
+    {
+      "id": "Rail04SColor",
+      "name": "Rail 04S Color",
+      "category": "handguards",
+      "file": "parts/handguards/Rail04SColor.png",
+      "width": 12,
+      "height": 16,
+      "recolor": true
+    },
+    {
+      "id": "Rail04TColor",
+      "name": "Rail 04T Color",
+      "category": "handguards",
+      "file": "parts/handguards/Rail04TColor.png",
+      "width": 12,
+      "height": 6,
+      "recolor": true
+    },
+    {
+      "id": "Rail05BColor",
+      "name": "Rail 05B Color",
+      "category": "handguards",
+      "file": "parts/handguards/Rail05BColor.png",
+      "width": 12,
+      "height": 6,
+      "recolor": true
+    },
+    {
+      "id": "Rail05SColor",
+      "name": "Rail 05S Color",
+      "category": "handguards",
+      "file": "parts/handguards/Rail05SColor.png",
+      "width": 12,
+      "height": 16,
+      "recolor": true
+    },
+    {
+      "id": "Rail05TColor",
+      "name": "Rail 05T Color",
+      "category": "handguards",
+      "file": "parts/handguards/Rail05TColor.png",
+      "width": 12,
+      "height": 6,
+      "recolor": true
+    },
+    {
+      "id": "RailCap01LBColor",
+      "name": "Rail Cap 01LB Color",
+      "category": "handguards",
+      "file": "parts/handguards/RailCap01LBColor.png",
+      "width": 4,
+      "height": 6,
+      "recolor": true
+    },
+    {
+      "id": "RailCap01LSColor",
+      "name": "Rail Cap 01LS Color",
+      "category": "handguards",
+      "file": "parts/handguards/RailCap01LSColor.png",
+      "width": 4,
+      "height": 16,
+      "recolor": true
+    },
+    {
+      "id": "RailCap01RBColor",
+      "name": "Rail Cap 01RB Color",
+      "category": "handguards",
+      "file": "parts/handguards/RailCap01RBColor.png",
+      "width": 4,
+      "height": 6,
+      "recolor": true
+    },
+    {
+      "id": "RailCap01RSColor",
+      "name": "Rail Cap 01RS Color",
+      "category": "handguards",
+      "file": "parts/handguards/RailCap01RSColor.png",
+      "width": 4,
+      "height": 16,
+      "recolor": true
+    },
+    {
+      "id": "RailCap01RTColor",
+      "name": "Rail Cap 01RT Color",
+      "category": "handguards",
+      "file": "parts/handguards/RailCap01RTColor.png",
+      "width": 4,
+      "height": 6,
+      "recolor": true
+    },
+    {
+      "id": "RCover01",
+      "name": "R Cover 01",
+      "category": "handguards",
+      "file": "parts/handguards/RCover01.png",
+      "width": 34,
+      "height": 56,
+      "recolor": true
+    },
+    {
+      "id": "RCover01B",
+      "name": "R Cover 01B",
+      "category": "handguards",
+      "file": "parts/handguards/RCover01B.png",
+      "width": 34,
+      "height": 8,
+      "recolor": true
+    },
+    {
+      "id": "RCover01S1",
+      "name": "R Cover 01S 1",
+      "category": "handguards",
+      "file": "parts/handguards/RCover01S1.png",
+      "width": 34,
+      "height": 22,
+      "recolor": true
+    },
+    {
+      "id": "RCover01S2",
+      "name": "R Cover 01S 2",
+      "category": "handguards",
+      "file": "parts/handguards/RCover01S2.png",
+      "width": 34,
+      "height": 22,
+      "recolor": true
+    },
+    {
+      "id": "RCover01T",
+      "name": "R Cover 01T",
+      "category": "handguards",
+      "file": "parts/handguards/RCover01T.png",
+      "width": 34,
+      "height": 8,
+      "recolor": true
+    },
+    {
+      "id": "RCover02",
+      "name": "R Cover 02",
+      "category": "handguards",
+      "file": "parts/handguards/RCover02.png",
+      "width": 150,
+      "height": 53,
+      "recolor": true
+    },
+    {
+      "id": "RCover02B",
+      "name": "R Cover 02B",
+      "category": "handguards",
+      "file": "parts/handguards/RCover02B.png",
+      "width": 149,
+      "height": 7,
+      "recolor": true
+    },
+    {
+      "id": "RCover02S",
+      "name": "R Cover 02S",
+      "category": "handguards",
+      "file": "parts/handguards/RCover02S.png",
+      "width": 149,
+      "height": 20,
+      "recolor": true
+    },
+    {
+      "id": "RCover02T",
+      "name": "R Cover 02T",
+      "category": "handguards",
+      "file": "parts/handguards/RCover02T.png",
+      "width": 149,
+      "height": 7,
+      "recolor": true
+    },
+    {
+      "id": "RCover03",
+      "name": "R Cover 03",
+      "category": "handguards",
+      "file": "parts/handguards/RCover03.png",
+      "width": 117,
+      "height": 53,
+      "recolor": true
+    },
+    {
+      "id": "RCover03B",
+      "name": "R Cover 03B",
+      "category": "handguards",
+      "file": "parts/handguards/RCover03B.png",
+      "width": 117,
+      "height": 7,
+      "recolor": true
+    },
+    {
+      "id": "RCover03S",
+      "name": "R Cover 03S",
+      "category": "handguards",
+      "file": "parts/handguards/RCover03S.png",
+      "width": 117,
+      "height": 20,
+      "recolor": true
+    },
+    {
+      "id": "RCover03T",
+      "name": "R Cover 03T",
+      "category": "handguards",
+      "file": "parts/handguards/RCover03T.png",
+      "width": 117,
+      "height": 7,
+      "recolor": true
+    },
+    {
+      "id": "RCover04",
+      "name": "R Cover 04",
+      "category": "handguards",
+      "file": "parts/handguards/RCover04.png",
+      "width": 85,
+      "height": 53,
+      "recolor": true
+    },
+    {
+      "id": "RCover04B",
+      "name": "R Cover 04B",
+      "category": "handguards",
+      "file": "parts/handguards/RCover04B.png",
+      "width": 85,
+      "height": 7,
+      "recolor": true
+    },
+    {
+      "id": "RCover04S",
+      "name": "R Cover 04S",
+      "category": "handguards",
+      "file": "parts/handguards/RCover04S.png",
+      "width": 85,
+      "height": 20,
+      "recolor": true
+    },
+    {
+      "id": "RCover04T",
+      "name": "R Cover 04T",
+      "category": "handguards",
+      "file": "parts/handguards/RCover04T.png",
+      "width": 85,
+      "height": 7,
+      "recolor": true
+    },
+    {
+      "id": "RCover05",
+      "name": "R Cover 05",
+      "category": "handguards",
+      "file": "parts/handguards/RCover05.png",
+      "width": 53,
+      "height": 53,
+      "recolor": true
+    },
+    {
+      "id": "RCover05B",
+      "name": "R Cover 05B",
+      "category": "handguards",
+      "file": "parts/handguards/RCover05B.png",
+      "width": 53,
+      "height": 7,
+      "recolor": true
+    },
+    {
+      "id": "RCover05S",
+      "name": "R Cover 05S",
+      "category": "handguards",
+      "file": "parts/handguards/RCover05S.png",
+      "width": 53,
+      "height": 20,
+      "recolor": true
+    },
+    {
+      "id": "RCover05T",
+      "name": "R Cover 05T",
+      "category": "handguards",
+      "file": "parts/handguards/RCover05T.png",
+      "width": 53,
+      "height": 7,
+      "recolor": true
+    },
+    {
+      "id": "RCover06",
+      "name": "R Cover 06",
+      "category": "handguards",
+      "file": "parts/handguards/RCover06.png",
+      "width": 18,
+      "height": 58,
+      "recolor": true
+    },
+    {
+      "id": "RCover06B",
+      "name": "R Cover 06B",
+      "category": "handguards",
+      "file": "parts/handguards/RCover06B.png",
+      "width": 18,
+      "height": 9,
+      "recolor": true
+    },
+    {
+      "id": "RCover06S",
+      "name": "R Cover 06S",
+      "category": "handguards",
+      "file": "parts/handguards/RCover06S.png",
+      "width": 18,
+      "height": 31,
+      "recolor": true
+    },
+    {
+      "id": "RCover06T",
+      "name": "R Cover 06T",
+      "category": "handguards",
+      "file": "parts/handguards/RCover06T.png",
+      "width": 18,
+      "height": 9,
+      "recolor": true
+    },
+    {
+      "id": "RCover07",
+      "name": "R Cover 07",
+      "category": "handguards",
+      "file": "parts/handguards/RCover07.png",
+      "width": 36,
+      "height": 62,
+      "recolor": true
+    },
+    {
+      "id": "RCover07B",
+      "name": "R Cover 07B",
+      "category": "handguards",
+      "file": "parts/handguards/RCover07B.png",
+      "width": 36,
+      "height": 10,
+      "recolor": true
+    },
+    {
+      "id": "RCover07S",
+      "name": "R Cover 07S",
+      "category": "handguards",
+      "file": "parts/handguards/RCover07S.png",
+      "width": 36,
+      "height": 33,
+      "recolor": true
+    },
+    {
+      "id": "RCover07T",
+      "name": "R Cover 07T",
+      "category": "handguards",
+      "file": "parts/handguards/RCover07T.png",
+      "width": 36,
+      "height": 10,
+      "recolor": true
+    },
+    {
+      "id": "RCover08",
+      "name": "R Cover 08",
+      "category": "handguards",
+      "file": "parts/handguards/RCover08.png",
+      "width": 57,
+      "height": 62,
+      "recolor": true
+    },
+    {
+      "id": "RCover08B",
+      "name": "R Cover 08B",
+      "category": "handguards",
+      "file": "parts/handguards/RCover08B.png",
+      "width": 57,
+      "height": 10,
+      "recolor": true
+    },
+    {
+      "id": "RCover08S",
+      "name": "R Cover 08S",
+      "category": "handguards",
+      "file": "parts/handguards/RCover08S.png",
+      "width": 57,
+      "height": 33,
+      "recolor": true
+    },
+    {
+      "id": "RCover08T",
+      "name": "R Cover 08T",
+      "category": "handguards",
+      "file": "parts/handguards/RCover08T.png",
+      "width": 57,
+      "height": 10,
+      "recolor": true
+    },
+    {
+      "id": "RCover09",
+      "name": "R Cover 09",
+      "category": "handguards",
+      "file": "parts/handguards/RCover09.png",
+      "width": 73,
+      "height": 62,
+      "recolor": true
+    },
+    {
+      "id": "RCover09B",
+      "name": "R Cover 09B",
+      "category": "handguards",
+      "file": "parts/handguards/RCover09B.png",
+      "width": 72,
+      "height": 10,
+      "recolor": true
+    },
+    {
+      "id": "RCover09S",
+      "name": "R Cover 09S",
+      "category": "handguards",
+      "file": "parts/handguards/RCover09S.png",
+      "width": 73,
+      "height": 33,
+      "recolor": true
+    },
+    {
+      "id": "RCover09T",
+      "name": "R Cover 09T",
+      "category": "handguards",
+      "file": "parts/handguards/RCover09T.png",
+      "width": 72,
+      "height": 10,
+      "recolor": true
+    },
+    {
+      "id": "RCover10",
+      "name": "R Cover 10",
+      "category": "handguards",
+      "file": "parts/handguards/RCover10.png",
+      "width": 83,
+      "height": 62,
+      "recolor": true
+    },
+    {
+      "id": "RCover10B",
+      "name": "R Cover 10B",
+      "category": "handguards",
+      "file": "parts/handguards/RCover10B.png",
+      "width": 83,
+      "height": 10,
+      "recolor": true
+    },
+    {
+      "id": "RCover10S",
+      "name": "R Cover 10S",
+      "category": "handguards",
+      "file": "parts/handguards/RCover10S.png",
+      "width": 83,
+      "height": 33,
+      "recolor": true
+    },
+    {
+      "id": "RCover10T",
+      "name": "R Cover 10T",
+      "category": "handguards",
+      "file": "parts/handguards/RCover10T.png",
+      "width": 83,
+      "height": 10,
+      "recolor": true
+    },
+    {
+      "id": "RCover11",
+      "name": "R Cover 11",
+      "category": "handguards",
+      "file": "parts/handguards/RCover11.png",
+      "width": 115,
+      "height": 62,
+      "recolor": true
+    },
+    {
+      "id": "RCover11B",
+      "name": "R Cover 11B",
+      "category": "handguards",
+      "file": "parts/handguards/RCover11B.png",
+      "width": 115,
+      "height": 10,
+      "recolor": true
+    },
+    {
+      "id": "RCover11S",
+      "name": "R Cover 11S",
+      "category": "handguards",
+      "file": "parts/handguards/RCover11S.png",
+      "width": 115,
+      "height": 33,
+      "recolor": true
+    },
+    {
+      "id": "RCover11T",
+      "name": "R Cover 11T",
+      "category": "handguards",
+      "file": "parts/handguards/RCover11T.png",
+      "width": 115,
+      "height": 10,
+      "recolor": true
+    },
+    {
+      "id": "RCover12",
+      "name": "R Cover 12",
+      "category": "handguards",
+      "file": "parts/handguards/RCover12.png",
+      "width": 132,
+      "height": 62,
+      "recolor": true
+    },
+    {
+      "id": "RCover12B",
+      "name": "R Cover 12B",
+      "category": "handguards",
+      "file": "parts/handguards/RCover12B.png",
+      "width": 132,
+      "height": 10,
+      "recolor": true
+    },
+    {
+      "id": "RCover12S",
+      "name": "R Cover 12S",
+      "category": "handguards",
+      "file": "parts/handguards/RCover12S.png",
+      "width": 132,
+      "height": 33,
+      "recolor": true
+    },
+    {
+      "id": "RCover12T",
+      "name": "R Cover 12T",
+      "category": "handguards",
+      "file": "parts/handguards/RCover12T.png",
+      "width": 132,
+      "height": 10,
+      "recolor": true
+    },
+    {
+      "id": "RIS001",
+      "name": "RIS 001",
+      "category": "handguards",
+      "file": "parts/handguards/RIS001.png",
+      "width": 134,
+      "height": 50,
+      "recolor": true
+    },
+    {
+      "id": "RIS001Down",
+      "name": "RIS 001Down",
+      "category": "handguards",
+      "file": "parts/handguards/RIS001Down.png",
+      "width": 134,
+      "height": 30,
+      "recolor": true
+    },
+    {
+      "id": "RIS001Up",
+      "name": "RIS 001Up",
+      "category": "handguards",
+      "file": "parts/handguards/RIS001Up.png",
+      "width": 134,
+      "height": 33,
+      "recolor": true
+    },
+    {
+      "id": "RIS002",
+      "name": "RIS 002",
+      "category": "handguards",
+      "file": "parts/handguards/RIS002.png",
+      "width": 246,
+      "height": 50,
+      "recolor": true
+    },
+    {
+      "id": "RIS002Down",
+      "name": "RIS 002Down",
+      "category": "handguards",
+      "file": "parts/handguards/RIS002Down.png",
+      "width": 246,
+      "height": 37,
+      "recolor": true
+    },
+    {
+      "id": "RIS002Up",
+      "name": "RIS 002Up",
+      "category": "handguards",
+      "file": "parts/handguards/RIS002Up.png",
+      "width": 246,
+      "height": 33,
+      "recolor": true
+    },
+    {
+      "id": "RIS003",
+      "name": "RIS 003",
+      "category": "handguards",
+      "file": "parts/handguards/RIS003.png",
+      "width": 296,
+      "height": 59,
+      "recolor": true
+    },
+    {
+      "id": "RIS003Down",
+      "name": "RIS 003Down",
+      "category": "handguards",
+      "file": "parts/handguards/RIS003Down.png",
+      "width": 170,
+      "height": 26,
+      "recolor": true
+    },
+    {
+      "id": "RIS003Up",
+      "name": "RIS 003Up",
+      "category": "handguards",
+      "file": "parts/handguards/RIS003Up.png",
+      "width": 296,
+      "height": 43,
+      "recolor": true
+    },
+    {
+      "id": "RIS004",
+      "name": "RIS 004",
+      "category": "handguards",
+      "file": "parts/handguards/RIS004.png",
+      "width": 306,
+      "height": 59,
+      "recolor": true
+    },
+    {
+      "id": "RIS004A",
+      "name": "RIS 004A",
+      "category": "handguards",
+      "file": "parts/handguards/RIS004A.png",
+      "width": 45,
+      "height": 12,
+      "recolor": true
+    },
+    {
+      "id": "RIS004Down",
+      "name": "RIS 004Down",
+      "category": "handguards",
+      "file": "parts/handguards/RIS004Down.png",
+      "width": 183,
+      "height": 26,
+      "recolor": true
+    },
+    {
+      "id": "RIS004Up",
+      "name": "RIS 004Up",
+      "category": "handguards",
+      "file": "parts/handguards/RIS004Up.png",
+      "width": 306,
+      "height": 43,
+      "recolor": true
+    },
+    {
+      "id": "RIS005",
+      "name": "RIS 005",
+      "category": "handguards",
+      "file": "parts/handguards/RIS005.png",
+      "width": 122,
+      "height": 61,
+      "recolor": true
+    },
+    {
+      "id": "RIS005Down",
+      "name": "RIS 005Down",
+      "category": "handguards",
+      "file": "parts/handguards/RIS005Down.png",
+      "width": 122,
+      "height": 36,
+      "recolor": true
+    },
+    {
+      "id": "RIS005Up",
+      "name": "RIS 005Up",
+      "category": "handguards",
+      "file": "parts/handguards/RIS005Up.png",
+      "width": 87,
+      "height": 26,
+      "recolor": true
+    },
+    {
+      "id": "RIS006",
+      "name": "RIS 006",
+      "category": "handguards",
+      "file": "parts/handguards/RIS006.png",
+      "width": 268,
+      "height": 62,
+      "recolor": true
+    },
+    {
+      "id": "RIS006Down",
+      "name": "RIS 006Down",
+      "category": "handguards",
+      "file": "parts/handguards/RIS006Down.png",
+      "width": 131,
+      "height": 35,
+      "recolor": true
+    },
+    {
+      "id": "RIS006Up",
+      "name": "RIS 006Up",
+      "category": "handguards",
+      "file": "parts/handguards/RIS006Up.png",
+      "width": 268,
+      "height": 27,
+      "recolor": true
+    },
+    {
+      "id": "RIS007",
+      "name": "RIS 007",
+      "category": "handguards",
+      "file": "parts/handguards/RIS007.png",
+      "width": 250,
+      "height": 53,
+      "recolor": true
+    },
+    {
+      "id": "RIS008",
+      "name": "RIS 008",
+      "category": "handguards",
+      "file": "parts/handguards/RIS008.png",
+      "width": 150,
+      "height": 50,
+      "recolor": true
+    },
+    {
+      "id": "RIS008Down",
+      "name": "RIS 008Down",
+      "category": "handguards",
+      "file": "parts/handguards/RIS008Down.png",
+      "width": 150,
+      "height": 20,
+      "recolor": true
+    },
+    {
+      "id": "RIS008Up",
+      "name": "RIS 008Up",
+      "category": "handguards",
+      "file": "parts/handguards/RIS008Up.png",
+      "width": 150,
+      "height": 35,
+      "recolor": true
+    },
+    {
+      "id": "RIS009",
+      "name": "RIS 009",
+      "category": "handguards",
+      "file": "parts/handguards/RIS009.png",
+      "width": 222,
+      "height": 50,
+      "recolor": true
+    },
+    {
+      "id": "RIS009A",
+      "name": "RIS 009A",
+      "category": "handguards",
+      "file": "parts/handguards/RIS009A.png",
+      "width": 35,
+      "height": 10,
+      "recolor": true
+    },
+    {
+      "id": "RIS009Down",
+      "name": "RIS 009Down",
+      "category": "handguards",
+      "file": "parts/handguards/RIS009Down.png",
+      "width": 221,
+      "height": 20,
+      "recolor": true
+    },
+    {
+      "id": "RIS009Up",
+      "name": "RIS 009Up",
+      "category": "handguards",
+      "file": "parts/handguards/RIS009Up.png",
+      "width": 221,
+      "height": 35,
+      "recolor": true
+    },
+    {
+      "id": "RIS010",
+      "name": "RIS 010",
+      "category": "handguards",
+      "file": "parts/handguards/RIS010.png",
+      "width": 133,
+      "height": 31,
+      "recolor": true
+    },
+    {
+      "id": "RIS011",
+      "name": "RIS 011",
+      "category": "handguards",
+      "file": "parts/handguards/RIS011.png",
+      "width": 271,
+      "height": 93,
+      "recolor": true
+    },
+    {
+      "id": "RIS012",
+      "name": "RIS 012",
+      "category": "handguards",
+      "file": "parts/handguards/RIS012.png",
+      "width": 141,
+      "height": 52,
+      "recolor": true
+    },
+    {
+      "id": "RIS012Down",
+      "name": "RIS 012Down",
+      "category": "handguards",
+      "file": "parts/handguards/RIS012Down.png",
+      "width": 132,
+      "height": 25,
+      "recolor": true
+    },
+    {
+      "id": "RIS012Up",
+      "name": "RIS 012Up",
+      "category": "handguards",
+      "file": "parts/handguards/RIS012Up.png",
+      "width": 141,
+      "height": 35,
+      "recolor": true
+    },
+    {
+      "id": "RIS013",
+      "name": "RIS 013",
+      "category": "handguards",
+      "file": "parts/handguards/RIS013.png",
+      "width": 181,
+      "height": 52,
+      "recolor": true
+    },
+    {
+      "id": "RIS013Down",
+      "name": "RIS 013Down",
+      "category": "handguards",
+      "file": "parts/handguards/RIS013Down.png",
+      "width": 172,
+      "height": 25,
+      "recolor": true
+    },
+    {
+      "id": "RIS013Up",
+      "name": "RIS 013Up",
+      "category": "handguards",
+      "file": "parts/handguards/RIS013Up.png",
+      "width": 181,
+      "height": 35,
+      "recolor": true
+    },
+    {
+      "id": "RIS014",
+      "name": "RIS 014",
+      "category": "handguards",
+      "file": "parts/handguards/RIS014.png",
+      "width": 253,
+      "height": 52,
+      "recolor": true
+    },
+    {
+      "id": "RIS014Down",
+      "name": "RIS 014Down",
+      "category": "handguards",
+      "file": "parts/handguards/RIS014Down.png",
+      "width": 244,
+      "height": 25,
+      "recolor": true
+    },
+    {
+      "id": "RIS014Up",
+      "name": "RIS 014Up",
+      "category": "handguards",
+      "file": "parts/handguards/RIS014Up.png",
+      "width": 253,
+      "height": 35,
+      "recolor": true
+    },
+    {
+      "id": "RIS015",
+      "name": "RIS 015",
+      "category": "handguards",
+      "file": "parts/handguards/RIS015.png",
+      "width": 256,
+      "height": 52,
+      "recolor": true
+    },
+    {
+      "id": "RIS015Down",
+      "name": "RIS 015Down",
+      "category": "handguards",
+      "file": "parts/handguards/RIS015Down.png",
+      "width": 256,
+      "height": 22,
+      "recolor": true
+    },
+    {
+      "id": "RIS015Up",
+      "name": "RIS 015Up",
+      "category": "handguards",
+      "file": "parts/handguards/RIS015Up.png",
+      "width": 256,
+      "height": 35,
+      "recolor": true
+    },
+    {
+      "id": "RIS016",
+      "name": "RIS 016",
+      "category": "handguards",
+      "file": "parts/handguards/RIS016.png",
+      "width": 131,
+      "height": 18,
+      "recolor": true
+    },
+    {
+      "id": "RIS017",
+      "name": "RIS 017",
+      "category": "handguards",
+      "file": "parts/handguards/RIS017.png",
+      "width": 185,
+      "height": 55,
+      "recolor": true
+    },
+    {
+      "id": "RIS018",
+      "name": "RIS 018",
+      "category": "handguards",
+      "file": "parts/handguards/RIS018.png",
+      "width": 260,
+      "height": 55,
+      "recolor": true
+    },
+    {
+      "id": "RIS019",
+      "name": "RIS 019",
+      "category": "handguards",
+      "file": "parts/handguards/RIS019.png",
+      "width": 185,
+      "height": 55,
+      "recolor": true
+    },
+    {
+      "id": "RIS020",
+      "name": "RIS 020",
+      "category": "handguards",
+      "file": "parts/handguards/RIS020.png",
+      "width": 72,
+      "height": 21,
+      "recolor": true
+    },
+    {
+      "id": "RIS021",
+      "name": "RIS 021",
+      "category": "handguards",
+      "file": "parts/handguards/RIS021.png",
+      "width": 170,
+      "height": 46,
+      "recolor": true
+    },
+    {
+      "id": "RIS022",
+      "name": "RIS 022",
+      "category": "handguards",
+      "file": "parts/handguards/RIS022.png",
+      "width": 61,
+      "height": 40,
+      "recolor": true
+    },
+    {
+      "id": "RIS023",
+      "name": "RIS 023",
+      "category": "handguards",
+      "file": "parts/handguards/RIS023.png",
+      "width": 109,
+      "height": 30,
+      "recolor": true
+    },
+    {
+      "id": "RIS024",
+      "name": "RIS 024",
+      "category": "handguards",
+      "file": "parts/handguards/RIS024.png",
+      "width": 365,
+      "height": 61,
+      "recolor": true
+    },
+    {
+      "id": "RIS025",
+      "name": "RIS 025",
+      "category": "handguards",
+      "file": "parts/handguards/RIS025.png",
+      "width": 237,
+      "height": 61,
+      "recolor": true
+    },
+    {
+      "id": "RIS025A",
+      "name": "RIS 025A",
+      "category": "handguards",
+      "file": "parts/handguards/RIS025A.png",
+      "width": 237,
+      "height": 16,
+      "recolor": true
+    },
+    {
+      "id": "RIS025B",
+      "name": "RIS 025B",
+      "category": "handguards",
+      "file": "parts/handguards/RIS025B.png",
+      "width": 130,
+      "height": 51,
+      "recolor": true
+    },
+    {
+      "id": "RIS026",
+      "name": "RIS 026",
+      "category": "handguards",
+      "file": "parts/handguards/RIS026.png",
+      "width": 284,
+      "height": 23,
+      "recolor": true
+    },
+    {
+      "id": "RIS027",
+      "name": "RIS 027",
+      "category": "handguards",
+      "file": "parts/handguards/RIS027.png",
+      "width": 234,
+      "height": 67,
+      "recolor": true
+    },
+    {
+      "id": "RIS028",
+      "name": "RIS 028",
+      "category": "handguards",
+      "file": "parts/handguards/RIS028.png",
+      "width": 266,
+      "height": 67,
+      "recolor": true
+    },
+    {
+      "id": "RIS029",
+      "name": "RIS 029",
+      "category": "handguards",
+      "file": "parts/handguards/RIS029.png",
+      "width": 246,
+      "height": 19,
+      "recolor": true
+    },
+    {
+      "id": "RIS030",
+      "name": "RIS 030",
+      "category": "handguards",
+      "file": "parts/handguards/RIS030.png",
+      "width": 224,
+      "height": 17,
+      "recolor": true
+    },
+    {
+      "id": "RIS031",
+      "name": "RIS 031",
+      "category": "handguards",
+      "file": "parts/handguards/RIS031.png",
+      "width": 185,
+      "height": 24,
+      "recolor": true
+    },
+    {
+      "id": "RIS032",
+      "name": "RIS 032",
+      "category": "handguards",
+      "file": "parts/handguards/RIS032.png",
+      "width": 365,
+      "height": 59,
+      "recolor": true
+    },
+    {
+      "id": "RIS033",
+      "name": "RIS 033",
+      "category": "handguards",
+      "file": "parts/handguards/RIS033.png",
+      "width": 105,
+      "height": 33,
+      "recolor": true
+    },
+    {
+      "id": "RIS034",
+      "name": "RIS 034",
+      "category": "handguards",
+      "file": "parts/handguards/RIS034.png",
+      "width": 268,
+      "height": 26,
+      "recolor": true
+    },
+    {
+      "id": "RIS035",
+      "name": "RIS 035",
+      "category": "handguards",
+      "file": "parts/handguards/RIS035.png",
+      "width": 261,
+      "height": 33,
+      "recolor": true
+    },
+    {
+      "id": "RIS036",
+      "name": "RIS 036",
+      "category": "handguards",
+      "file": "parts/handguards/RIS036.png",
+      "width": 259,
+      "height": 47,
+      "recolor": true
+    },
+    {
+      "id": "RIS036D",
+      "name": "RIS 036D",
+      "category": "handguards",
+      "file": "parts/handguards/RIS036D.png",
+      "width": 246,
+      "height": 18,
+      "recolor": true
+    },
+    {
+      "id": "RIS036U",
+      "name": "RIS 036U",
+      "category": "handguards",
+      "file": "parts/handguards/RIS036U.png",
+      "width": 259,
+      "height": 46,
+      "recolor": true
+    },
+    {
+      "id": "RIS037",
+      "name": "RIS 037",
+      "category": "handguards",
+      "file": "parts/handguards/RIS037.png",
+      "width": 130,
+      "height": 31,
+      "recolor": true
+    },
+    {
+      "id": "RIS038",
+      "name": "RIS 038",
+      "category": "handguards",
+      "file": "parts/handguards/RIS038.png",
+      "width": 125,
+      "height": 53,
+      "recolor": true
+    },
+    {
+      "id": "RIS039",
+      "name": "RIS 039",
+      "category": "handguards",
+      "file": "parts/handguards/RIS039.png",
+      "width": 149,
+      "height": 28,
+      "recolor": true
+    },
+    {
+      "id": "EGLM",
+      "name": "EGLM",
+      "category": "launchers",
+      "file": "parts/launchers/EGLM.png",
+      "width": 559,
+      "height": 141,
+      "recolor": true
+    },
+    {
+      "id": "GL01BL",
+      "name": "GL 01BL",
+      "category": "launchers",
+      "file": "parts/launchers/GL01BL.png",
+      "width": 302,
+      "height": 92,
+      "recolor": true
+    },
+    {
+      "id": "GL01BMount",
+      "name": "GL 01B Mount",
+      "category": "launchers",
+      "file": "parts/launchers/GL01BMount.png",
+      "width": 251,
+      "height": 92,
+      "recolor": true
+    },
+    {
+      "id": "GL01BS",
+      "name": "GL 01BS",
+      "category": "launchers",
+      "file": "parts/launchers/GL01BS.png",
+      "width": 254,
+      "height": 92,
+      "recolor": true
+    },
+    {
+      "id": "GL01RL",
+      "name": "GL 01RL",
+      "category": "launchers",
+      "file": "parts/launchers/GL01RL.png",
+      "width": 302,
+      "height": 65,
+      "recolor": true
+    },
+    {
+      "id": "GL01RMount",
+      "name": "GL 01R Mount",
+      "category": "launchers",
+      "file": "parts/launchers/GL01RMount.png",
+      "width": 241,
+      "height": 65,
+      "recolor": true
+    },
+    {
+      "id": "GL01RS",
+      "name": "GL 01RS",
+      "category": "launchers",
+      "file": "parts/launchers/GL01RS.png",
+      "width": 254,
+      "height": 65,
+      "recolor": true
+    },
+    {
+      "id": "GL01TubeL",
+      "name": "GL 01Tube L",
+      "category": "launchers",
+      "file": "parts/launchers/GL01TubeL.png",
+      "width": 237,
+      "height": 46,
+      "recolor": true
+    },
+    {
+      "id": "GL01TubeS",
+      "name": "GL 01Tube S",
+      "category": "launchers",
+      "file": "parts/launchers/GL01TubeS.png",
+      "width": 190,
+      "height": 46,
+      "recolor": true
+    },
+    {
+      "id": "GL02",
+      "name": "GL 02",
+      "category": "launchers",
+      "file": "parts/launchers/GL02.png",
+      "width": 307,
+      "height": 133,
+      "recolor": true
+    },
+    {
+      "id": "GL02Base",
+      "name": "GL 02Base",
+      "category": "launchers",
+      "file": "parts/launchers/GL02Base.png",
+      "width": 307,
+      "height": 133,
+      "recolor": true
+    },
+    {
+      "id": "GL02Mag",
+      "name": "GL 02Mag",
+      "category": "launchers",
+      "file": "parts/launchers/GL02Mag.png",
+      "width": 64,
+      "height": 104,
+      "recolor": true
+    },
+    {
+      "id": "GL03Base",
+      "name": "GL 03Base",
+      "category": "launchers",
+      "file": "parts/launchers/GL03Base.png",
+      "width": 224,
+      "height": 78,
+      "recolor": true
+    },
+    {
+      "id": "GL03H",
+      "name": "GL 03H",
+      "category": "launchers",
+      "file": "parts/launchers/GL03H.png",
+      "width": 341,
+      "height": 114,
+      "recolor": true
+    },
+    {
+      "id": "GL03L",
+      "name": "GL 03L",
+      "category": "launchers",
+      "file": "parts/launchers/GL03L.png",
+      "width": 329,
+      "height": 114,
+      "recolor": true
+    },
+    {
+      "id": "GL03MountH",
+      "name": "GL 03Mount H",
+      "category": "launchers",
+      "file": "parts/launchers/GL03MountH.png",
+      "width": 153,
+      "height": 92,
+      "recolor": true
+    },
+    {
+      "id": "GL03MountL",
+      "name": "GL 03Mount L",
+      "category": "launchers",
+      "file": "parts/launchers/GL03MountL.png",
+      "width": 142,
+      "height": 92,
+      "recolor": true
+    },
+    {
+      "id": "GL03MountS",
+      "name": "GL 03Mount S",
+      "category": "launchers",
+      "file": "parts/launchers/GL03MountS.png",
+      "width": 87,
+      "height": 59,
+      "recolor": true
+    },
+    {
+      "id": "GL03S",
+      "name": "GL 03S",
+      "category": "launchers",
+      "file": "parts/launchers/GL03S.png",
+      "width": 274,
+      "height": 114,
+      "recolor": true
+    },
+    {
+      "id": "GL03Tube",
+      "name": "GL 03Tube",
+      "category": "launchers",
+      "file": "parts/launchers/GL03Tube.png",
+      "width": 191,
+      "height": 54,
+      "recolor": true
+    },
+    {
+      "id": "GL04",
+      "name": "GL 04",
+      "category": "launchers",
+      "file": "parts/launchers/GL04.png",
+      "width": 251,
+      "height": 92,
+      "recolor": true
+    },
+    {
+      "id": "GL04Base",
+      "name": "GL 04Base",
+      "category": "launchers",
+      "file": "parts/launchers/GL04Base.png",
+      "width": 235,
+      "height": 54,
+      "recolor": true
+    },
+    {
+      "id": "GL04Mount",
+      "name": "GL 04Mount",
+      "category": "launchers",
+      "file": "parts/launchers/GL04Mount.png",
+      "width": 82,
+      "height": 33,
+      "recolor": true
+    },
+    {
+      "id": "GL04Sight",
+      "name": "GL 04Sight",
+      "category": "launchers",
+      "file": "parts/launchers/GL04Sight.png",
+      "width": 107,
+      "height": 31,
+      "recolor": true
+    },
+    {
+      "id": "GL05",
+      "name": "GL 05",
+      "category": "launchers",
+      "file": "parts/launchers/GL05.png",
+      "width": 276,
+      "height": 112,
+      "recolor": true
+    },
+    {
+      "id": "GL05Base",
+      "name": "GL 05Base",
+      "category": "launchers",
+      "file": "parts/launchers/GL05Base.png",
+      "width": 233,
+      "height": 78,
+      "recolor": true
+    },
+    {
+      "id": "GL05Tube",
+      "name": "GL 05Tube",
+      "category": "launchers",
+      "file": "parts/launchers/GL05Tube.png",
+      "width": 191,
+      "height": 54,
+      "recolor": true
+    },
+    {
+      "id": "Gren30mm01",
+      "name": "Gren 30mm 01",
+      "category": "launchers",
+      "file": "parts/launchers/Gren30mm01.png",
+      "width": 86,
+      "height": 24,
+      "recolor": true
+    },
+    {
+      "id": "Gren40mm01",
+      "name": "Gren 40mm 01",
+      "category": "launchers",
+      "file": "parts/launchers/Gren40mm01.png",
+      "width": 86,
+      "height": 36,
+      "recolor": true
+    },
+    {
+      "id": "Gren40mm02",
+      "name": "Gren 40mm 02",
+      "category": "launchers",
+      "file": "parts/launchers/Gren40mm02.png",
+      "width": 87,
+      "height": 36,
+      "recolor": true
+    },
+    {
+      "id": "Gren40mm03",
+      "name": "Gren 40mm 03",
+      "category": "launchers",
+      "file": "parts/launchers/Gren40mm03.png",
+      "width": 86,
+      "height": 36,
+      "recolor": true
+    },
+    {
+      "id": "Gren40mm04",
+      "name": "Gren 40mm 04",
+      "category": "launchers",
+      "file": "parts/launchers/Gren40mm04.png",
+      "width": 90,
+      "height": 36,
+      "recolor": true
+    },
+    {
+      "id": "Gren40mmG2",
+      "name": "Gren 40mm G 2",
+      "category": "launchers",
+      "file": "parts/launchers/Gren40mmG2.png",
+      "width": 64,
+      "height": 33,
+      "recolor": true
+    },
+    {
+      "id": "Gren40mmG3",
+      "name": "Gren 40mm G 3",
+      "category": "launchers",
+      "file": "parts/launchers/Gren40mmG3.png",
+      "width": 63,
+      "height": 31,
+      "recolor": true
+    },
+    {
+      "id": "Gren40mmG4",
+      "name": "Gren 40mm G 4",
+      "category": "launchers",
+      "file": "parts/launchers/Gren40mmG4.png",
+      "width": 68,
+      "height": 32,
+      "recolor": true
+    },
+    {
+      "id": "Gren40mmPracticeG",
+      "name": "Gren 40mm Practice G",
+      "category": "launchers",
+      "file": "parts/launchers/Gren40mmPracticeG.png",
+      "width": 63,
+      "height": 32,
+      "recolor": true
+    },
+    {
+      "id": "Gren40mmS",
+      "name": "Gren 40mm S",
+      "category": "launchers",
+      "file": "parts/launchers/Gren40mmS.png",
+      "width": 51,
+      "height": 36,
+      "recolor": true
+    },
+    {
+      "id": "Flashlight01",
+      "name": "Flashlight 01",
+      "category": "lights",
+      "file": "parts/lights/Flashlight01.png",
+      "width": 84,
+      "height": 25,
+      "recolor": true
+    },
+    {
+      "id": "Flashlight02",
+      "name": "Flashlight 02",
+      "category": "lights",
+      "file": "parts/lights/Flashlight02.png",
+      "width": 106,
+      "height": 29,
+      "recolor": true
+    },
+    {
+      "id": "Flashlight03",
+      "name": "Flashlight 03",
+      "category": "lights",
+      "file": "parts/lights/Flashlight03.png",
+      "width": 89,
+      "height": 24,
+      "recolor": true
+    },
+    {
+      "id": "Flashlight04",
+      "name": "Flashlight 04",
+      "category": "lights",
+      "file": "parts/lights/Flashlight04.png",
+      "width": 64,
+      "height": 34,
+      "recolor": true
+    },
+    {
+      "id": "Laser001",
+      "name": "Laser 001",
+      "category": "lights",
+      "file": "parts/lights/Laser001.png",
+      "width": 136,
+      "height": 108,
+      "recolor": true
+    },
+    {
+      "id": "Laser001S",
+      "name": "Laser 001S",
+      "category": "lights",
+      "file": "parts/lights/Laser001S.png",
+      "width": 136,
+      "height": 65,
+      "recolor": true
+    },
+    {
+      "id": "Laser001T",
+      "name": "Laser 001T",
+      "category": "lights",
+      "file": "parts/lights/Laser001T.png",
+      "width": 136,
+      "height": 32,
+      "recolor": true
+    },
+    {
+      "id": "Laser002D",
+      "name": "Laser 002D",
+      "category": "lights",
+      "file": "parts/lights/Laser002D.png",
+      "width": 90,
+      "height": 34,
+      "recolor": true
+    },
+    {
+      "id": "Laser002S",
+      "name": "Laser 002S",
+      "category": "lights",
+      "file": "parts/lights/Laser002S.png",
+      "width": 88,
+      "height": 55,
+      "recolor": true
+    },
+    {
+      "id": "Laser002U",
+      "name": "Laser 002U",
+      "category": "lights",
+      "file": "parts/lights/Laser002U.png",
+      "width": 89,
+      "height": 34,
+      "recolor": true
+    },
+    {
+      "id": "AmmoBelt01",
+      "name": "Ammo Belt 01",
+      "category": "magazines",
+      "file": "parts/magazines/AmmoBelt01.png",
+      "width": 17,
+      "height": 21,
+      "recolor": true
+    },
+    {
+      "id": "MagAcc01",
+      "name": "Mag Acc 01",
+      "category": "magazines",
+      "file": "parts/magazines/MagAcc01.png",
+      "width": 53,
+      "height": 32,
+      "recolor": true
+    },
+    {
+      "id": "MagAcc02",
+      "name": "Mag Acc 02",
+      "category": "magazines",
+      "file": "parts/magazines/MagAcc02.png",
+      "width": 56,
+      "height": 31,
+      "recolor": true
+    },
+    {
+      "id": "MagAcc03",
+      "name": "Mag Acc 03",
+      "category": "magazines",
+      "file": "parts/magazines/MagAcc03.png",
+      "width": 53,
+      "height": 17,
+      "recolor": true
+    },
+    {
+      "id": "MagAcc04",
+      "name": "Mag Acc 04",
+      "category": "magazines",
+      "file": "parts/magazines/MagAcc04.png",
+      "width": 56,
+      "height": 57,
+      "recolor": true
+    },
+    {
+      "id": "MagAdapter01",
+      "name": "Mag Adapter 01",
+      "category": "magazines",
+      "file": "parts/magazines/MagAdapter01.png",
+      "width": 82,
+      "height": 103,
+      "recolor": true
+    },
+    {
+      "id": "RMag001",
+      "name": "R Mag 001",
+      "category": "magazines",
+      "file": "parts/magazines/RMag001.png",
+      "width": 68,
+      "height": 143,
+      "recolor": true
+    },
+    {
+      "id": "RMag002",
+      "name": "R Mag 002",
+      "category": "magazines",
+      "file": "parts/magazines/RMag002.png",
+      "width": 51,
+      "height": 101,
+      "recolor": true
+    },
+    {
+      "id": "RMag003",
+      "name": "R Mag 003",
+      "category": "magazines",
+      "file": "parts/magazines/RMag003.png",
+      "width": 67,
+      "height": 148,
+      "recolor": true
+    },
+    {
+      "id": "RMag003F",
+      "name": "R Mag 003F",
+      "category": "magazines",
+      "file": "parts/magazines/RMag003F.png",
+      "width": 67,
+      "height": 148,
+      "recolor": true
+    },
+    {
+      "id": "RMag004",
+      "name": "R Mag 004",
+      "category": "magazines",
+      "file": "parts/magazines/RMag004.png",
+      "width": 119,
+      "height": 156,
+      "recolor": true
+    },
+    {
+      "id": "RMag005",
+      "name": "R Mag 005",
+      "category": "magazines",
+      "file": "parts/magazines/RMag005.png",
+      "width": 102,
+      "height": 157,
+      "recolor": true
+    },
+    {
+      "id": "RMag006",
+      "name": "R Mag 006",
+      "category": "magazines",
+      "file": "parts/magazines/RMag006.png",
+      "width": 81,
+      "height": 99,
+      "recolor": true
+    },
+    {
+      "id": "RMag007",
+      "name": "R Mag 007",
+      "category": "magazines",
+      "file": "parts/magazines/RMag007.png",
+      "width": 81,
+      "height": 71,
+      "recolor": true
+    },
+    {
+      "id": "RMag008",
+      "name": "R Mag 008",
+      "category": "magazines",
+      "file": "parts/magazines/RMag008.png",
+      "width": 62,
+      "height": 116,
+      "recolor": true
+    },
+    {
+      "id": "RMag009",
+      "name": "R Mag 009",
+      "category": "magazines",
+      "file": "parts/magazines/RMag009.png",
+      "width": 61,
+      "height": 119,
+      "recolor": true
+    },
+    {
+      "id": "RMag010",
+      "name": "R Mag 010",
+      "category": "magazines",
+      "file": "parts/magazines/RMag010.png",
+      "width": 67,
+      "height": 148,
+      "recolor": true
+    },
+    {
+      "id": "RMag011",
+      "name": "R Mag 011",
+      "category": "magazines",
+      "file": "parts/magazines/RMag011.png",
+      "width": 52,
+      "height": 107,
+      "recolor": true
+    },
+    {
+      "id": "RMag012",
+      "name": "R Mag 012",
+      "category": "magazines",
+      "file": "parts/magazines/RMag012.png",
+      "width": 88,
+      "height": 93,
+      "recolor": true
+    },
+    {
+      "id": "RMag013",
+      "name": "R Mag 013",
+      "category": "magazines",
+      "file": "parts/magazines/RMag013.png",
+      "width": 83,
+      "height": 136,
+      "recolor": true
+    },
+    {
+      "id": "RMag013F",
+      "name": "R Mag 013F",
+      "category": "magazines",
+      "file": "parts/magazines/RMag013F.png",
+      "width": 83,
+      "height": 136,
+      "recolor": true
+    },
+    {
+      "id": "RMag014",
+      "name": "R Mag 014",
+      "category": "magazines",
+      "file": "parts/magazines/RMag014.png",
+      "width": 94,
+      "height": 115,
+      "recolor": true
+    },
+    {
+      "id": "RMag015",
+      "name": "R Mag 015",
+      "category": "magazines",
+      "file": "parts/magazines/RMag015.png",
+      "width": 72,
+      "height": 148,
+      "recolor": true
+    },
+    {
+      "id": "RMag016",
+      "name": "R Mag 016",
+      "category": "magazines",
+      "file": "parts/magazines/RMag016.png",
+      "width": 59,
+      "height": 150,
+      "recolor": true
+    },
+    {
+      "id": "RMag017",
+      "name": "R Mag 017",
+      "category": "magazines",
+      "file": "parts/magazines/RMag017.png",
+      "width": 47,
+      "height": 96,
+      "recolor": true
+    },
+    {
+      "id": "RMag018",
+      "name": "R Mag 018",
+      "category": "magazines",
+      "file": "parts/magazines/RMag018.png",
+      "width": 82,
+      "height": 162,
+      "recolor": true
+    },
+    {
+      "id": "RMag018F",
+      "name": "R Mag 018F",
+      "category": "magazines",
+      "file": "parts/magazines/RMag018F.png",
+      "width": 82,
+      "height": 162,
+      "recolor": true
+    },
+    {
+      "id": "RMag019",
+      "name": "R Mag 019",
+      "category": "magazines",
+      "file": "parts/magazines/RMag019.png",
+      "width": 82,
+      "height": 162,
+      "recolor": true
+    },
+    {
+      "id": "RMag020",
+      "name": "R Mag 020",
+      "category": "magazines",
+      "file": "parts/magazines/RMag020.png",
+      "width": 79,
+      "height": 144,
+      "recolor": true
+    },
+    {
+      "id": "RMag021",
+      "name": "R Mag 021",
+      "category": "magazines",
+      "file": "parts/magazines/RMag021.png",
+      "width": 38,
+      "height": 139,
+      "recolor": true
+    },
+    {
+      "id": "RMag022",
+      "name": "R Mag 022",
+      "category": "magazines",
+      "file": "parts/magazines/RMag022.png",
+      "width": 72,
+      "height": 130,
+      "recolor": true
+    },
+    {
+      "id": "RMag023",
+      "name": "R Mag 023",
+      "category": "magazines",
+      "file": "parts/magazines/RMag023.png",
+      "width": 69,
+      "height": 88,
+      "recolor": true
+    },
+    {
+      "id": "RMag024",
+      "name": "R Mag 024",
+      "category": "magazines",
+      "file": "parts/magazines/RMag024.png",
+      "width": 56,
+      "height": 127,
+      "recolor": true
+    },
+    {
+      "id": "RMag025",
+      "name": "R Mag 025",
+      "category": "magazines",
+      "file": "parts/magazines/RMag025.png",
+      "width": 59,
+      "height": 91,
+      "recolor": true
+    },
+    {
+      "id": "Compensator001",
+      "name": "Compensator 001",
+      "category": "muzzles",
+      "file": "parts/muzzles/Compensator001.png",
+      "width": 50,
+      "height": 21,
+      "recolor": true
+    },
+    {
+      "id": "Compensator002",
+      "name": "Compensator 002",
+      "category": "muzzles",
+      "file": "parts/muzzles/Compensator002.png",
+      "width": 40,
+      "height": 21,
+      "recolor": true
+    },
+    {
+      "id": "Compensator003",
+      "name": "Compensator 003",
+      "category": "muzzles",
+      "file": "parts/muzzles/Compensator003.png",
+      "width": 43,
+      "height": 20,
+      "recolor": true
+    },
+    {
+      "id": "Compensator004",
+      "name": "Compensator 004",
+      "category": "muzzles",
+      "file": "parts/muzzles/Compensator004.png",
+      "width": 73,
+      "height": 25,
+      "recolor": true
+    },
+    {
+      "id": "Compensator005",
+      "name": "Compensator 005",
+      "category": "muzzles",
+      "file": "parts/muzzles/Compensator005.png",
+      "width": 53,
+      "height": 25,
+      "recolor": true
+    },
+    {
+      "id": "FlashHider001",
+      "name": "Flash Hider 001",
+      "category": "muzzles",
+      "file": "parts/muzzles/FlashHider001.png",
+      "width": 39,
+      "height": 20,
+      "recolor": true
+    },
+    {
+      "id": "FlashHider002",
+      "name": "Flash Hider 002",
+      "category": "muzzles",
+      "file": "parts/muzzles/FlashHider002.png",
+      "width": 67,
+      "height": 30,
+      "recolor": true
+    },
+    {
+      "id": "FlashHider003",
+      "name": "Flash Hider 003",
+      "category": "muzzles",
+      "file": "parts/muzzles/FlashHider003.png",
+      "width": 62,
+      "height": 21,
+      "recolor": true
+    },
+    {
+      "id": "FlashHider004",
+      "name": "Flash Hider 004",
+      "category": "muzzles",
+      "file": "parts/muzzles/FlashHider004.png",
+      "width": 61,
+      "height": 21,
+      "recolor": true
+    },
+    {
+      "id": "FlashHider005",
+      "name": "Flash Hider 005",
+      "category": "muzzles",
+      "file": "parts/muzzles/FlashHider005.png",
+      "width": 60,
+      "height": 18,
+      "recolor": true
+    },
+    {
+      "id": "FlashHider006",
+      "name": "Flash Hider 006",
+      "category": "muzzles",
+      "file": "parts/muzzles/FlashHider006.png",
+      "width": 54,
+      "height": 22,
+      "recolor": true
+    },
+    {
+      "id": "FlashHider007",
+      "name": "Flash Hider 007",
+      "category": "muzzles",
+      "file": "parts/muzzles/FlashHider007.png",
+      "width": 86,
+      "height": 23,
+      "recolor": true
+    },
+    {
+      "id": "FlashHider008",
+      "name": "Flash Hider 008",
+      "category": "muzzles",
+      "file": "parts/muzzles/FlashHider008.png",
+      "width": 54,
+      "height": 23,
+      "recolor": true
+    },
+    {
+      "id": "FlashHider009",
+      "name": "Flash Hider 009",
+      "category": "muzzles",
+      "file": "parts/muzzles/FlashHider009.png",
+      "width": 48,
+      "height": 18,
+      "recolor": true
+    },
+    {
+      "id": "FlashHider010",
+      "name": "Flash Hider 010",
+      "category": "muzzles",
+      "file": "parts/muzzles/FlashHider010.png",
+      "width": 36,
+      "height": 17,
+      "recolor": true
+    },
+    {
+      "id": "FlashHider011",
+      "name": "Flash Hider 011",
+      "category": "muzzles",
+      "file": "parts/muzzles/FlashHider011.png",
+      "width": 115,
+      "height": 19,
+      "recolor": true
+    },
+    {
+      "id": "FlashHider012",
+      "name": "Flash Hider 012",
+      "category": "muzzles",
+      "file": "parts/muzzles/FlashHider012.png",
+      "width": 50,
+      "height": 22,
+      "recolor": true
+    },
+    {
+      "id": "FlashHider013",
+      "name": "Flash Hider 013",
+      "category": "muzzles",
+      "file": "parts/muzzles/FlashHider013.png",
+      "width": 54,
+      "height": 21,
+      "recolor": true
+    },
+    {
+      "id": "FlashHider014",
+      "name": "Flash Hider 014",
+      "category": "muzzles",
+      "file": "parts/muzzles/FlashHider014.png",
+      "width": 64,
+      "height": 21,
+      "recolor": true
+    },
+    {
+      "id": "FlashHider015",
+      "name": "Flash Hider 015",
+      "category": "muzzles",
+      "file": "parts/muzzles/FlashHider015.png",
+      "width": 59,
+      "height": 18,
+      "recolor": true
+    },
+    {
+      "id": "FlashHider016",
+      "name": "Flash Hider 016",
+      "category": "muzzles",
+      "file": "parts/muzzles/FlashHider016.png",
+      "width": 58,
+      "height": 20,
+      "recolor": true
+    },
+    {
+      "id": "FlashHider017",
+      "name": "Flash Hider 017",
+      "category": "muzzles",
+      "file": "parts/muzzles/FlashHider017.png",
+      "width": 63,
+      "height": 19,
+      "recolor": true
+    },
+    {
+      "id": "FlashHider018",
+      "name": "Flash Hider 018",
+      "category": "muzzles",
+      "file": "parts/muzzles/FlashHider018.png",
+      "width": 87,
+      "height": 25,
+      "recolor": true
+    },
+    {
+      "id": "FlashHider019",
+      "name": "Flash Hider 019",
+      "category": "muzzles",
+      "file": "parts/muzzles/FlashHider019.png",
+      "width": 62,
+      "height": 21,
+      "recolor": true
+    },
+    {
+      "id": "MuzzleFlash01",
+      "name": "Muzzle Flash 01",
+      "category": "muzzles",
+      "file": "parts/muzzles/MuzzleFlash01.png",
+      "width": 359,
+      "height": 217,
+      "recolor": true
+    },
+    {
+      "id": "MuzzleFlash02",
+      "name": "Muzzle Flash 02",
+      "category": "muzzles",
+      "file": "parts/muzzles/MuzzleFlash02.png",
+      "width": 230,
+      "height": 144,
+      "recolor": true
+    },
+    {
+      "id": "MuzzleFlash03",
+      "name": "Muzzle Flash 03",
+      "category": "muzzles",
+      "file": "parts/muzzles/MuzzleFlash03.png",
+      "width": 398,
+      "height": 320,
+      "recolor": true
+    },
+    {
+      "id": "Silencer01",
+      "name": "Silencer 01",
+      "category": "muzzles",
+      "file": "parts/muzzles/Silencer01.png",
+      "width": 171,
+      "height": 38,
+      "recolor": true
+    },
+    {
+      "id": "Silencer02",
+      "name": "Silencer 02",
+      "category": "muzzles",
+      "file": "parts/muzzles/Silencer02.png",
+      "width": 167,
+      "height": 32,
+      "recolor": true
+    },
+    {
+      "id": "Silencer03",
+      "name": "Silencer 03",
+      "category": "muzzles",
+      "file": "parts/muzzles/Silencer03.png",
+      "width": 155,
+      "height": 32,
+      "recolor": true
+    },
+    {
+      "id": "Silencer04",
+      "name": "Silencer 04",
+      "category": "muzzles",
+      "file": "parts/muzzles/Silencer04.png",
+      "width": 128,
+      "height": 35,
+      "recolor": true
+    },
+    {
+      "id": "Silencer05",
+      "name": "Silencer 05",
+      "category": "muzzles",
+      "file": "parts/muzzles/Silencer05.png",
+      "width": 144,
+      "height": 30,
+      "recolor": true
+    },
+    {
+      "id": "Silencer06",
+      "name": "Silencer 06",
+      "category": "muzzles",
+      "file": "parts/muzzles/Silencer06.png",
+      "width": 144,
+      "height": 30,
+      "recolor": true
+    },
+    {
+      "id": "Silencer07",
+      "name": "Silencer 07",
+      "category": "muzzles",
+      "file": "parts/muzzles/Silencer07.png",
+      "width": 181,
+      "height": 31,
+      "recolor": true
+    },
+    {
+      "id": "Holo001",
+      "name": "Holo 001",
+      "category": "optics",
+      "file": "parts/optics/Holo001.png",
+      "width": 90,
+      "height": 51,
+      "recolor": true
+    },
+    {
+      "id": "Holo002",
+      "name": "Holo 002",
+      "category": "optics",
+      "file": "parts/optics/Holo002.png",
+      "width": 112,
+      "height": 51,
+      "recolor": true
+    },
+    {
+      "id": "Holo003",
+      "name": "Holo 003",
+      "category": "optics",
+      "file": "parts/optics/Holo003.png",
+      "width": 102,
+      "height": 55,
+      "recolor": true
+    },
+    {
+      "id": "Holo005",
+      "name": "Holo 005",
+      "category": "optics",
+      "file": "parts/optics/Holo005.png",
+      "width": 119,
+      "height": 55,
+      "recolor": true
+    },
+    {
+      "id": "Holo006",
+      "name": "Holo 006",
+      "category": "optics",
+      "file": "parts/optics/Holo006.png",
+      "width": 99,
+      "height": 53,
+      "recolor": true
+    },
+    {
+      "id": "Holo007",
+      "name": "Holo 007",
+      "category": "optics",
+      "file": "parts/optics/Holo007.png",
+      "width": 111,
+      "height": 53,
+      "recolor": true
+    },
+    {
+      "id": "Holo008",
+      "name": "Holo 008",
+      "category": "optics",
+      "file": "parts/optics/Holo008.png",
+      "width": 76,
+      "height": 50,
+      "recolor": true
+    },
+    {
+      "id": "ISight001",
+      "name": "I Sight 001",
+      "category": "optics",
+      "file": "parts/optics/ISight001.png",
+      "width": 46,
+      "height": 77,
+      "recolor": true
+    },
+    {
+      "id": "ISight002",
+      "name": "I Sight 002",
+      "category": "optics",
+      "file": "parts/optics/ISight002.png",
+      "width": 146,
+      "height": 38,
+      "recolor": true
+    },
+    {
+      "id": "ISight003",
+      "name": "I Sight 003",
+      "category": "optics",
+      "file": "parts/optics/ISight003.png",
+      "width": 57,
+      "height": 38,
+      "recolor": true
+    },
+    {
+      "id": "ISight004",
+      "name": "I Sight 004",
+      "category": "optics",
+      "file": "parts/optics/ISight004.png",
+      "width": 44,
+      "height": 43,
+      "recolor": true
+    },
+    {
+      "id": "ISight004A",
+      "name": "I Sight 004A",
+      "category": "optics",
+      "file": "parts/optics/ISight004A.png",
+      "width": 44,
+      "height": 43,
+      "recolor": true
+    },
+    {
+      "id": "ISight004B",
+      "name": "I Sight 004B",
+      "category": "optics",
+      "file": "parts/optics/ISight004B.png",
+      "width": 43,
+      "height": 13,
+      "recolor": true
+    },
+    {
+      "id": "ISight005",
+      "name": "I Sight 005",
+      "category": "optics",
+      "file": "parts/optics/ISight005.png",
+      "width": 25,
+      "height": 53,
+      "recolor": true
+    },
+    {
+      "id": "ISight006",
+      "name": "I Sight 006",
+      "category": "optics",
+      "file": "parts/optics/ISight006.png",
+      "width": 60,
+      "height": 50,
+      "recolor": true
+    },
+    {
+      "id": "ISight007",
+      "name": "I Sight 007",
+      "category": "optics",
+      "file": "parts/optics/ISight007.png",
+      "width": 43,
+      "height": 15,
+      "recolor": true
+    },
+    {
+      "id": "ISight007A",
+      "name": "I Sight 007A",
+      "category": "optics",
+      "file": "parts/optics/ISight007A.png",
+      "width": 24,
+      "height": 15,
+      "recolor": true
+    },
+    {
+      "id": "ISight007B",
+      "name": "I Sight 007B",
+      "category": "optics",
+      "file": "parts/optics/ISight007B.png",
+      "width": 32,
+      "height": 14,
+      "recolor": true
+    },
+    {
+      "id": "ISight008",
+      "name": "I Sight 008",
+      "category": "optics",
+      "file": "parts/optics/ISight008.png",
+      "width": 44,
+      "height": 16,
+      "recolor": true
+    },
+    {
+      "id": "ISight008A",
+      "name": "I Sight 008A",
+      "category": "optics",
+      "file": "parts/optics/ISight008A.png",
+      "width": 26,
+      "height": 15,
+      "recolor": true
+    },
+    {
+      "id": "ISight008B",
+      "name": "I Sight 008B",
+      "category": "optics",
+      "file": "parts/optics/ISight008B.png",
+      "width": 31,
+      "height": 12,
+      "recolor": true
+    },
+    {
+      "id": "ISight009",
+      "name": "I Sight 009",
+      "category": "optics",
+      "file": "parts/optics/ISight009.png",
+      "width": 47,
+      "height": 16,
+      "recolor": true
+    },
+    {
+      "id": "ISight009B",
+      "name": "I Sight 009B",
+      "category": "optics",
+      "file": "parts/optics/ISight009B.png",
+      "width": 35,
+      "height": 12,
+      "recolor": true
+    },
+    {
+      "id": "ISight010",
+      "name": "I Sight 010",
+      "category": "optics",
+      "file": "parts/optics/ISight010.png",
+      "width": 25,
+      "height": 37,
+      "recolor": true
+    },
+    {
+      "id": "ISight011",
+      "name": "I Sight 011",
+      "category": "optics",
+      "file": "parts/optics/ISight011.png",
+      "width": 30,
+      "height": 36,
+      "recolor": true
+    },
+    {
+      "id": "ISight012",
+      "name": "I Sight 012",
+      "category": "optics",
+      "file": "parts/optics/ISight012.png",
+      "width": 19,
+      "height": 61,
+      "recolor": true
+    },
+    {
+      "id": "ISight013",
+      "name": "I Sight 013",
+      "category": "optics",
+      "file": "parts/optics/ISight013.png",
+      "width": 97,
+      "height": 39,
+      "recolor": true
+    },
+    {
+      "id": "ISight014",
+      "name": "I Sight 014",
+      "category": "optics",
+      "file": "parts/optics/ISight014.png",
+      "width": 31,
+      "height": 53,
+      "recolor": true
+    },
+    {
+      "id": "ISight015",
+      "name": "I Sight 015",
+      "category": "optics",
+      "file": "parts/optics/ISight015.png",
+      "width": 54,
+      "height": 43,
+      "recolor": true
+    },
+    {
+      "id": "ISight016",
+      "name": "I Sight 016",
+      "category": "optics",
+      "file": "parts/optics/ISight016.png",
+      "width": 38,
+      "height": 43,
+      "recolor": true
+    },
+    {
+      "id": "ISight016A",
+      "name": "I Sight 016A",
+      "category": "optics",
+      "file": "parts/optics/ISight016A.png",
+      "width": 38,
+      "height": 11,
+      "recolor": true
+    },
+    {
+      "id": "ISight016B",
+      "name": "I Sight 016B",
+      "category": "optics",
+      "file": "parts/optics/ISight016B.png",
+      "width": 22,
+      "height": 41,
+      "recolor": true
+    },
+    {
+      "id": "ISight017",
+      "name": "I Sight 017",
+      "category": "optics",
+      "file": "parts/optics/ISight017.png",
+      "width": 45,
+      "height": 18,
+      "recolor": true
+    },
+    {
+      "id": "ISight017A",
+      "name": "I Sight 017A",
+      "category": "optics",
+      "file": "parts/optics/ISight017A.png",
+      "width": 31,
+      "height": 11,
+      "recolor": true
+    },
+    {
+      "id": "ISight017B",
+      "name": "I Sight 017B",
+      "category": "optics",
+      "file": "parts/optics/ISight017B.png",
+      "width": 27,
+      "height": 18,
+      "recolor": true
+    },
+    {
+      "id": "ISight018",
+      "name": "I Sight 018",
+      "category": "optics",
+      "file": "parts/optics/ISight018.png",
+      "width": 61,
+      "height": 84,
+      "recolor": true
+    },
+    {
+      "id": "ISight018A",
+      "name": "I Sight 018A",
+      "category": "optics",
+      "file": "parts/optics/ISight018A.png",
+      "width": 15,
+      "height": 45,
+      "recolor": true
+    },
+    {
+      "id": "ISight018B",
+      "name": "I Sight 018B",
+      "category": "optics",
+      "file": "parts/optics/ISight018B.png",
+      "width": 61,
+      "height": 52,
+      "recolor": true
+    },
+    {
+      "id": "ISight019",
+      "name": "I Sight 019",
+      "category": "optics",
+      "file": "parts/optics/ISight019.png",
+      "width": 29,
+      "height": 38,
+      "recolor": true
+    },
+    {
+      "id": "ISight020",
+      "name": "I Sight 020",
+      "category": "optics",
+      "file": "parts/optics/ISight020.png",
+      "width": 80,
+      "height": 40,
+      "recolor": true
+    },
+    {
+      "id": "ISight020A",
+      "name": "I Sight 020A",
+      "category": "optics",
+      "file": "parts/optics/ISight020A.png",
+      "width": 7,
+      "height": 45,
+      "recolor": true
+    },
+    {
+      "id": "ISight021",
+      "name": "I Sight 021",
+      "category": "optics",
+      "file": "parts/optics/ISight021.png",
+      "width": 32,
+      "height": 34,
+      "recolor": true
+    },
+    {
+      "id": "ISight022",
+      "name": "I Sight 022",
+      "category": "optics",
+      "file": "parts/optics/ISight022.png",
+      "width": 24,
+      "height": 33,
+      "recolor": true
+    },
+    {
+      "id": "ISight023",
+      "name": "I Sight 023",
+      "category": "optics",
+      "file": "parts/optics/ISight023.png",
+      "width": 14,
+      "height": 59,
+      "recolor": true
+    },
+    {
+      "id": "ISight024",
+      "name": "I Sight 024",
+      "category": "optics",
+      "file": "parts/optics/ISight024.png",
+      "width": 29,
+      "height": 23,
+      "recolor": true
+    },
+    {
+      "id": "ISight025",
+      "name": "I Sight 025",
+      "category": "optics",
+      "file": "parts/optics/ISight025.png",
+      "width": 14,
+      "height": 38,
+      "recolor": true
+    },
+    {
+      "id": "ISight026",
+      "name": "I Sight 026",
+      "category": "optics",
+      "file": "parts/optics/ISight026.png",
+      "width": 20,
+      "height": 27,
+      "recolor": true
+    },
+    {
+      "id": "ISight027",
+      "name": "I Sight 027",
+      "category": "optics",
+      "file": "parts/optics/ISight027.png",
+      "width": 8,
+      "height": 26,
+      "recolor": true
+    },
+    {
+      "id": "ISight028",
+      "name": "I Sight 028",
+      "category": "optics",
+      "file": "parts/optics/ISight028.png",
+      "width": 31,
+      "height": 39,
+      "recolor": true
+    },
+    {
+      "id": "ISight028A",
+      "name": "I Sight 028A",
+      "category": "optics",
+      "file": "parts/optics/ISight028A.png",
+      "width": 13,
+      "height": 33,
+      "recolor": true
+    },
+    {
+      "id": "ISight028B",
+      "name": "I Sight 028B",
+      "category": "optics",
+      "file": "parts/optics/ISight028B.png",
+      "width": 27,
+      "height": 16,
+      "recolor": true
+    },
+    {
+      "id": "ISight029",
+      "name": "I Sight 029",
+      "category": "optics",
+      "file": "parts/optics/ISight029.png",
+      "width": 30,
+      "height": 39,
+      "recolor": true
+    },
+    {
+      "id": "ISight029A",
+      "name": "I Sight 029A",
+      "category": "optics",
+      "file": "parts/optics/ISight029A.png",
+      "width": 11,
+      "height": 33,
+      "recolor": true
+    },
+    {
+      "id": "ISight030",
+      "name": "I Sight 030",
+      "category": "optics",
+      "file": "parts/optics/ISight030.png",
+      "width": 71,
+      "height": 60,
+      "recolor": true
+    },
+    {
+      "id": "ISight030A",
+      "name": "I Sight 030A",
+      "category": "optics",
+      "file": "parts/optics/ISight030A.png",
+      "width": 6,
+      "height": 57,
+      "recolor": true
+    },
+    {
+      "id": "ISight030B",
+      "name": "I Sight 030B",
+      "category": "optics",
+      "file": "parts/optics/ISight030B.png",
+      "width": 71,
+      "height": 16,
+      "recolor": true
+    },
+    {
+      "id": "ISight031",
+      "name": "I Sight 031",
+      "category": "optics",
+      "file": "parts/optics/ISight031.png",
+      "width": 44,
+      "height": 47,
+      "recolor": true
+    },
+    {
+      "id": "ISight031A",
+      "name": "I Sight 031A",
+      "category": "optics",
+      "file": "parts/optics/ISight031A.png",
+      "width": 42,
+      "height": 15,
+      "recolor": true
+    },
+    {
+      "id": "ISight031B",
+      "name": "I Sight 031B",
+      "category": "optics",
+      "file": "parts/optics/ISight031B.png",
+      "width": 44,
+      "height": 47,
+      "recolor": true
+    },
+    {
+      "id": "ISight032",
+      "name": "I Sight 032",
+      "category": "optics",
+      "file": "parts/optics/ISight032.png",
+      "width": 44,
+      "height": 25,
+      "recolor": true
+    },
+    {
+      "id": "ISight032A",
+      "name": "I Sight 032A",
+      "category": "optics",
+      "file": "parts/optics/ISight032A.png",
+      "width": 34,
+      "height": 17,
+      "recolor": true
+    },
+    {
+      "id": "ISight032B",
+      "name": "I Sight 032B",
+      "category": "optics",
+      "file": "parts/optics/ISight032B.png",
+      "width": 44,
+      "height": 17,
+      "recolor": true
+    },
+    {
+      "id": "ISight033",
+      "name": "I Sight 033",
+      "category": "optics",
+      "file": "parts/optics/ISight033.png",
+      "width": 47,
+      "height": 49,
+      "recolor": true
+    },
+    {
+      "id": "ISight033A",
+      "name": "I Sight 033A",
+      "category": "optics",
+      "file": "parts/optics/ISight033A.png",
+      "width": 43,
+      "height": 12,
+      "recolor": true
+    },
+    {
+      "id": "ISight033B",
+      "name": "I Sight 033B",
+      "category": "optics",
+      "file": "parts/optics/ISight033B.png",
+      "width": 47,
+      "height": 49,
+      "recolor": true
+    },
+    {
+      "id": "ISight034",
+      "name": "I Sight 034",
+      "category": "optics",
+      "file": "parts/optics/ISight034.png",
+      "width": 22,
+      "height": 16,
+      "recolor": true
+    },
+    {
+      "id": "ISight035",
+      "name": "I Sight 035",
+      "category": "optics",
+      "file": "parts/optics/ISight035.png",
+      "width": 40,
+      "height": 20,
+      "recolor": true
+    },
+    {
+      "id": "ISight036",
+      "name": "I Sight 036",
+      "category": "optics",
+      "file": "parts/optics/ISight036.png",
+      "width": 20,
+      "height": 26,
+      "recolor": true
+    },
+    {
+      "id": "ISight037",
+      "name": "I Sight 037",
+      "category": "optics",
+      "file": "parts/optics/ISight037.png",
+      "width": 45,
+      "height": 24,
+      "recolor": true
+    },
+    {
+      "id": "ISight038",
+      "name": "I Sight 038",
+      "category": "optics",
+      "file": "parts/optics/ISight038.png",
+      "width": 8,
+      "height": 55,
+      "recolor": true
+    },
+    {
+      "id": "ISight039",
+      "name": "I Sight 039",
+      "category": "optics",
+      "file": "parts/optics/ISight039.png",
+      "width": 14,
+      "height": 16,
+      "recolor": true
+    },
+    {
+      "id": "ISight040",
+      "name": "I Sight 040",
+      "category": "optics",
+      "file": "parts/optics/ISight040.png",
+      "width": 49,
+      "height": 24,
+      "recolor": true
+    },
+    {
+      "id": "ISight041",
+      "name": "I Sight 041",
+      "category": "optics",
+      "file": "parts/optics/ISight041.png",
+      "width": 20,
+      "height": 41,
+      "recolor": true
+    },
+    {
+      "id": "Magnifier001",
+      "name": "Magnifier 001",
+      "category": "optics",
+      "file": "parts/optics/Magnifier001.png",
+      "width": 94,
+      "height": 37,
+      "recolor": true
+    },
+    {
+      "id": "Magnifier002",
+      "name": "Magnifier 002",
+      "category": "optics",
+      "file": "parts/optics/Magnifier002.png",
+      "width": 89,
+      "height": 34,
+      "recolor": true
+    },
+    {
+      "id": "Magnifier003",
+      "name": "Magnifier 003",
+      "category": "optics",
+      "file": "parts/optics/Magnifier003.png",
+      "width": 88,
+      "height": 38,
+      "recolor": true
+    },
+    {
+      "id": "RedDot001",
+      "name": "Red Dot 001",
+      "category": "optics",
+      "file": "parts/optics/RedDot001.png",
+      "width": 96,
+      "height": 62,
+      "recolor": true
+    },
+    {
+      "id": "RedDot002",
+      "name": "Red Dot 002",
+      "category": "optics",
+      "file": "parts/optics/RedDot002.png",
+      "width": 96,
+      "height": 65,
+      "recolor": true
+    },
+    {
+      "id": "RedDot003",
+      "name": "Red Dot 003",
+      "category": "optics",
+      "file": "parts/optics/RedDot003.png",
+      "width": 98,
+      "height": 46,
+      "recolor": true
+    },
+    {
+      "id": "RedDot004",
+      "name": "Red Dot 004",
+      "category": "optics",
+      "file": "parts/optics/RedDot004.png",
+      "width": 98,
+      "height": 46,
+      "recolor": true
+    },
+    {
+      "id": "RedDot005",
+      "name": "Red Dot 005",
+      "category": "optics",
+      "file": "parts/optics/RedDot005.png",
+      "width": 58,
+      "height": 33,
+      "recolor": true
+    },
+    {
+      "id": "RedDot006",
+      "name": "Red Dot 006",
+      "category": "optics",
+      "file": "parts/optics/RedDot006.png",
+      "width": 93,
+      "height": 57,
+      "recolor": true
+    },
+    {
+      "id": "RedDot007",
+      "name": "Red Dot 007",
+      "category": "optics",
+      "file": "parts/optics/RedDot007.png",
+      "width": 33,
+      "height": 26,
+      "recolor": true
+    },
+    {
+      "id": "RedDot008",
+      "name": "Red Dot 008",
+      "category": "optics",
+      "file": "parts/optics/RedDot008.png",
+      "width": 97,
+      "height": 63,
+      "recolor": true
+    },
+    {
+      "id": "RedDot009",
+      "name": "Red Dot 009",
+      "category": "optics",
+      "file": "parts/optics/RedDot009.png",
+      "width": 82,
+      "height": 51,
+      "recolor": true
+    },
+    {
+      "id": "RMount001",
+      "name": "R Mount 001",
+      "category": "optics",
+      "file": "parts/optics/RMount001.png",
+      "width": 61,
+      "height": 24,
+      "recolor": true
+    },
+    {
+      "id": "RMount002",
+      "name": "R Mount 002",
+      "category": "optics",
+      "file": "parts/optics/RMount002.png",
+      "width": 63,
+      "height": 55,
+      "recolor": true
+    },
+    {
+      "id": "RMount003",
+      "name": "R Mount 003",
+      "category": "optics",
+      "file": "parts/optics/RMount003.png",
+      "width": 39,
+      "height": 61,
+      "recolor": true
+    },
+    {
+      "id": "RMount004",
+      "name": "R Mount 004",
+      "category": "optics",
+      "file": "parts/optics/RMount004.png",
+      "width": 67,
+      "height": 63,
+      "recolor": true
+    },
+    {
+      "id": "RMount005",
+      "name": "R Mount 005",
+      "category": "optics",
+      "file": "parts/optics/RMount005.png",
+      "width": 40,
+      "height": 60,
+      "recolor": true
+    },
+    {
+      "id": "RMount006",
+      "name": "R Mount 006",
+      "category": "optics",
+      "file": "parts/optics/RMount006.png",
+      "width": 61,
+      "height": 27,
+      "recolor": true
+    },
+    {
+      "id": "RMount007",
+      "name": "R Mount 007",
+      "category": "optics",
+      "file": "parts/optics/RMount007.png",
+      "width": 60,
+      "height": 34,
+      "recolor": true
+    },
+    {
+      "id": "RMount008",
+      "name": "R Mount 008",
+      "category": "optics",
+      "file": "parts/optics/RMount008.png",
+      "width": 40,
+      "height": 60,
+      "recolor": true
+    },
+    {
+      "id": "RMount009",
+      "name": "R Mount 009",
+      "category": "optics",
+      "file": "parts/optics/RMount009.png",
+      "width": 74,
+      "height": 12,
+      "recolor": true
+    },
+    {
+      "id": "RMount010",
+      "name": "R Mount 010",
+      "category": "optics",
+      "file": "parts/optics/RMount010.png",
+      "width": 34,
+      "height": 35,
+      "recolor": true
+    },
+    {
+      "id": "RMount011",
+      "name": "R Mount 011",
+      "category": "optics",
+      "file": "parts/optics/RMount011.png",
+      "width": 150,
+      "height": 58,
+      "recolor": true
+    },
+    {
+      "id": "RMount012",
+      "name": "R Mount 012",
+      "category": "optics",
+      "file": "parts/optics/RMount012.png",
+      "width": 122,
+      "height": 58,
+      "recolor": true
+    },
+    {
+      "id": "RMount013",
+      "name": "R Mount 013",
+      "category": "optics",
+      "file": "parts/optics/RMount013.png",
+      "width": 39,
+      "height": 49,
+      "recolor": true
+    },
+    {
+      "id": "RMount014",
+      "name": "R Mount 014",
+      "category": "optics",
+      "file": "parts/optics/RMount014.png",
+      "width": 31,
+      "height": 65,
+      "recolor": true
+    },
+    {
+      "id": "RMount014B",
+      "name": "R Mount 014B",
+      "category": "optics",
+      "file": "parts/optics/RMount014B.png",
+      "width": 31,
+      "height": 33,
+      "recolor": true
+    },
+    {
+      "id": "RMount014S",
+      "name": "R Mount 014S",
+      "category": "optics",
+      "file": "parts/optics/RMount014S.png",
+      "width": 27,
+      "height": 24,
+      "recolor": true
+    },
+    {
+      "id": "RMount015",
+      "name": "R Mount 015",
+      "category": "optics",
+      "file": "parts/optics/RMount015.png",
+      "width": 28,
+      "height": 11,
+      "recolor": true
+    },
+    {
+      "id": "RMount016",
+      "name": "R Mount 016",
+      "category": "optics",
+      "file": "parts/optics/RMount016.png",
+      "width": 194,
+      "height": 22,
+      "recolor": true
+    },
+    {
+      "id": "Scope001",
+      "name": "Scope 001",
+      "category": "optics",
+      "file": "parts/optics/Scope001.png",
+      "width": 124,
+      "height": 59,
+      "recolor": true
+    },
+    {
+      "id": "Scope002",
+      "name": "Scope 002",
+      "category": "optics",
+      "file": "parts/optics/Scope002.png",
+      "width": 124,
+      "height": 53,
+      "recolor": true
+    },
+    {
+      "id": "Scope003",
+      "name": "Scope 003",
+      "category": "optics",
+      "file": "parts/optics/Scope003.png",
+      "width": 142,
+      "height": 53,
+      "recolor": true
+    },
+    {
+      "id": "Scope004",
+      "name": "Scope 004",
+      "category": "optics",
+      "file": "parts/optics/Scope004.png",
+      "width": 166,
+      "height": 55,
+      "recolor": true
+    },
+    {
+      "id": "Scope005",
+      "name": "Scope 005",
+      "category": "optics",
+      "file": "parts/optics/Scope005.png",
+      "width": 283,
+      "height": 45,
+      "recolor": true
+    },
+    {
+      "id": "Scope006",
+      "name": "Scope 006",
+      "category": "optics",
+      "file": "parts/optics/Scope006.png",
+      "width": 245,
+      "height": 44,
+      "recolor": true
+    },
+    {
+      "id": "Scope007",
+      "name": "Scope 007",
+      "category": "optics",
+      "file": "parts/optics/Scope007.png",
+      "width": 306,
+      "height": 53,
+      "recolor": true
+    },
+    {
+      "id": "Scope008",
+      "name": "Scope 008",
+      "category": "optics",
+      "file": "parts/optics/Scope008.png",
+      "width": 227,
+      "height": 51,
+      "recolor": true
+    },
+    {
+      "id": "Scope009",
+      "name": "Scope 009",
+      "category": "optics",
+      "file": "parts/optics/Scope009.png",
+      "width": 245,
+      "height": 106,
+      "recolor": true
+    },
+    {
+      "id": "Scope010",
+      "name": "Scope 010",
+      "category": "optics",
+      "file": "parts/optics/Scope010.png",
+      "width": 291,
+      "height": 56,
+      "recolor": true
+    },
+    {
+      "id": "Scope011",
+      "name": "Scope 011",
+      "category": "optics",
+      "file": "parts/optics/Scope011.png",
+      "width": 169,
+      "height": 67,
+      "recolor": true
+    },
+    {
+      "id": "Scope012",
+      "name": "Scope 012",
+      "category": "optics",
+      "file": "parts/optics/Scope012.png",
+      "width": 285,
+      "height": 47,
+      "recolor": true
+    },
+    {
+      "id": "Scope013",
+      "name": "Scope 013",
+      "category": "optics",
+      "file": "parts/optics/Scope013.png",
+      "width": 285,
+      "height": 70,
+      "recolor": true
+    },
+    {
+      "id": "Scope014",
+      "name": "Scope 014",
+      "category": "optics",
+      "file": "parts/optics/Scope014.png",
+      "width": 207,
+      "height": 54,
+      "recolor": true
+    },
+    {
+      "id": "Scope015",
+      "name": "Scope 015",
+      "category": "optics",
+      "file": "parts/optics/Scope015.png",
+      "width": 126,
+      "height": 58,
+      "recolor": true
+    },
+    {
+      "id": "Scope016",
+      "name": "Scope 016",
+      "category": "optics",
+      "file": "parts/optics/Scope016.png",
+      "width": 126,
+      "height": 66,
+      "recolor": true
+    },
+    {
+      "id": "ScopeCover01",
+      "name": "Scope Cover 01",
+      "category": "optics",
+      "file": "parts/optics/ScopeCover01.png",
+      "width": 235,
+      "height": 61,
+      "recolor": true
+    },
+    {
+      "id": "ACR",
+      "name": "ACR",
+      "category": "presets",
+      "file": "parts/presets/ACR.png",
+      "width": 600,
+      "height": 195,
+      "recolor": false
+    },
+    {
+      "id": "ACR_AK",
+      "name": "ACR AK",
+      "category": "presets",
+      "file": "parts/presets/ACR_AK.png",
+      "width": 600,
+      "height": 209,
+      "recolor": false
+    },
+    {
+      "id": "ACR_R",
+      "name": "ACR R",
+      "category": "presets",
+      "file": "parts/presets/ACR_R.png",
+      "width": 747,
+      "height": 195,
+      "recolor": false
+    },
+    {
+      "id": "AK47",
+      "name": "AK 47",
+      "category": "presets",
+      "file": "parts/presets/AK47.png",
+      "width": 664,
+      "height": 200,
+      "recolor": false
+    },
+    {
+      "id": "AK74",
+      "name": "AK 74",
+      "category": "presets",
+      "file": "parts/presets/AK74.png",
+      "width": 722,
+      "height": 201,
+      "recolor": false
+    },
+    {
+      "id": "AKM",
+      "name": "AKM",
+      "category": "presets",
+      "file": "parts/presets/AKM.png",
+      "width": 675,
+      "height": 200,
+      "recolor": false
+    },
+    {
+      "id": "AKS74U",
+      "name": "AKS 74U",
+      "category": "presets",
+      "file": "parts/presets/AKS74U.png",
+      "width": 570,
+      "height": 207,
+      "recolor": false
+    },
+    {
+      "id": "AUGA2",
+      "name": "AUGA 2",
+      "category": "presets",
+      "file": "parts/presets/AUGA2.png",
+      "width": 650,
+      "height": 185,
+      "recolor": false
+    },
+    {
+      "id": "AUGA2Scope",
+      "name": "AUGA 2Scope",
+      "category": "presets",
+      "file": "parts/presets/AUGA2Scope.png",
+      "width": 650,
+      "height": 215,
+      "recolor": false
+    },
+    {
+      "id": "AUGA3",
+      "name": "AUGA 3",
+      "category": "presets",
+      "file": "parts/presets/AUGA3.png",
+      "width": 570,
+      "height": 177,
+      "recolor": false
+    },
+    {
+      "id": "AUGPara",
+      "name": "AUG Para",
+      "category": "presets",
+      "file": "parts/presets/AUGPara.png",
+      "width": 497,
+      "height": 192,
+      "recolor": false
+    },
+    {
+      "id": "Barrett98B",
+      "name": "Barrett 98B",
+      "category": "presets",
+      "file": "parts/presets/Barrett98B.png",
+      "width": 981,
+      "height": 154,
+      "recolor": false
+    },
+    {
+      "id": "CAR15",
+      "name": "CAR 15",
+      "category": "presets",
+      "file": "parts/presets/CAR15.png",
+      "width": 705,
+      "height": 210,
+      "recolor": false
+    },
+    {
+      "id": "F2000",
+      "name": "F 2000",
+      "category": "presets",
+      "file": "parts/presets/F2000.png",
+      "width": 555,
+      "height": 236,
+      "recolor": false
+    },
+    {
+      "id": "F2000Tactical",
+      "name": "F 2000Tactical",
+      "category": "presets",
+      "file": "parts/presets/F2000Tactical.png",
+      "width": 555,
+      "height": 210,
+      "recolor": false
+    },
+    {
+      "id": "G36",
+      "name": "G 36",
+      "category": "presets",
+      "file": "parts/presets/G36.png",
+      "width": 828,
+      "height": 267,
+      "recolor": false
+    },
+    {
+      "id": "G36C",
+      "name": "G 36C",
+      "category": "presets",
+      "file": "parts/presets/G36C.png",
+      "width": 611,
+      "height": 233,
+      "recolor": false
+    },
+    {
+      "id": "G36K",
+      "name": "G 36K",
+      "category": "presets",
+      "file": "parts/presets/G36K.png",
+      "width": 693,
+      "height": 245,
+      "recolor": false
+    },
+    {
+      "id": "HK416",
+      "name": "HK 416",
+      "category": "presets",
+      "file": "parts/presets/HK416.png",
+      "width": 714,
+      "height": 209,
+      "recolor": false
+    },
+    {
+      "id": "HK417",
+      "name": "HK 417",
+      "category": "presets",
+      "file": "parts/presets/HK417.png",
+      "width": 704,
+      "height": 201,
+      "recolor": false
+    },
+    {
+      "id": "M14",
+      "name": "M 14",
+      "category": "presets",
+      "file": "parts/presets/M14.png",
+      "width": 910,
+      "height": 158,
+      "recolor": false
+    },
+    {
+      "id": "M14Preset2",
+      "name": "M 14Preset 2",
+      "category": "presets",
+      "file": "parts/presets/M14Preset2.png",
+      "width": 935,
+      "height": 164,
+      "recolor": false
+    },
+    {
+      "id": "M16A2",
+      "name": "M 16A 2",
+      "category": "presets",
+      "file": "parts/presets/M16A2.png",
+      "width": 812,
+      "height": 212,
+      "recolor": false
+    },
+    {
+      "id": "M16A4",
+      "name": "M 16A 4",
+      "category": "presets",
+      "file": "parts/presets/M16A4.png",
+      "width": 812,
+      "height": 208,
+      "recolor": false
+    },
+    {
+      "id": "M16VN",
+      "name": "M 16VN",
+      "category": "presets",
+      "file": "parts/presets/M16VN.png",
+      "width": 776,
+      "height": 179,
+      "recolor": false
+    },
+    {
+      "id": "M200",
+      "name": "M 200",
+      "category": "presets",
+      "file": "parts/presets/M200.png",
+      "width": 1049,
+      "height": 197,
+      "recolor": false
+    },
+    {
+      "id": "M249SAW",
+      "name": "M 249SAW",
+      "category": "presets",
+      "file": "parts/presets/M249SAW.png",
+      "width": 841,
+      "height": 336,
+      "recolor": false
+    },
+    {
+      "id": "M4",
+      "name": "M 4",
+      "category": "presets",
+      "file": "parts/presets/M4.png",
+      "width": 683,
+      "height": 210,
+      "recolor": false
+    },
+    {
+      "id": "M4A1",
+      "name": "M 4A 1",
+      "category": "presets",
+      "file": "parts/presets/M4A1.png",
+      "width": 682,
+      "height": 208,
+      "recolor": false
+    },
+    {
+      "id": "M4CQBR",
+      "name": "M 4CQBR",
+      "category": "presets",
+      "file": "parts/presets/M4CQBR.png",
+      "width": 592,
+      "height": 208,
+      "recolor": false
+    },
+    {
+      "id": "Mk14Mod0",
+      "name": "Mk 14Mod 0",
+      "category": "presets",
+      "file": "parts/presets/Mk14Mod0.png",
+      "width": 794,
+      "height": 168,
+      "recolor": false
+    },
+    {
+      "id": "Mk14Mod1",
+      "name": "Mk 14Mod 1",
+      "category": "presets",
+      "file": "parts/presets/Mk14Mod1.png",
+      "width": 895,
+      "height": 155,
+      "recolor": false
+    },
+    {
+      "id": "Mk46",
+      "name": "Mk 46",
+      "category": "presets",
+      "file": "parts/presets/Mk46.png",
+      "width": 753,
+      "height": 294,
+      "recolor": false
+    },
+    {
+      "id": "MP5A2",
+      "name": "MP 5A 2",
+      "category": "presets",
+      "file": "parts/presets/MP5A2.png",
+      "width": 532,
+      "height": 206,
+      "recolor": false
+    },
+    {
+      "id": "MP5A3",
+      "name": "MP 5A 3",
+      "category": "presets",
+      "file": "parts/presets/MP5A3.png",
+      "width": 430,
+      "height": 208,
+      "recolor": false
+    },
+    {
+      "id": "MP5K",
+      "name": "MP 5K",
+      "category": "presets",
+      "file": "parts/presets/MP5K.png",
+      "width": 270,
+      "height": 206,
+      "recolor": false
+    },
+    {
+      "id": "MP5PDW",
+      "name": "MP 5PDW",
+      "category": "presets",
+      "file": "parts/presets/MP5PDW.png",
+      "width": 451,
+      "height": 206,
+      "recolor": false
+    },
+    {
+      "id": "MP5SD",
+      "name": "MP 5SD",
+      "category": "presets",
+      "file": "parts/presets/MP5SD.png",
+      "width": 490,
+      "height": 206,
+      "recolor": false
+    },
+    {
+      "id": "SCARH",
+      "name": "SCARH",
+      "category": "presets",
+      "file": "parts/presets/SCARH.png",
+      "width": 755,
+      "height": 199,
+      "recolor": false
+    },
+    {
+      "id": "SCARL",
+      "name": "SCARL",
+      "category": "presets",
+      "file": "parts/presets/SCARL.png",
+      "width": 702,
+      "height": 222,
+      "recolor": false
+    },
+    {
+      "id": "SPR",
+      "name": "SPR",
+      "category": "presets",
+      "file": "parts/presets/SPR.png",
+      "width": 782,
+      "height": 162,
+      "recolor": false
+    },
+    {
+      "id": "SR25",
+      "name": "SR 25",
+      "category": "presets",
+      "file": "parts/presets/SR25.png",
+      "width": 799,
+      "height": 166,
+      "recolor": false
+    },
+    {
+      "id": "SVD",
+      "name": "SVD",
+      "category": "presets",
+      "file": "parts/presets/SVD.png",
+      "width": 961,
+      "height": 188,
+      "recolor": false
+    },
+    {
+      "id": "SVDS",
+      "name": "SVDS",
+      "category": "presets",
+      "file": "parts/presets/SVDS.png",
+      "width": 965,
+      "height": 194,
+      "recolor": false
+    },
+    {
+      "id": "ChamberLid01",
+      "name": "Chamber Lid 01",
+      "category": "receivers",
+      "file": "parts/receivers/ChamberLid01.png",
+      "width": 60,
+      "height": 21,
+      "recolor": true
+    },
+    {
+      "id": "CReceiver001",
+      "name": "C Receiver 001",
+      "category": "receivers",
+      "file": "parts/receivers/CReceiver001.png",
+      "width": 169,
+      "height": 126,
+      "recolor": true
+    },
+    {
+      "id": "CReceiver002",
+      "name": "C Receiver 002",
+      "category": "receivers",
+      "file": "parts/receivers/CReceiver002.png",
+      "width": 169,
+      "height": 126,
+      "recolor": true
+    },
+    {
+      "id": "CReceiver003",
+      "name": "C Receiver 003",
+      "category": "receivers",
+      "file": "parts/receivers/CReceiver003.png",
+      "width": 169,
+      "height": 90,
+      "recolor": true
+    },
+    {
+      "id": "CReceiver004",
+      "name": "C Receiver 004",
+      "category": "receivers",
+      "file": "parts/receivers/CReceiver004.png",
+      "width": 269,
+      "height": 88,
+      "recolor": true
+    },
+    {
+      "id": "CReceiver005",
+      "name": "C Receiver 005",
+      "category": "receivers",
+      "file": "parts/receivers/CReceiver005.png",
+      "width": 269,
+      "height": 88,
+      "recolor": true
+    },
+    {
+      "id": "CReceiver006",
+      "name": "C Receiver 006",
+      "category": "receivers",
+      "file": "parts/receivers/CReceiver006.png",
+      "width": 293,
+      "height": 88,
+      "recolor": true
+    },
+    {
+      "id": "CReceiver007",
+      "name": "C Receiver 007",
+      "category": "receivers",
+      "file": "parts/receivers/CReceiver007.png",
+      "width": 292,
+      "height": 90,
+      "recolor": true
+    },
+    {
+      "id": "CReceiver008",
+      "name": "C Receiver 008",
+      "category": "receivers",
+      "file": "parts/receivers/CReceiver008.png",
+      "width": 185,
+      "height": 96,
+      "recolor": true
+    },
+    {
+      "id": "CReceiver009",
+      "name": "C Receiver 009",
+      "category": "receivers",
+      "file": "parts/receivers/CReceiver009.png",
+      "width": 343,
+      "height": 108,
+      "recolor": true
+    },
+    {
+      "id": "CReceiver010",
+      "name": "C Receiver 010",
+      "category": "receivers",
+      "file": "parts/receivers/CReceiver010.png",
+      "width": 327,
+      "height": 107,
+      "recolor": true
+    },
+    {
+      "id": "CReceiver011",
+      "name": "C Receiver 011",
+      "category": "receivers",
+      "file": "parts/receivers/CReceiver011.png",
+      "width": 610,
+      "height": 154,
+      "recolor": true
+    },
+    {
+      "id": "CReceiver012",
+      "name": "C Receiver 012",
+      "category": "receivers",
+      "file": "parts/receivers/CReceiver012.png",
+      "width": 168,
+      "height": 96,
+      "recolor": true
+    },
+    {
+      "id": "CReceiver013",
+      "name": "C Receiver 013",
+      "category": "receivers",
+      "file": "parts/receivers/CReceiver013.png",
+      "width": 195,
+      "height": 101,
+      "recolor": true
+    },
+    {
+      "id": "CReceiver014",
+      "name": "C Receiver 014",
+      "category": "receivers",
+      "file": "parts/receivers/CReceiver014.png",
+      "width": 255,
+      "height": 124,
+      "recolor": true
+    },
+    {
+      "id": "CReceiver015",
+      "name": "C Receiver 015",
+      "category": "receivers",
+      "file": "parts/receivers/CReceiver015.png",
+      "width": 269,
+      "height": 89,
+      "recolor": true
+    },
+    {
+      "id": "CReceiver016",
+      "name": "C Receiver 016",
+      "category": "receivers",
+      "file": "parts/receivers/CReceiver016.png",
+      "width": 314,
+      "height": 156,
+      "recolor": true
+    },
+    {
+      "id": "CReceiver017",
+      "name": "C Receiver 017",
+      "category": "receivers",
+      "file": "parts/receivers/CReceiver017.png",
+      "width": 243,
+      "height": 156,
+      "recolor": true
+    },
+    {
+      "id": "CReceiver018",
+      "name": "C Receiver 018",
+      "category": "receivers",
+      "file": "parts/receivers/CReceiver018.png",
+      "width": 347,
+      "height": 153,
+      "recolor": true
+    },
+    {
+      "id": "CReceiver019",
+      "name": "C Receiver 019",
+      "category": "receivers",
+      "file": "parts/receivers/CReceiver019.png",
+      "width": 347,
+      "height": 153,
+      "recolor": true
+    },
+    {
+      "id": "CReceiver020",
+      "name": "C Receiver 020",
+      "category": "receivers",
+      "file": "parts/receivers/CReceiver020.png",
+      "width": 314,
+      "height": 171,
+      "recolor": true
+    },
+    {
+      "id": "DustCover01",
+      "name": "Dust Cover 01",
+      "category": "receivers",
+      "file": "parts/receivers/DustCover01.png",
+      "width": 78,
+      "height": 19,
+      "recolor": true
+    },
+    {
+      "id": "DustCover02",
+      "name": "Dust Cover 02",
+      "category": "receivers",
+      "file": "parts/receivers/DustCover02.png",
+      "width": 69,
+      "height": 19,
+      "recolor": true
+    },
+    {
+      "id": "DustCover03",
+      "name": "Dust Cover 03",
+      "category": "receivers",
+      "file": "parts/receivers/DustCover03.png",
+      "width": 74,
+      "height": 25,
+      "recolor": true
+    },
+    {
+      "id": "LReceiver001",
+      "name": "L Receiver 001",
+      "category": "receivers",
+      "file": "parts/receivers/LReceiver001.png",
+      "width": 168,
+      "height": 81,
+      "recolor": true
+    },
+    {
+      "id": "LReceiver002",
+      "name": "L Receiver 002",
+      "category": "receivers",
+      "file": "parts/receivers/LReceiver002.png",
+      "width": 203,
+      "height": 73,
+      "recolor": true
+    },
+    {
+      "id": "LReceiver003",
+      "name": "L Receiver 003",
+      "category": "receivers",
+      "file": "parts/receivers/LReceiver003.png",
+      "width": 203,
+      "height": 73,
+      "recolor": true
+    },
+    {
+      "id": "LReceiver004",
+      "name": "L Receiver 004",
+      "category": "receivers",
+      "file": "parts/receivers/LReceiver004.png",
+      "width": 244,
+      "height": 63,
+      "recolor": true
+    },
+    {
+      "id": "LReceiver005",
+      "name": "L Receiver 005",
+      "category": "receivers",
+      "file": "parts/receivers/LReceiver005.png",
+      "width": 244,
+      "height": 65,
+      "recolor": true
+    },
+    {
+      "id": "LReceiver006",
+      "name": "L Receiver 006",
+      "category": "receivers",
+      "file": "parts/receivers/LReceiver006.png",
+      "width": 185,
+      "height": 84,
+      "recolor": true
+    },
+    {
+      "id": "LReceiver007",
+      "name": "L Receiver 007",
+      "category": "receivers",
+      "file": "parts/receivers/LReceiver007.png",
+      "width": 189,
+      "height": 61,
+      "recolor": true
+    },
+    {
+      "id": "LReceiver008",
+      "name": "L Receiver 008",
+      "category": "receivers",
+      "file": "parts/receivers/LReceiver008.png",
+      "width": 173,
+      "height": 61,
+      "recolor": true
+    },
+    {
+      "id": "LReceiver009",
+      "name": "L Receiver 009",
+      "category": "receivers",
+      "file": "parts/receivers/LReceiver009.png",
+      "width": 406,
+      "height": 107,
+      "recolor": true
+    },
+    {
+      "id": "LReceiver010",
+      "name": "L Receiver 010",
+      "category": "receivers",
+      "file": "parts/receivers/LReceiver010.png",
+      "width": 168,
+      "height": 81,
+      "recolor": true
+    },
+    {
+      "id": "LReceiver011",
+      "name": "L Receiver 011",
+      "category": "receivers",
+      "file": "parts/receivers/LReceiver011.png",
+      "width": 195,
+      "height": 85,
+      "recolor": true
+    },
+    {
+      "id": "LReceiver012",
+      "name": "L Receiver 012",
+      "category": "receivers",
+      "file": "parts/receivers/LReceiver012.png",
+      "width": 129,
+      "height": 109,
+      "recolor": true
+    },
+    {
+      "id": "LReceiver013",
+      "name": "L Receiver 013",
+      "category": "receivers",
+      "file": "parts/receivers/LReceiver013.png",
+      "width": 129,
+      "height": 109,
+      "recolor": true
+    },
+    {
+      "id": "LReceiver014",
+      "name": "L Receiver 014",
+      "category": "receivers",
+      "file": "parts/receivers/LReceiver014.png",
+      "width": 140,
+      "height": 109,
+      "recolor": true
+    },
+    {
+      "id": "LReceiver015",
+      "name": "L Receiver 015",
+      "category": "receivers",
+      "file": "parts/receivers/LReceiver015.png",
+      "width": 183,
+      "height": 118,
+      "recolor": true
+    },
+    {
+      "id": "LReceiver016",
+      "name": "L Receiver 016",
+      "category": "receivers",
+      "file": "parts/receivers/LReceiver016.png",
+      "width": 183,
+      "height": 118,
+      "recolor": true
+    },
+    {
+      "id": "LReceiver017",
+      "name": "L Receiver 017",
+      "category": "receivers",
+      "file": "parts/receivers/LReceiver017.png",
+      "width": 459,
+      "height": 160,
+      "recolor": true
+    },
+    {
+      "id": "LReceiver018A",
+      "name": "L Receiver 018A",
+      "category": "receivers",
+      "file": "parts/receivers/LReceiver018A.png",
+      "width": 126,
+      "height": 114,
+      "recolor": true
+    },
+    {
+      "id": "LReceiver018B",
+      "name": "L Receiver 018B",
+      "category": "receivers",
+      "file": "parts/receivers/LReceiver018B.png",
+      "width": 86,
+      "height": 46,
+      "recolor": true
+    },
+    {
+      "id": "LReceiver019",
+      "name": "L Receiver 019",
+      "category": "receivers",
+      "file": "parts/receivers/LReceiver019.png",
+      "width": 404,
+      "height": 132,
+      "recolor": true
+    },
+    {
+      "id": "LReceiver020",
+      "name": "L Receiver 020",
+      "category": "receivers",
+      "file": "parts/receivers/LReceiver020.png",
+      "width": 404,
+      "height": 132,
+      "recolor": true
+    },
+    {
+      "id": "LReceiver021",
+      "name": "L Receiver 021",
+      "category": "receivers",
+      "file": "parts/receivers/LReceiver021.png",
+      "width": 679,
+      "height": 128,
+      "recolor": true
+    },
+    {
+      "id": "LReceiver022",
+      "name": "L Receiver 022",
+      "category": "receivers",
+      "file": "parts/receivers/LReceiver022.png",
+      "width": 705,
+      "height": 135,
+      "recolor": true
+    },
+    {
+      "id": "LReceiver023",
+      "name": "L Receiver 023",
+      "category": "receivers",
+      "file": "parts/receivers/LReceiver023.png",
+      "width": 435,
+      "height": 72,
+      "recolor": true
+    },
+    {
+      "id": "LReceiver023A",
+      "name": "L Receiver 023A",
+      "category": "receivers",
+      "file": "parts/receivers/LReceiver023A.png",
+      "width": 435,
+      "height": 49,
+      "recolor": true
+    },
+    {
+      "id": "LReceiver023B",
+      "name": "L Receiver 023B",
+      "category": "receivers",
+      "file": "parts/receivers/LReceiver023B.png",
+      "width": 267,
+      "height": 24,
+      "recolor": true
+    },
+    {
+      "id": "LReceiver024",
+      "name": "L Receiver 024",
+      "category": "receivers",
+      "file": "parts/receivers/LReceiver024.png",
+      "width": 409,
+      "height": 91,
+      "recolor": true
+    },
+    {
+      "id": "LReceiver025",
+      "name": "L Receiver 025",
+      "category": "receivers",
+      "file": "parts/receivers/LReceiver025.png",
+      "width": 409,
+      "height": 91,
+      "recolor": true
+    },
+    {
+      "id": "UReceiver001",
+      "name": "U Receiver 001",
+      "category": "receivers",
+      "file": "parts/receivers/UReceiver001.png",
+      "width": 158,
+      "height": 73,
+      "recolor": true
+    },
+    {
+      "id": "UReceiver002",
+      "name": "U Receiver 002",
+      "category": "receivers",
+      "file": "parts/receivers/UReceiver002.png",
+      "width": 158,
+      "height": 73,
+      "recolor": true
+    },
+    {
+      "id": "UReceiver003",
+      "name": "U Receiver 003",
+      "category": "receivers",
+      "file": "parts/receivers/UReceiver003.png",
+      "width": 158,
+      "height": 38,
+      "recolor": true
+    },
+    {
+      "id": "UReceiver004",
+      "name": "U Receiver 004",
+      "category": "receivers",
+      "file": "parts/receivers/UReceiver004.png",
+      "width": 304,
+      "height": 46,
+      "recolor": true
+    },
+    {
+      "id": "UReceiver004Down",
+      "name": "U Receiver 004Down",
+      "category": "receivers",
+      "file": "parts/receivers/UReceiver004Down.png",
+      "width": 134,
+      "height": 26,
+      "recolor": true
+    },
+    {
+      "id": "UReceiver004Up",
+      "name": "U Receiver 004Up",
+      "category": "receivers",
+      "file": "parts/receivers/UReceiver004Up.png",
+      "width": 304,
+      "height": 38,
+      "recolor": true
+    },
+    {
+      "id": "UReceiver005",
+      "name": "U Receiver 005",
+      "category": "receivers",
+      "file": "parts/receivers/UReceiver005.png",
+      "width": 344,
+      "height": 46,
+      "recolor": true
+    },
+    {
+      "id": "UReceiver005Down",
+      "name": "U Receiver 005Down",
+      "category": "receivers",
+      "file": "parts/receivers/UReceiver005Down.png",
+      "width": 174,
+      "height": 26,
+      "recolor": true
+    },
+    {
+      "id": "UReceiver005Up",
+      "name": "U Receiver 005Up",
+      "category": "receivers",
+      "file": "parts/receivers/UReceiver005Up.png",
+      "width": 344,
+      "height": 38,
+      "recolor": true
+    },
+    {
+      "id": "UReceiver006",
+      "name": "U Receiver 006",
+      "category": "receivers",
+      "file": "parts/receivers/UReceiver006.png",
+      "width": 408,
+      "height": 46,
+      "recolor": true
+    },
+    {
+      "id": "UReceiver006Down",
+      "name": "U Receiver 006Down",
+      "category": "receivers",
+      "file": "parts/receivers/UReceiver006Down.png",
+      "width": 238,
+      "height": 26,
+      "recolor": true
+    },
+    {
+      "id": "UReceiver006Up",
+      "name": "U Receiver 006Up",
+      "category": "receivers",
+      "file": "parts/receivers/UReceiver006Up.png",
+      "width": 408,
+      "height": 38,
+      "recolor": true
+    },
+    {
+      "id": "UReceiver007",
+      "name": "U Receiver 007",
+      "category": "receivers",
+      "file": "parts/receivers/UReceiver007.png",
+      "width": 159,
+      "height": 38,
+      "recolor": true
+    },
+    {
+      "id": "UReceiver008",
+      "name": "U Receiver 008",
+      "category": "receivers",
+      "file": "parts/receivers/UReceiver008.png",
+      "width": 187,
+      "height": 26,
+      "recolor": true
+    },
+    {
+      "id": "UReceiver009",
+      "name": "U Receiver 009",
+      "category": "receivers",
+      "file": "parts/receivers/UReceiver009.png",
+      "width": 244,
+      "height": 26,
+      "recolor": true
+    },
+    {
+      "id": "UReceiver010",
+      "name": "U Receiver 010",
+      "category": "receivers",
+      "file": "parts/receivers/UReceiver010.png",
+      "width": 243,
+      "height": 26,
+      "recolor": true
+    },
+    {
+      "id": "UReceiver011",
+      "name": "U Receiver 011",
+      "category": "receivers",
+      "file": "parts/receivers/UReceiver011.png",
+      "width": 179,
+      "height": 44,
+      "recolor": true
+    },
+    {
+      "id": "UReceiver012",
+      "name": "U Receiver 012",
+      "category": "receivers",
+      "file": "parts/receivers/UReceiver012.png",
+      "width": 343,
+      "height": 73,
+      "recolor": true
+    },
+    {
+      "id": "UReceiver013",
+      "name": "U Receiver 013",
+      "category": "receivers",
+      "file": "parts/receivers/UReceiver013.png",
+      "width": 327,
+      "height": 73,
+      "recolor": true
+    },
+    {
+      "id": "UReceiver014",
+      "name": "U Receiver 014",
+      "category": "receivers",
+      "file": "parts/receivers/UReceiver014.png",
+      "width": 450,
+      "height": 44,
+      "recolor": true
+    },
+    {
+      "id": "UReceiver015",
+      "name": "U Receiver 015",
+      "category": "receivers",
+      "file": "parts/receivers/UReceiver015.png",
+      "width": 158,
+      "height": 44,
+      "recolor": true
+    },
+    {
+      "id": "UReceiver016",
+      "name": "U Receiver 016",
+      "category": "receivers",
+      "file": "parts/receivers/UReceiver016.png",
+      "width": 185,
+      "height": 47,
+      "recolor": true
+    },
+    {
+      "id": "UReceiver017",
+      "name": "U Receiver 017",
+      "category": "receivers",
+      "file": "parts/receivers/UReceiver017.png",
+      "width": 187,
+      "height": 27,
+      "recolor": true
+    },
+    {
+      "id": "UReceiver018",
+      "name": "U Receiver 018",
+      "category": "receivers",
+      "file": "parts/receivers/UReceiver018.png",
+      "width": 314,
+      "height": 80,
+      "recolor": true
+    },
+    {
+      "id": "UReceiver019",
+      "name": "U Receiver 019",
+      "category": "receivers",
+      "file": "parts/receivers/UReceiver019.png",
+      "width": 233,
+      "height": 80,
+      "recolor": true
+    },
+    {
+      "id": "UReceiver020",
+      "name": "U Receiver 020",
+      "category": "receivers",
+      "file": "parts/receivers/UReceiver020.png",
+      "width": 314,
+      "height": 80,
+      "recolor": true
+    },
+    {
+      "id": "UReceiver021",
+      "name": "U Receiver 021",
+      "category": "receivers",
+      "file": "parts/receivers/UReceiver021.png",
+      "width": 339,
+      "height": 62,
+      "recolor": true
+    },
+    {
+      "id": "UReceiver022",
+      "name": "U Receiver 022",
+      "category": "receivers",
+      "file": "parts/receivers/UReceiver022.png",
+      "width": 290,
+      "height": 56,
+      "recolor": true
+    },
+    {
+      "id": "UReceiver023",
+      "name": "U Receiver 023",
+      "category": "receivers",
+      "file": "parts/receivers/UReceiver023.png",
+      "width": 307,
+      "height": 123,
+      "recolor": true
+    },
+    {
+      "id": "UReceiver024",
+      "name": "U Receiver 024",
+      "category": "receivers",
+      "file": "parts/receivers/UReceiver024.png",
+      "width": 236,
+      "height": 48,
+      "recolor": true
+    },
+    {
+      "id": "UReceiver025",
+      "name": "U Receiver 025",
+      "category": "receivers",
+      "file": "parts/receivers/UReceiver025.png",
+      "width": 228,
+      "height": 40,
+      "recolor": true
+    },
+    {
+      "id": "UReceiver026",
+      "name": "U Receiver 026",
+      "category": "receivers",
+      "file": "parts/receivers/UReceiver026.png",
+      "width": 166,
+      "height": 63,
+      "recolor": true
+    },
+    {
+      "id": "UReceiver026A",
+      "name": "U Receiver 026A",
+      "category": "receivers",
+      "file": "parts/receivers/UReceiver026A.png",
+      "width": 166,
+      "height": 63,
+      "recolor": true
+    },
+    {
+      "id": "UReceiver026B",
+      "name": "U Receiver 026B",
+      "category": "receivers",
+      "file": "parts/receivers/UReceiver026B.png",
+      "width": 98,
+      "height": 21,
+      "recolor": true
+    },
+    {
+      "id": "UReceiver027",
+      "name": "U Receiver 027",
+      "category": "receivers",
+      "file": "parts/receivers/UReceiver027.png",
+      "width": 214,
+      "height": 32,
+      "recolor": true
+    },
+    {
+      "id": "UReceiver028",
+      "name": "U Receiver 028",
+      "category": "receivers",
+      "file": "parts/receivers/UReceiver028.png",
+      "width": 214,
+      "height": 30,
+      "recolor": true
+    },
+    {
+      "id": "AStock01",
+      "name": "A Stock 01",
+      "category": "stocks",
+      "file": "parts/stocks/AStock01.png",
+      "width": 215,
+      "height": 135,
+      "recolor": true
+    },
+    {
+      "id": "AStock01A",
+      "name": "A Stock 01A",
+      "category": "stocks",
+      "file": "parts/stocks/AStock01A.png",
+      "width": 128,
+      "height": 121,
+      "recolor": true
+    },
+    {
+      "id": "AStock01B",
+      "name": "A Stock 01B",
+      "category": "stocks",
+      "file": "parts/stocks/AStock01B.png",
+      "width": 21,
+      "height": 68,
+      "recolor": true
+    },
+    {
+      "id": "AStock01C",
+      "name": "A Stock 01C",
+      "category": "stocks",
+      "file": "parts/stocks/AStock01C.png",
+      "width": 109,
+      "height": 40,
+      "recolor": true
+    },
+    {
+      "id": "AStock01D",
+      "name": "A Stock 01D",
+      "category": "stocks",
+      "file": "parts/stocks/AStock01D.png",
+      "width": 109,
+      "height": 57,
+      "recolor": true
+    },
+    {
+      "id": "AStock02",
+      "name": "A Stock 02",
+      "category": "stocks",
+      "file": "parts/stocks/AStock02.png",
+      "width": 240,
+      "height": 126,
+      "recolor": true
+    },
+    {
+      "id": "AStock02A",
+      "name": "A Stock 02A",
+      "category": "stocks",
+      "file": "parts/stocks/AStock02A.png",
+      "width": 147,
+      "height": 124,
+      "recolor": true
+    },
+    {
+      "id": "AStock02B",
+      "name": "A Stock 02B",
+      "category": "stocks",
+      "file": "parts/stocks/AStock02B.png",
+      "width": 209,
+      "height": 121,
+      "recolor": true
+    },
+    {
+      "id": "AStock02C",
+      "name": "A Stock 02C",
+      "category": "stocks",
+      "file": "parts/stocks/AStock02C.png",
+      "width": 16,
+      "height": 52,
+      "recolor": true
+    },
+    {
+      "id": "AStock03",
+      "name": "A Stock 03",
+      "category": "stocks",
+      "file": "parts/stocks/AStock03.png",
+      "width": 332,
+      "height": 124,
+      "recolor": true
+    },
+    {
+      "id": "AStock03A",
+      "name": "A Stock 03A",
+      "category": "stocks",
+      "file": "parts/stocks/AStock03A.png",
+      "width": 332,
+      "height": 124,
+      "recolor": true
+    },
+    {
+      "id": "AStock03B",
+      "name": "A Stock 03B",
+      "category": "stocks",
+      "file": "parts/stocks/AStock03B.png",
+      "width": 82,
+      "height": 19,
+      "recolor": true
+    },
+    {
+      "id": "AStock03C",
+      "name": "A Stock 03C",
+      "category": "stocks",
+      "file": "parts/stocks/AStock03C.png",
+      "width": 124,
+      "height": 38,
+      "recolor": true
+    },
+    {
+      "id": "AStock04",
+      "name": "A Stock 04",
+      "category": "stocks",
+      "file": "parts/stocks/AStock04.png",
+      "width": 209,
+      "height": 114,
+      "recolor": true
+    },
+    {
+      "id": "AStock04A",
+      "name": "A Stock 04A",
+      "category": "stocks",
+      "file": "parts/stocks/AStock04A.png",
+      "width": 123,
+      "height": 101,
+      "recolor": true
+    },
+    {
+      "id": "AStock04B",
+      "name": "A Stock 04B",
+      "category": "stocks",
+      "file": "parts/stocks/AStock04B.png",
+      "width": 120,
+      "height": 56,
+      "recolor": true
+    },
+    {
+      "id": "AStock04C",
+      "name": "A Stock 04C",
+      "category": "stocks",
+      "file": "parts/stocks/AStock04C.png",
+      "width": 107,
+      "height": 33,
+      "recolor": true
+    },
+    {
+      "id": "AStock04D",
+      "name": "A Stock 04D",
+      "category": "stocks",
+      "file": "parts/stocks/AStock04D.png",
+      "width": 16,
+      "height": 58,
+      "recolor": true
+    },
+    {
+      "id": "AStock05",
+      "name": "A Stock 05",
+      "category": "stocks",
+      "file": "parts/stocks/AStock05.png",
+      "width": 226,
+      "height": 108,
+      "recolor": true
+    },
+    {
+      "id": "AStock05A",
+      "name": "A Stock 05A",
+      "category": "stocks",
+      "file": "parts/stocks/AStock05A.png",
+      "width": 52,
+      "height": 108,
+      "recolor": true
+    },
+    {
+      "id": "AStock05B",
+      "name": "A Stock 05B",
+      "category": "stocks",
+      "file": "parts/stocks/AStock05B.png",
+      "width": 211,
+      "height": 107,
+      "recolor": true
+    },
+    {
+      "id": "AStock05C",
+      "name": "A Stock 05C",
+      "category": "stocks",
+      "file": "parts/stocks/AStock05C.png",
+      "width": 109,
+      "height": 55,
+      "recolor": true
+    },
+    {
+      "id": "AStock06",
+      "name": "A Stock 06",
+      "category": "stocks",
+      "file": "parts/stocks/AStock06.png",
+      "width": 286,
+      "height": 119,
+      "recolor": true
+    },
+    {
+      "id": "AStock06A",
+      "name": "A Stock 06A",
+      "category": "stocks",
+      "file": "parts/stocks/AStock06A.png",
+      "width": 286,
+      "height": 100,
+      "recolor": true
+    },
+    {
+      "id": "AStock06B",
+      "name": "A Stock 06B",
+      "category": "stocks",
+      "file": "parts/stocks/AStock06B.png",
+      "width": 63,
+      "height": 53,
+      "recolor": true
+    },
+    {
+      "id": "AStock06C",
+      "name": "A Stock 06C",
+      "category": "stocks",
+      "file": "parts/stocks/AStock06C.png",
+      "width": 119,
+      "height": 79,
+      "recolor": true
+    },
+    {
+      "id": "AStock06D",
+      "name": "A Stock 06D",
+      "category": "stocks",
+      "file": "parts/stocks/AStock06D.png",
+      "width": 58,
+      "height": 18,
+      "recolor": true
+    },
+    {
+      "id": "Buttplate01",
+      "name": "Buttplate 01",
+      "category": "stocks",
+      "file": "parts/stocks/Buttplate01.png",
+      "width": 37,
+      "height": 140,
+      "recolor": true
+    },
+    {
+      "id": "CheekRest01",
+      "name": "Cheek Rest 01",
+      "category": "stocks",
+      "file": "parts/stocks/CheekRest01.png",
+      "width": 98,
+      "height": 43,
+      "recolor": true
+    },
+    {
+      "id": "CheekRest02",
+      "name": "Cheek Rest 02",
+      "category": "stocks",
+      "file": "parts/stocks/CheekRest02.png",
+      "width": 146,
+      "height": 64,
+      "recolor": true
+    },
+    {
+      "id": "CheekRest03",
+      "name": "Cheek Rest 03",
+      "category": "stocks",
+      "file": "parts/stocks/CheekRest03.png",
+      "width": 116,
+      "height": 57,
+      "recolor": true
+    },
+    {
+      "id": "CStock01",
+      "name": "C Stock 01",
+      "category": "stocks",
+      "file": "parts/stocks/CStock01.png",
+      "width": 130,
+      "height": 103,
+      "recolor": true
+    },
+    {
+      "id": "CStock02",
+      "name": "C Stock 02",
+      "category": "stocks",
+      "file": "parts/stocks/CStock02.png",
+      "width": 133,
+      "height": 101,
+      "recolor": true
+    },
+    {
+      "id": "CStock03",
+      "name": "C Stock 03",
+      "category": "stocks",
+      "file": "parts/stocks/CStock03.png",
+      "width": 131,
+      "height": 103,
+      "recolor": true
+    },
+    {
+      "id": "CStock04",
+      "name": "C Stock 04",
+      "category": "stocks",
+      "file": "parts/stocks/CStock04.png",
+      "width": 130,
+      "height": 85,
+      "recolor": true
+    },
+    {
+      "id": "CStock05",
+      "name": "C Stock 05",
+      "category": "stocks",
+      "file": "parts/stocks/CStock05.png",
+      "width": 150,
+      "height": 99,
+      "recolor": true
+    },
+    {
+      "id": "CStock06B",
+      "name": "C Stock 06B",
+      "category": "stocks",
+      "file": "parts/stocks/CStock06B.png",
+      "width": 166,
+      "height": 103,
+      "recolor": true
+    },
+    {
+      "id": "CStock06L",
+      "name": "C Stock 06L",
+      "category": "stocks",
+      "file": "parts/stocks/CStock06L.png",
+      "width": 229,
+      "height": 103,
+      "recolor": true
+    },
+    {
+      "id": "CStock06S",
+      "name": "C Stock 06S",
+      "category": "stocks",
+      "file": "parts/stocks/CStock06S.png",
+      "width": 180,
+      "height": 103,
+      "recolor": true
+    },
+    {
+      "id": "CStock06Tube1",
+      "name": "C Stock 06Tube 1",
+      "category": "stocks",
+      "file": "parts/stocks/CStock06Tube1.png",
+      "width": 100,
+      "height": 44,
+      "recolor": true
+    },
+    {
+      "id": "CStock06Tube2",
+      "name": "C Stock 06Tube 2",
+      "category": "stocks",
+      "file": "parts/stocks/CStock06Tube2.png",
+      "width": 150,
+      "height": 44,
+      "recolor": true
+    },
+    {
+      "id": "CStock07",
+      "name": "C Stock 07",
+      "category": "stocks",
+      "file": "parts/stocks/CStock07.png",
+      "width": 138,
+      "height": 108,
+      "recolor": true
+    },
+    {
+      "id": "CStock08",
+      "name": "C Stock 08",
+      "category": "stocks",
+      "file": "parts/stocks/CStock08.png",
+      "width": 171,
+      "height": 119,
+      "recolor": true
+    },
+    {
+      "id": "CStock09",
+      "name": "C Stock 09",
+      "category": "stocks",
+      "file": "parts/stocks/CStock09.png",
+      "width": 220,
+      "height": 121,
+      "recolor": true
+    },
+    {
+      "id": "CStock10",
+      "name": "C Stock 10",
+      "category": "stocks",
+      "file": "parts/stocks/CStock10.png",
+      "width": 133,
+      "height": 101,
+      "recolor": true
+    },
+    {
+      "id": "CStock11",
+      "name": "C Stock 11",
+      "category": "stocks",
+      "file": "parts/stocks/CStock11.png",
+      "width": 164,
+      "height": 112,
+      "recolor": true
+    },
+    {
+      "id": "CStock12",
+      "name": "C Stock 12",
+      "category": "stocks",
+      "file": "parts/stocks/CStock12.png",
+      "width": 204,
+      "height": 108,
+      "recolor": true
+    },
+    {
+      "id": "CStock12A",
+      "name": "C Stock 12A",
+      "category": "stocks",
+      "file": "parts/stocks/CStock12A.png",
+      "width": 204,
+      "height": 96,
+      "recolor": true
+    },
+    {
+      "id": "CStock12B",
+      "name": "C Stock 12B",
+      "category": "stocks",
+      "file": "parts/stocks/CStock12B.png",
+      "width": 49,
+      "height": 64,
+      "recolor": true
+    },
+    {
+      "id": "CStock13",
+      "name": "C Stock 13",
+      "category": "stocks",
+      "file": "parts/stocks/CStock13.png",
+      "width": 168,
+      "height": 110,
+      "recolor": true
+    },
+    {
+      "id": "CStock13A",
+      "name": "C Stock 13A",
+      "category": "stocks",
+      "file": "parts/stocks/CStock13A.png",
+      "width": 154,
+      "height": 109,
+      "recolor": true
+    },
+    {
+      "id": "CStock13B",
+      "name": "C Stock 13B",
+      "category": "stocks",
+      "file": "parts/stocks/CStock13B.png",
+      "width": 155,
+      "height": 42,
+      "recolor": true
+    },
+    {
+      "id": "CStock13C",
+      "name": "C Stock 13C",
+      "category": "stocks",
+      "file": "parts/stocks/CStock13C.png",
+      "width": 154,
+      "height": 30,
+      "recolor": true
+    },
+    {
+      "id": "CStock14",
+      "name": "C Stock 14",
+      "category": "stocks",
+      "file": "parts/stocks/CStock14.png",
+      "width": 243,
+      "height": 117,
+      "recolor": true
+    },
+    {
+      "id": "CStock14A",
+      "name": "C Stock 14A",
+      "category": "stocks",
+      "file": "parts/stocks/CStock14A.png",
+      "width": 55,
+      "height": 53,
+      "recolor": true
+    },
+    {
+      "id": "CStock15",
+      "name": "C Stock 15",
+      "category": "stocks",
+      "file": "parts/stocks/CStock15.png",
+      "width": 204,
+      "height": 116,
+      "recolor": true
+    },
+    {
+      "id": "CStock15A",
+      "name": "C Stock 15A",
+      "category": "stocks",
+      "file": "parts/stocks/CStock15A.png",
+      "width": 122,
+      "height": 116,
+      "recolor": true
+    },
+    {
+      "id": "CStock15B",
+      "name": "C Stock 15B",
+      "category": "stocks",
+      "file": "parts/stocks/CStock15B.png",
+      "width": 34,
+      "height": 83,
+      "recolor": true
+    },
+    {
+      "id": "CStock16",
+      "name": "C Stock 16",
+      "category": "stocks",
+      "file": "parts/stocks/CStock16.png",
+      "width": 214,
+      "height": 91,
+      "recolor": true
+    },
+    {
+      "id": "CStock16A",
+      "name": "C Stock 16A",
+      "category": "stocks",
+      "file": "parts/stocks/CStock16A.png",
+      "width": 191,
+      "height": 84,
+      "recolor": true
+    },
+    {
+      "id": "CStock16B",
+      "name": "C Stock 16B",
+      "category": "stocks",
+      "file": "parts/stocks/CStock16B.png",
+      "width": 82,
+      "height": 70,
+      "recolor": true
+    },
+    {
+      "id": "FStock01",
+      "name": "F Stock 01",
+      "category": "stocks",
+      "file": "parts/stocks/FStock01.png",
+      "width": 222,
+      "height": 109,
+      "recolor": true
+    },
+    {
+      "id": "FStock02",
+      "name": "F Stock 02",
+      "category": "stocks",
+      "file": "parts/stocks/FStock02.png",
+      "width": 224,
+      "height": 109,
+      "recolor": true
+    },
+    {
+      "id": "FStock03",
+      "name": "F Stock 03",
+      "category": "stocks",
+      "file": "parts/stocks/FStock03.png",
+      "width": 184,
+      "height": 91,
+      "recolor": true
+    },
+    {
+      "id": "FStock04",
+      "name": "F Stock 04",
+      "category": "stocks",
+      "file": "parts/stocks/FStock04.png",
+      "width": 202,
+      "height": 82,
+      "recolor": true
+    },
+    {
+      "id": "FStock05",
+      "name": "F Stock 05",
+      "category": "stocks",
+      "file": "parts/stocks/FStock05.png",
+      "width": 256,
+      "height": 100,
+      "recolor": true
+    },
+    {
+      "id": "FStock06",
+      "name": "F Stock 06",
+      "category": "stocks",
+      "file": "parts/stocks/FStock06.png",
+      "width": 202,
+      "height": 82,
+      "recolor": true
+    },
+    {
+      "id": "FStock07",
+      "name": "F Stock 07",
+      "category": "stocks",
+      "file": "parts/stocks/FStock07.png",
+      "width": 225,
+      "height": 118,
+      "recolor": true
+    },
+    {
+      "id": "FStock08",
+      "name": "F Stock 08",
+      "category": "stocks",
+      "file": "parts/stocks/FStock08.png",
+      "width": 187,
+      "height": 101,
+      "recolor": true
+    },
+    {
+      "id": "FStock09",
+      "name": "F Stock 09",
+      "category": "stocks",
+      "file": "parts/stocks/FStock09.png",
+      "width": 214,
+      "height": 118,
+      "recolor": true
+    },
+    {
+      "id": "OStock01",
+      "name": "O Stock 01",
+      "category": "stocks",
+      "file": "parts/stocks/OStock01.png",
+      "width": 189,
+      "height": 89,
+      "recolor": true
+    },
+    {
+      "id": "OStock02",
+      "name": "O Stock 02",
+      "category": "stocks",
+      "file": "parts/stocks/OStock02.png",
+      "width": 262,
+      "height": 111,
+      "recolor": true
+    },
+    {
+      "id": "OStock02A",
+      "name": "O Stock 02A",
+      "category": "stocks",
+      "file": "parts/stocks/OStock02A.png",
+      "width": 248,
+      "height": 111,
+      "recolor": true
+    },
+    {
+      "id": "OStock02B",
+      "name": "O Stock 02B",
+      "category": "stocks",
+      "file": "parts/stocks/OStock02B.png",
+      "width": 26,
+      "height": 24,
+      "recolor": true
+    },
+    {
+      "id": "OStock03",
+      "name": "O Stock 03",
+      "category": "stocks",
+      "file": "parts/stocks/OStock03.png",
+      "width": 228,
+      "height": 96,
+      "recolor": true
+    },
+    {
+      "id": "OStock04",
+      "name": "O Stock 04",
+      "category": "stocks",
+      "file": "parts/stocks/OStock04.png",
+      "width": 230,
+      "height": 107,
+      "recolor": true
+    },
+    {
+      "id": "OStock04A",
+      "name": "O Stock 04A",
+      "category": "stocks",
+      "file": "parts/stocks/OStock04A.png",
+      "width": 207,
+      "height": 101,
+      "recolor": true
+    },
+    {
+      "id": "OStock04B",
+      "name": "O Stock 04B",
+      "category": "stocks",
+      "file": "parts/stocks/OStock04B.png",
+      "width": 44,
+      "height": 43,
+      "recolor": true
+    },
+    {
+      "id": "OStock04C",
+      "name": "O Stock 04C",
+      "category": "stocks",
+      "file": "parts/stocks/OStock04C.png",
+      "width": 91,
+      "height": 22,
+      "recolor": true
+    },
+    {
+      "id": "OStock04D",
+      "name": "O Stock 04D",
+      "category": "stocks",
+      "file": "parts/stocks/OStock04D.png",
+      "width": 24,
+      "height": 48,
+      "recolor": true
+    },
+    {
+      "id": "OStock05",
+      "name": "O Stock 05",
+      "category": "stocks",
+      "file": "parts/stocks/OStock05.png",
+      "width": 209,
+      "height": 118,
+      "recolor": true
+    },
+    {
+      "id": "OStock05A",
+      "name": "O Stock 05A",
+      "category": "stocks",
+      "file": "parts/stocks/OStock05A.png",
+      "width": 193,
+      "height": 97,
+      "recolor": true
+    },
+    {
+      "id": "OSTock05B",
+      "name": "OS Tock 05B",
+      "category": "stocks",
+      "file": "parts/stocks/OSTock05B.png",
+      "width": 33,
+      "height": 57,
+      "recolor": true
+    },
+    {
+      "id": "OStock06",
+      "name": "O Stock 06",
+      "category": "stocks",
+      "file": "parts/stocks/OStock06.png",
+      "width": 231,
+      "height": 110,
+      "recolor": true
+    },
+    {
+      "id": "OStock06A",
+      "name": "O Stock 06A",
+      "category": "stocks",
+      "file": "parts/stocks/OStock06A.png",
+      "width": 193,
+      "height": 102,
+      "recolor": true
+    },
+    {
+      "id": "OStock06B",
+      "name": "O Stock 06B",
+      "category": "stocks",
+      "file": "parts/stocks/OStock06B.png",
+      "width": 53,
+      "height": 63,
+      "recolor": true
+    },
+    {
+      "id": "OStock07",
+      "name": "O Stock 07",
+      "category": "stocks",
+      "file": "parts/stocks/OStock07.png",
+      "width": 176,
+      "height": 112,
+      "recolor": true
+    },
+    {
+      "id": "OStock07A",
+      "name": "O Stock 07A",
+      "category": "stocks",
+      "file": "parts/stocks/OStock07A.png",
+      "width": 176,
+      "height": 112,
+      "recolor": true
+    },
+    {
+      "id": "OStock07B",
+      "name": "O Stock 07B",
+      "category": "stocks",
+      "file": "parts/stocks/OStock07B.png",
+      "width": 109,
+      "height": 27,
+      "recolor": true
+    },
+    {
+      "id": "OStock08",
+      "name": "O Stock 08",
+      "category": "stocks",
+      "file": "parts/stocks/OStock08.png",
+      "width": 205,
+      "height": 139,
+      "recolor": true
+    },
+    {
+      "id": "StockBase01",
+      "name": "Stock Base 01",
+      "category": "stocks",
+      "file": "parts/stocks/StockBase01.png",
+      "width": 53,
+      "height": 77,
+      "recolor": true
+    },
+    {
+      "id": "Bipod01",
+      "name": "Bipod 01",
+      "category": "supports",
+      "file": "parts/supports/Bipod01.png",
+      "width": 34,
+      "height": 187,
+      "recolor": true
+    },
+    {
+      "id": "Bipod01A",
+      "name": "Bipod 01A",
+      "category": "supports",
+      "file": "parts/supports/Bipod01A.png",
+      "width": 31,
+      "height": 62,
+      "recolor": true
+    },
+    {
+      "id": "Bipod01B",
+      "name": "Bipod 01B",
+      "category": "supports",
+      "file": "parts/supports/Bipod01B.png",
+      "width": 20,
+      "height": 153,
+      "recolor": true
+    },
+    {
+      "id": "Bipod01C",
+      "name": "Bipod 01C",
+      "category": "supports",
+      "file": "parts/supports/Bipod01C.png",
+      "width": 20,
+      "height": 145,
+      "recolor": true
+    },
+    {
+      "id": "Bipod02",
+      "name": "Bipod 02",
+      "category": "supports",
+      "file": "parts/supports/Bipod02.png",
+      "width": 169,
+      "height": 54,
+      "recolor": true
+    },
+    {
+      "id": "Bipod02A",
+      "name": "Bipod 02A",
+      "category": "supports",
+      "file": "parts/supports/Bipod02A.png",
+      "width": 133,
+      "height": 26,
+      "recolor": true
+    },
+    {
+      "id": "Bipod02B",
+      "name": "Bipod 02B",
+      "category": "supports",
+      "file": "parts/supports/Bipod02B.png",
+      "width": 80,
+      "height": 43,
+      "recolor": true
+    },
+    {
+      "id": "Bipod02C",
+      "name": "Bipod 02C",
+      "category": "supports",
+      "file": "parts/supports/Bipod02C.png",
+      "width": 49,
+      "height": 22,
+      "recolor": true
+    },
+    {
+      "id": "Bipod02D",
+      "name": "Bipod 02D",
+      "category": "supports",
+      "file": "parts/supports/Bipod02D.png",
+      "width": 141,
+      "height": 26,
+      "recolor": true
+    },
+    {
+      "id": "Bipod03",
+      "name": "Bipod 03",
+      "category": "supports",
+      "file": "parts/supports/Bipod03.png",
+      "width": 37,
+      "height": 232,
+      "recolor": true
+    },
+    {
+      "id": "Bipod03A",
+      "name": "Bipod 03A",
+      "category": "supports",
+      "file": "parts/supports/Bipod03A.png",
+      "width": 20,
+      "height": 59,
+      "recolor": true
+    },
+    {
+      "id": "Bipod03B",
+      "name": "Bipod 03B",
+      "category": "supports",
+      "file": "parts/supports/Bipod03B.png",
+      "width": 22,
+      "height": 23,
+      "recolor": true
+    },
+    {
+      "id": "Bipod03C",
+      "name": "Bipod 03C",
+      "category": "supports",
+      "file": "parts/supports/Bipod03C.png",
+      "width": 16,
+      "height": 169,
+      "recolor": true
+    },
+    {
+      "id": "Bipod03D",
+      "name": "Bipod 03D",
+      "category": "supports",
+      "file": "parts/supports/Bipod03D.png",
+      "width": 16,
+      "height": 169,
+      "recolor": true
+    },
+    {
+      "id": "Bipod03E",
+      "name": "Bipod 03E",
+      "category": "supports",
+      "file": "parts/supports/Bipod03E.png",
+      "width": 35,
+      "height": 141,
+      "recolor": true
+    },
+    {
+      "id": "Bipod03F",
+      "name": "Bipod 03F",
+      "category": "supports",
+      "file": "parts/supports/Bipod03F.png",
+      "width": 35,
+      "height": 141,
+      "recolor": true
+    },
+    {
+      "id": "Bipod03G",
+      "name": "Bipod 03G",
+      "category": "supports",
+      "file": "parts/supports/Bipod03G.png",
+      "width": 10,
+      "height": 27,
+      "recolor": true
+    },
+    {
+      "id": "Monopod01",
+      "name": "Monopod 01",
+      "category": "supports",
+      "file": "parts/supports/Monopod01.png",
+      "width": 23,
+      "height": 58,
+      "recolor": true
+    }
+  ]
+}
